@@ -27,8 +27,7 @@ Probably the most useful tool to work with Augmenta.
 
 Simulate with your mouse people wandering in space to precisely test your application.
 
-Mac application : 
-Windows application : 
+Mac and Windows application : https://github.com/Theoriz/Augmenta/releases
 
 ## Need more tools ?
 
