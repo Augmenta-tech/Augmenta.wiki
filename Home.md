@@ -1,6 +1,6 @@
 # Tools for Augmenta
 
-Augmenta is using the OSC protocol as a way of communication. Here are tools to work with OSC and emulates and Augmenta system.
+Augmenta is using the OSC protocol as a way of communication. Here are tools to work with OSC and emulates Augmenta data.
 
 ## See the data
 
@@ -12,9 +12,9 @@ This app (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensour
 
 ## Record / Play / route data
 
-ReOsc is an opensource (mac only) app that enables you to record / play / route / multiply osc flux
+ReOsc is an opensource (mac only) app that enables you to record / play / route / broadcast osc flux
 
-It's still beta : https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip
+/!\ It's still beta : https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip
 
 source : https://bitbucket.org/tezcatlipoca/reosc/src
 
