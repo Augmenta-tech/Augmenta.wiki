@@ -65,7 +65,7 @@ source : https://bitbucket.org/tezcatlipoca/reosc/src
 You can use this app to record people and then play their position to your application.
 You can also broadcast this data to other people and act as man-in-the-middle.
 
-**Vezer** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
+**Vezér** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
 
 /!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
 
