@@ -67,20 +67,21 @@ You can also broadcast this data to other people and act as man-in-the-middle.
 
 **Vezér** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
 
-/!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
-
 You can try it here : http://www.vezerapp.hu/
+
+/!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
 
 ## Simulate people
 
 Probably the most useful tool to work with Augmenta.
 
-Simulate with your mouse people wandering in space to precisely test your application.
+**AugmentaSimulator** Mac and Windows (opensource) application
 
-Mac and Windows (opensource) application : https://github.com/Theoriz/Augmenta/releases
+https://github.com/Theoriz/Augmenta/releases
 
 source : https://github.com/Theoriz/AugmentaP5
 
+Simulate with your mouse people wandering in space to precisely test your application.
 With some tricks, you can launch several instances of the simulator.
 
 ## Need more tools ?
