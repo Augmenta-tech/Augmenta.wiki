@@ -1,35 +1,35 @@
-# Protocol
+# Data
 
 Augmenta uses the OSC protocol as a way of communication.
 
-We strongly advise you to print it and keeping it close to you :)
+Here is the protocol we use, we strongly advise to print it and keep this sheet close to you :)
 
 
 ```
     * Augmenta OSC Protocol :
 
+        /au/personEntered   args0 arg1 ... argn
         /au/personWillLeave args0 arg1 ... argn
         /au/personUpdated   args0 arg1 ... argn
-        /au/personEntered   args0 arg1 ... argn
 
         where args are :
 
         
         0: pid (int)                        // Personal ID ex : 42th person to enter stage has pid=42
-        1: oid (int)                        // Ordered ID ex : if 3 person on stage, 43th person has oid=2
+        1: oid (int)                        // Ordered ID ex : if 3 person on stage, 43th person might have oid=2
         2: age (int)                        // Time on stage (in frame number)
         3: centroid.x (float)               // Position projected to the ground
         4: centroid.y (float)               
         5: velocity.x (float)               // Speed and direction vector
         6: velocity.y (float)
-        7: depth (float)                    // Distance to sensor (in m)
-        8: boundingRect.x (float)           // Bounding box on the ground
+        7: depth (float)                    // Distance to sensor (in m) (not implemented)
+        8: boundingRect.x (float)           // Top view bounding box
         9: boundingRect.y (float)
         10: boundingRect.width (float)
         11: boundingRect.height (float)
         12: highest.x (float)               // Highest point placement
         13: highest.y (float)
-        14: highest.z (float)               // Height
+        14: highest.z (float)               // Height of the person
 
         /au/scene   args0 arg1 ... argn
 
@@ -42,8 +42,6 @@ We strongly advise you to print it and keeping it close to you :)
         6: scene.height (int)
 ```
 
-
-
 # Tools
 
 With some simple tools, you can test and work without having the hardware.
@@ -54,7 +52,7 @@ You need to check and see the data that you are receiving !
 
 **Osculator** (Mac only) is a nice tool for that : http://www.osculator.net/
 
-This app (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
+**OSCTestApp** (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
 
 ## Record / Play / route data
 
@@ -69,7 +67,7 @@ You can also broadcast this data to other people and act as man-in-the-middle.
 
 **Vezer** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
 
-/!\ OSC data recording with multiple args is still beta at the moment.
+/!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
 
 You can try it here : http://www.vezerapp.hu/
 
