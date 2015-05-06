@@ -81,9 +81,10 @@ https://github.com/Theoriz/Augmenta/releases
 
 source : https://github.com/Theoriz/AugmentaP5
 
-Simulate with your mouse people wandering in space to precisely test your application.
-With some tricks, you can launch several instances of the simulator.
+Simulate with your mouse people moving in space to test your application.
+
+Hint : With some tricks, you can launch several instances of the simulator.
 
 ## Need more tools ?
 
-Contribute or ask :)
+Contribute or ask contact@theoriz.com :)
