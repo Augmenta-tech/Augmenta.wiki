@@ -2,30 +2,72 @@
 
 Augmenta uses the OSC protocol as a way of communication.
 
+We strongly advise you to print it and keeping it close to you :)
+
+
+```
+    * Augmenta OSC Protocol :
+
+        /au/personWillLeave args0 arg1 ... argn
+        /au/personUpdated   args0 arg1 ... argn
+        /au/personEntered   args0 arg1 ... argn
+
+        where args are :
+
+        
+        0: pid (int)                        // Personal ID ex : 42th person to enter stage has pid=42
+        1: oid (int)                        // Ordered ID ex : if 3 person on stage, 43th person has oid=2
+        2: age (int)                        // Time on stage (in frame number)
+        3: centroid.x (float)               // Position projected to the ground
+        4: centroid.y (float)               
+        5: velocity.x (float)               // Speed and direction vector
+        6: velocity.y (float)
+        7: depth (float)                    // Distance to sensor (in m)
+        8: boundingRect.x (float)           // Bounding box on the ground
+        9: boundingRect.y (float)
+        10: boundingRect.width (float)
+        11: boundingRect.height (float)
+        12: highest.x (float)               // Highest point placement
+        13: highest.y (float)
+        14: highest.z (float)               // Height
+
+        /au/scene   args0 arg1 ... argn
+
+        0: currentTime (int)                // Time (in frame number)
+        1: percentCovered (float)           // Percent covered
+        2: numPeople (int)                  // Number of person
+        3: averageMotion.x (float)          // Average motion
+        4: averageMotion.y (float)
+        5: scene.width (int)                // Scene size
+        6: scene.height (int)
+```
+
+
+
 # Tools
 
-Here are tools to work with OSC and Augmenta data.
+With some simple tools, you can test and work without having the hardware.
 
 ## See the data
 
-You need to check and see the data that you are receiving
+You need to check and see the data that you are receiving !
 
-Osculator (Mac only) is a nice tool for that, get it here : http://www.osculator.net/
+**Osculator** (Mac only) is a nice tool for that : http://www.osculator.net/
 
 This app (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
 
 ## Record / Play / route data
 
-*ReOsc* is an opensource (mac only) app that enables you to record / play / route / broadcast osc flux
+**ReOsc** is an opensource (mac only) app that enables you to record / play / route / broadcast osc flux
 
 /!\ It's still beta : https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip
 
 source : https://bitbucket.org/tezcatlipoca/reosc/src
 
-You can use this app to record people and then play their position in space to your application.
-You can also broadcast this data to other people or act as man-in-the-middle
+You can use this app to record people and then play their position to your application.
+You can also broadcast this data to other people and act as man-in-the-middle.
 
-*Vezer* (1.4.3+) (proprietary app mac only) can also record and play osc data (and do many more things)
+**Vezer** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
 
 /!\ OSC data recording with multiple args is still beta at the moment.
 
@@ -39,18 +81,8 @@ Simulate with your mouse people wandering in space to precisely test your applic
 
 Mac and Windows application : https://github.com/Theoriz/Augmenta/releases
 
-With some tricks, youc an launch several instances of the simulator.
+With some tricks, you can launch several instances of the simulator.
 
 ## Need more tools ?
 
-Contribute :)
-
-
-
-
-
-
-
-
-
-
+Contribute or ask :)
