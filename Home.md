@@ -50,9 +50,9 @@ With some simple tools, you can test and work without having the hardware.
 
 ## See the data
 
-You need to check and see the data that you are receiving !
+You need to check and see the data that you are receiving ! Any Osc tool will do the job.
 
-**Osculator** (Mac only) is a nice tool for that : http://www.osculator.net/
+**Osculator** (Mac only) is a nice tool : http://www.osculator.net/
 
 **OSCTestApp** (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
 
@@ -85,7 +85,7 @@ source : https://github.com/Theoriz/AugmentaP5
 
 Simulate with your mouse people moving in space to test your application.
 
-Hint : With some tricks, you can launch several instances of the simulator.
+Hint : On mac, with some term tricks, you can launch several instances of the simulator.
 
 ## Need more tools ?
 
