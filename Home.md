@@ -2,7 +2,7 @@
 
 Augmenta uses the OSC protocol as a way of communication.
 
-Here is the protocol we use, we strongly advise to print it and keep this sheet close to you :)
+Here is the protocol we use, we strongly advise to print and keep this sheet close to you :)
 
 
 ```
