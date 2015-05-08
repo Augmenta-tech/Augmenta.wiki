@@ -40,6 +40,8 @@ Here is the protocol we use, we strongly advise to print it and keep this sheet 
         4: averageMotion.y (float)
         5: scene.width (int)                // Scene size
         6: scene.height (int)
+        7: scene.depth (int)
+
 ```
 
 # Tools
