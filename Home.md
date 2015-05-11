@@ -52,9 +52,11 @@ With some simple tools, you can test and work without having the hardware.
 
 You need to check and see the data that you are receiving ! Any Osc tool will do the job.
 
-**Osculator** (Mac only) is a nice tool : http://www.osculator.net/
+**Osculator** (Mac only) is a nice tool that can do graphs : http://www.osculator.net/
 
-**OSCTestApp** (Mac only) is also useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
+**OSCTestApp** (Mac only) is simple and useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads/OSCTestApp_0.2.4.zip
+
+**OSC Data monitor** (Mac / Windows / Linux) is opensource and good : https://code.google.com/p/osc-tools/
 
 ## Record / Play / route data
 
