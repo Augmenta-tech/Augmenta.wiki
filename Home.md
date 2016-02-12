@@ -8,9 +8,11 @@ https://github.com/Theoriz
 
 ## Simulate people
 
-INSERT GIF HERE
+Simulate moving people to test your app
 
-Download : https://github.com/Theoriz/Augmenta-Simulator/releases
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator.gif|alt=simulator]]
+
+download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
 source : https://github.com/Theoriz/Augmenta-Simulator
 
@@ -18,9 +20,9 @@ source : https://github.com/Theoriz/Augmenta-Simulator
 
 Optional app to trigger OSC messages depending of the people’s position in the scene
 
-INSERT GIF HERE
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
 
-Download : INSERT LINK HERE
+download : INSERT LINK HERE
 
 # Data
 
