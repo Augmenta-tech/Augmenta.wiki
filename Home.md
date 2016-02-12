@@ -1,9 +1,28 @@
+## System overview
+
+INSERT SLIDESHARE LINK
+
+## Libs and examples
+
+https://github.com/Theoriz
+
+## Simulate people
+
+INSERT GIF HERE
+
+Download : https://github.com/Theoriz/Augmenta-Simulator/releases
+
+source : https://github.com/Theoriz/Augmenta-Simulator
+
+## Augmenta Area2Osc
+
+Optional app to trigger OSC messages depending of the people’s position in the scene
+
+INSERT GIF HERE
+
+Download : INSERT LINK HERE
+
 # Data
-
-Augmenta uses the OSC protocol as a way of communication.
-
-Here is the protocol we use, we strongly advise to print and keep this sheet close to you :)
-
 
 ```
     * Augmenta OSC Protocol :
@@ -44,9 +63,7 @@ Here is the protocol we use, we strongly advise to print and keep this sheet clo
 
 ```
 
-# Tools
-
-With some simple tools, you can test and work without having the hardware.
+# Debug
 
 ## See the data
 
@@ -74,21 +91,3 @@ You can also broadcast this data to other people and act as man-in-the-middle.
 You can try it here : http://www.vezerapp.hu/
 
 /!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
-
-## Simulate people
-
-Probably the most useful tool to work with Augmenta.
-
-**AugmentaSimulator** Mac and Windows (opensource) application
-
-https://github.com/Theoriz/Augmenta-Simulator/releases
-
-source : https://github.com/Theoriz/Augmenta-Simulator
-
-Simulate with your mouse people moving in space to test your application.
-
-Hint : On mac, with some term tricks, you can launch several instances of the simulator.
-
-## Need more tools ?
-
-Contribute or ask contact@theoriz.com :)
