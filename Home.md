@@ -22,7 +22,7 @@ Optional app to trigger OSC messages depending of the people’s position in the
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
 
-download : INSERT LINK HERE
+download : https://github.com/Theoriz/Augmenta/releases
 
 # Data
 
