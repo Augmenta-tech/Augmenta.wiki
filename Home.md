@@ -67,9 +67,9 @@ download : https://github.com/Theoriz/Augmenta/releases
 
 # Debug
 
-## See the data
+You might need to check and see the data that you are receiving.
 
-You need to check and see the data that you are receiving ! Any Osc tool will do the job.
+## OSC
 
 **Osculator** (Mac only) is a nice tool that can do graphs : http://www.osculator.net/
 
@@ -77,19 +77,33 @@ You need to check and see the data that you are receiving ! Any Osc tool will do
 
 **OSC Data monitor** (Mac / Windows / Linux) is opensource and good : https://code.google.com/p/osc-tools/
 
-## Record / Play / route data
+## Syphon / Spout
+
+(Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases/download/public-beta-2/Syphon.Demo.Apps.Public.Beta.2.dmg)
+
+(Win)
+
+# Tools
+
+To go further, some useful tools
+
+## OSC
 
 **ReOsc** is an opensource (mac only) app that enables you to record / play / route / broadcast osc flux
 
-/!\ It's still beta : https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip
+(mac) download : /!\ [Reosc BETA](https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip) /!\ 
 
 source : https://bitbucket.org/tezcatlipoca/reosc/src
 
 You can use this app to record people and then play their position to your application.
 You can also broadcast this data to other people and act as man-in-the-middle.
 
-**Vezér** (1.4.3+) (mac only) can also record and play osc data (and do many more things)
+## Send Syphon/Spout over the network
+ 
+(mac) download : [TCPSYPHON](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
-You can try it here : http://www.vezerapp.hu/
+(mac) download : [UDPSYPHON](https://mypage.techlife.sg/products/UDPSyphon.zip)
 
-/!\ OSC data recording with multiple args is still beta at the moment. (not recommended for now)
+For windows, if you don't have Itunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA
+
+(win) download : [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
