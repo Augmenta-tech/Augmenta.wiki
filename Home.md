@@ -93,17 +93,17 @@ To go further, some useful tools
 
 (mac) download : /!\ [Reosc BETA](https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip) /!\ 
 
-source : https://bitbucket.org/tezcatlipoca/reosc/src
+(mac) source : https://bitbucket.org/tezcatlipoca/reosc/src
 
 You can use this app to record people and then play their position to your application.
 You can also broadcast this data to other people and act as man-in-the-middle.
 
 ## Send Syphon/Spout over the network
  
-(mac) download : [TCPSYPHON](https://mypage.techlife.sg/products/TCPSyphon.zip)
+(mac) download : [TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
-(mac) download : [UDPSYPHON](https://mypage.techlife.sg/products/UDPSyphon.zip)
+(mac) download : [UDPSyphon](https://mypage.techlife.sg/products/UDPSyphon.zip)
 
-For windows, if you don't have Itunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA
+For Windows, if you don't have itunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA
 
 (win) download : [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
