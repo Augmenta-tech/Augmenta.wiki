@@ -1,7 +1,8 @@
 ## System overview
 
 [Presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
-Hint : There is a download button for the presentation
+
+Hint : You can download the PDF from the prensentation in the website
 
 ## Libs and examples
 
