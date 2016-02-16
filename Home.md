@@ -2,7 +2,7 @@
 
 [Presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
 
-Hint : You can download the PDF from the presentation in the website
+Hint : You can download the PDF from the website
 
 ## Libs and examples
 
