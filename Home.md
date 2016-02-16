@@ -1,6 +1,6 @@
 ## System overview
 
-INSERT SLIDESHARE LINK
+[Presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
 
 ## Libs and examples
 
