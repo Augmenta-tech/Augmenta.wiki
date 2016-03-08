@@ -88,6 +88,7 @@ You might need to check and see the data that you are receiving.
 # Tools
 
 To go further, some useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
+Quick workshop [download links](https://github.com/Theoriz/Augmenta/wiki/Workshop-Tools)
 
 # Contribute
 
