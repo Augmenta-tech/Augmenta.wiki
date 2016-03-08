@@ -71,7 +71,7 @@ download : https://github.com/Theoriz/Augmenta/releases
 
 You might need to check and see the data that you are receiving.
 
-## OSC
+### OSC
 
 **Osculator** (Mac only) is a nice tool that can do graphs : http://www.osculator.net/
 
@@ -79,7 +79,7 @@ You might need to check and see the data that you are receiving.
 
 **OSC Data monitor** (Mac / Windows / Linux) is opensource and good : https://code.google.com/p/osc-tools/
 
-## Syphon / Spout
+### Syphon / Spout
 
 (Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases/download/public-beta-2/Syphon.Demo.Apps.Public.Beta.2.dmg)
 
@@ -88,3 +88,7 @@ You might need to check and see the data that you are receiving.
 # Tools
 
 To go further, some useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
+
+# Contribute
+
+You can contribute ! Follow the guide here
