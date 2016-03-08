@@ -27,5 +27,4 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
 
-[OSC Data Monitor](https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/osc-tools
-/OSC_Data_Monitor_windows.zip)
+[OSC_Data_Monitor_windows.zip ](https://code.google.com/archive/p/osc-tools/downloads)
