@@ -1,6 +1,6 @@
 ## System overview
 
-First, please read the [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
+Read the [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
 
 (You can download the PDF from the website if needed)
 
