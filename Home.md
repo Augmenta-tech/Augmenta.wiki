@@ -1,6 +1,6 @@
-## System overview
+## Presentation
 
-Read the [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
+Read the general [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
 
 (You can download the PDF from the website if needed)
 
@@ -8,7 +8,7 @@ Read the [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
 
 https://github.com/Theoriz
 
-## Simulate people
+## Simulator
 
 Simulate moving people to test your app
 
