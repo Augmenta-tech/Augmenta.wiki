@@ -93,4 +93,4 @@ Workshop [download links](https://github.com/Theoriz/Augmenta/wiki/Workshop-Tool
 
 # Contribute
 
-You can contribute ! Follow the guide here
+You can contribute ! Follow the [guide](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta-contribution-guide) !
