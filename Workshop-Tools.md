@@ -1,6 +1,6 @@
 Here are a quick list of tools to download for an Augmenta workshop
 
-### Mac
+## Mac
 
 [Resolume Arena](http://resolume.com/download/)
 
@@ -16,7 +16,7 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [Osculator stable](http://www.osculator.net/download/)
 
-### Windows
+## Windows
 [Resolume Arena](http://resolume.com/download/)
 
 [Processing](https://processing.org/download/?processing)
