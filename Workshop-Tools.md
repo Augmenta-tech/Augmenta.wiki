@@ -29,4 +29,6 @@ If you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour 
 
 [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
 
+[Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
+
 [OSC_Data_Monitor_windows](https://code.google.com/archive/p/osc-tools/downloads)
