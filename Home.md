@@ -83,7 +83,7 @@ You might need to check and see the data that you are receiving.
 
 (Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases/download/public-beta-2/Syphon.Demo.Apps.Public.Beta.2.dmg)
 
-(Win)
+(Win) [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
 
 # Tools
 
