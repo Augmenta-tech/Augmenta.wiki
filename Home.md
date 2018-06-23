@@ -26,6 +26,8 @@ Optional app to trigger OSC messages depending of the people’s position in the
 
 download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
 
+source : https://github.com/Theoriz/Augmenta-Area2Osc
+
 # Data
 
 ```
