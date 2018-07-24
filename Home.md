@@ -12,7 +12,7 @@ https://github.com/Theoriz
 
 Simulate moving people to test your app
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator.gif|alt=simulator]]
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
 
 download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
