@@ -1,8 +1,7 @@
 ## Presentation
 
-Read the general [presentation](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta)
-
-(You can download the PDF from the website if needed)
+[General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
+[Specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
 
 ## Libs and examples
 
