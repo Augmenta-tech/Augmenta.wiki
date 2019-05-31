@@ -4,6 +4,8 @@
 
 [Specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
 
+[Hardware link](https://www.integral-system.fr/products/augmenta-node)
+
 ## Libs and examples
 
 https://github.com/Theoriz
