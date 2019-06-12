@@ -10,7 +10,7 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [Augmenta area2osc](https://github.com/Theoriz/Augmenta-Area2Osc/releases)
 
-[Syphon client/server](https://github.com/Syphon/Simple/releases/download/public-beta-2/Syphon.Demo.Apps.Public.Beta.2.dmg)
+[Syphon client/server](https://github.com/Syphon/Simple/releases)
 
 [TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
