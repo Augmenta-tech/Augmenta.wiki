@@ -8,7 +8,17 @@
 
 ## Libs and examples
 
-https://github.com/Theoriz
+[Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
+
+[Processing](https://github.com/Theoriz/AugmentaP5)
+
+[Openframeworks](https://github.com/Theoriz/ofxAugmenta)
+
+[AS3](https://github.com/Theoriz/AugmentaAS3)
+
+[Max MSP](https://github.com/Theoriz/Augmenta4Max)
+
+Please note that these libs and examples are community driven, so they might not be all very advanced.
 
 ## Simulator
 
