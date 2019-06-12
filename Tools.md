@@ -2,14 +2,9 @@ If you are an advanced user, here are some useful tools !
 
 ## OSC
 
-**ReOsc** is an opensource (mac only) app that enables you to record / play / route / broadcast osc flux
+[Chataigne](http://benjamin.kuperberg.fr/chataigne/#download) is an opensource software that you can use (among other things) to send, receive and record OSC data
 
-(mac) download : /!\ [Reosc BETA](https://bitbucket.org/tezcatlipoca/reosc/downloads/ReOSC_v1.1.zip) /!\ 
-
-(mac) source : https://bitbucket.org/tezcatlipoca/reosc/src
-
-You can use this app to record people and then play their position to your application.
-You can also broadcast this data to other people and act as man-in-the-middle.
+Inside the software, (Click on Modules -> get more modules) you can find an [Augmenta receiver](https://github.com/Theoriz/Augmenta-chataigne-module) and an [Augmenta Simulator](https://github.com/Theoriz/Augmenta-chataigne-simulator-module) module that can help a lot to test and debug things
 
 ## Send Syphon/Spout over the network
  
@@ -29,4 +24,4 @@ download Arena : [Resolume](http://resolume.com/download/)
 
 **MadMapper**
 
-(mac) download : [demo](http://www.madmapper.com/download/MadMapper_demo.dmg)
+(mac) download : [demo](https://madmapper.com/try-buy)
