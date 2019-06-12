@@ -2,9 +2,7 @@
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
 
-[Specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
-
-[Hardware link](https://www.integral-system.fr/products/augmenta-node)
+[Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf) & [Hardware distibutor link](https://www.integral-system.fr/products/augmenta-node)
 
 [FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
 
