@@ -8,7 +8,7 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
 
-[Augmenta area2osc](https://github.com/Theoriz/Augmenta/releases)
+[Augmenta area2osc](https://github.com/Theoriz/Augmenta-Area2Osc/releases)
 
 [Syphon client/server](https://github.com/Syphon/Simple/releases/download/public-beta-2/Syphon.Demo.Apps.Public.Beta.2.dmg)
 
