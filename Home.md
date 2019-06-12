@@ -6,7 +6,7 @@
 
 [Hardware link](https://www.integral-system.fr/products/augmenta-node)
 
-Is Augmenta really opensource or for sale ? Check the [FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
+[FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
 
 ## Libs and examples
 
