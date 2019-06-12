@@ -79,7 +79,7 @@ You might need to check and see the data that you are receiving.
 
 We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
 
-Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) that can help to check and understand the value that you receive.
+Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
 
 Other simple osc softwares :
 
