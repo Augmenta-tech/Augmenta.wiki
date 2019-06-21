@@ -29,7 +29,7 @@ Yes, some media servers and creation software do support it natively, here is th
 - [Smode (media server)](https://smode.fr)
 - [Chataigne (software)](http://benjamin.kuperberg.fr/chataigne)
 
-## Which camera are supported by the node ?
+## Which cameras are supported by the node ?
 
 We currently support the following 3D cameras that proved capable of tracking objects on stage or in video immersion :
 - [Orbbec Astra](https://orbbec3d.com/product-astra-pro/)
