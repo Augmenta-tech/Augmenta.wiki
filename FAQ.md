@@ -35,5 +35,5 @@ We do support all the 3D cameras with the correct specifications for immersive s
 
 ## I think I saw some touch surfaces, can I do touch table or walls with Augmenta ?
 
-Yes you can design touch surface or people/object tracking with Augmenta and the exact same workflow. For the touch surface, we use special Lidars. The hardware to design touch surface is not on sale yet and is provided only as a service by contacting us.
+Yes you can design touch surface or people/object tracking with Augmenta and the exact same workflow. For the touch surface, we use special Lidars. The hardware to design touch surface (same node + Lidar) will be available for sale later and is provided only as a service by contacting us.
 
