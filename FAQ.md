@@ -8,11 +8,11 @@ Nope. The philosophy behind Augmenta is that it's free for the creators and arti
 
 ## Can I actually really purchase it now ?
 
-Augmenta is not fully ready for mass sale, for now we are still providing the tech as part of a service containing space study, calibration, installation, and the tech purchase. We will soon entering a phase when dev kit can be purchased. And right after everybody will be able to purchase directly the tech from the website.
+Augmenta is not fully ready for mass sale, for now we are still providing the tech as part of a service containing space study, calibration, installation, and the tech purchase. We will soon be entering a phase when dev kits can be purchased. Soon after, it will be available to be purchased directly from the website.
 
 ## Do you provide contents ?
 
-Augmenta is just the tech and you can do your own content. [Theoriz](www.theoriz.com) can optionnaly provide custom services such as interactive content, video and Augmenta installation if needed.
+Augmenta is just the tech and you can do your own content. [Theoriz](www.theoriz.com) can optionnaly provide custom services such as content creation or consulting, video and tech installation, training and workshops.
 
 ## How can I learn to use it ?
 
