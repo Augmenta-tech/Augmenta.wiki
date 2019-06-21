@@ -20,7 +20,8 @@ This [github](https://github.com/Theoriz/Augmenta) should contain everything you
 
 ## Which creation software should I use for the content ?
 
-Augmenta is simply a sensor that will provide the positions of everybody in space. You can use those data in any software of your choice. To make sure that it is possible, we support the most open and common protocol like [OSC](https://github.com/Theoriz/Augmenta/wiki#data) and [PosiStageNet](https://www.posistage.net). There are some libs and examples to get started faster, and if it does not exist for your software you are welcome to ask the community or to share your examples. The most popular softwares used for interactive video are [Processing](https://processing.org), [Openframeworks](https://openframeworks.cc), [Touchdesigner](https://www.derivative.ca/), [Unity](https://unity.com) and [Unreal](https://www.unrealengine.com/).
+You can get the data in any software. To make sure that it is possible, we support the most open and common protocol like [OSC](https://github.com/Theoriz/Augmenta/wiki#data) and [PosiStageNet](https://www.posistage.net).
+There is [libs and examples](https://github.com/Theoriz/Augmenta/wiki#libs-and-examples) maintained and shared by the community to get started faster. The most popular softwares used for interactive video are [Processing](https://processing.org), [Openframeworks](https://openframeworks.cc), [Touchdesigner](https://www.derivative.ca/), [Unity](https://unity.com) and [Unreal](https://www.unrealengine.com/).
 
 ## Is is supported natively with some hardware or software ?
 
