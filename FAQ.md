@@ -36,8 +36,9 @@ We currently support the following 3D cameras that proved capable of tracking ob
 - [Asus Xtion](https://www.asus.com/3D-Sensor/Xtion_PRO_LIVE/)
 - [Intel RealSense](https://www.intelrealsense.com/stereo-depth/)
 
-For touch surfaces, we currently support the following LiDARs :
-- [Hokuyo UST-10LX](https://www.hokuyo-usa.com/products/scanning-laser-rangefinders/ust-10lx)
+We also support the following LiDARs :
+- [Hokuyo UST-10LX](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
+- [Hokuyo UST-10LX-H01](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
 
 Additional sensors support can be integrated on demand by contacting us.
 
