@@ -25,7 +25,7 @@ There is also [libs and examples](https://github.com/Theoriz/Augmenta/wiki#libs-
 
 ## Is it supported natively with some hardware or software ?
 
-Yes, some media servers and creation software do support it natively, at the time of writing and to our knowledge
+Yes, some media servers and creation software do support it natively, here is the list of the one we know :
 - [Smode (media server)](https://smode.fr)
 - [Chataigne (software)](http://benjamin.kuperberg.fr/chataigne)
 
