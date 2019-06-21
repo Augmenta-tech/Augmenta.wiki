@@ -4,7 +4,7 @@ Augmenta is composed of a hardware part (Node + camera) and a software part (Fus
 
 ## Do I need to buy something to get started ?
 
-The philosophy behind Augmenta is that it's free for the creators and artists. You can freely download the [simulator](https://github.com/Theoriz/Augmenta/wiki#simulator) to emulate the hardware and start creating. When you want to try your creation, you can test it in an equipped space, or rent it from a hardware rental company, or purchase it from our [distributors](https://www.integral-system.fr/products/augmenta-node). This way you can try everything or work with anybody in the globe, and you only pay when you have a project.
+Nope. The philosophy behind Augmenta is that it's free for the creators and artists. You can freely download the [simulator](https://github.com/Theoriz/Augmenta/wiki#simulator) to emulate the hardware and start creating. When you want to try your creation, you can test it in an equipped space, rent it from a hardware rental company or purchase it from our [distributors](https://www.integral-system.fr/products/augmenta-node). This way you can try everything or work with anybody in the globe, and you only pay when you have a project.
 
 ## Can I actually really purchase it now ?
 
