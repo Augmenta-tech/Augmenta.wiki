@@ -22,6 +22,12 @@ This [github](https://github.com/Theoriz/Augmenta) should contain everything you
 
 Augmenta is simply a sensor that will provide the positions of everybody in space. You can use those data in any software of your choice. To make sure that it is possible, we support the most open and common protocol like [OSC](https://github.com/Theoriz/Augmenta/wiki#data) and [PosiStageNet](https://www.posistage.net). There are some libs and examples to get started faster, and if it does not exist for your software you are welcome to ask the community or to share your examples. The most popular softwares used for interactive video are [Processing](https://processing.org), [Openframeworks](https://openframeworks.cc), [Touchdesigner](https://www.derivative.ca/), [Unity](https://unity.com) and [Unreal](https://www.unrealengine.com/).
 
+## Is is supported natively with some hardware or software ?
+
+Yes, some media servers and creation software do support it natively, at the time of writing and to our knowledge
+- [Smode (media server)](https://smode.fr)
+- [Chataigne (software)](http://benjamin.kuperberg.fr/chataigne)
+
 ## Which camera are supported by the node ?
 
 We do support all the 3D cameras with the correct specifications for immersive spaces and stage shows. When new cameras will be available we will support them. We can provide custom build on demand.
@@ -29,6 +35,4 @@ We do support all the 3D cameras with the correct specifications for immersive s
 ## I think I saw some touch surfaces, can I do touch table or walls with Augmenta ?
 
 Yes you can design touch surface or people/object tracking with Augmenta and the exact same workflow. For the touch surface, we use special Lidars. The hardware to design touch surface is not on sale yet and is provided only as a service by contacting us.
-
-
 
