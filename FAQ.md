@@ -23,7 +23,7 @@ This [github](https://github.com/Theoriz/Augmenta) should contain everything you
 You can use any software. To make sure that it is possible, we support the most open and common protocol like [OSC](https://github.com/Theoriz/Augmenta/wiki#data) and [PosiStageNet](https://www.posistage.net).
 There is also [libs and examples](https://github.com/Theoriz/Augmenta/wiki#libs-and-examples) maintained and shared by the community to get started faster. The most popular softwares used for interactive video are [Processing](https://processing.org), [Openframeworks](https://openframeworks.cc), [Touchdesigner](https://www.derivative.ca/), [Unity](https://unity.com) and [Unreal](https://www.unrealengine.com/). At the time of writing, [Theoriz](www.theoriz.com) is actively maintaining the Unity [lib](https://github.com/Theoriz/AugmentaUnity) and [examples](https://github.com/Theoriz/AugmentaUnity-Demo).
 
-## Is is supported natively with some hardware or software ?
+## Is it supported natively with some hardware or software ?
 
 Yes, some media servers and creation software do support it natively, at the time of writing and to our knowledge
 - [Smode (media server)](https://smode.fr)
