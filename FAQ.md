@@ -1,18 +1,34 @@
 ## Is Augmenta really open source ? Or is it for sale ?
 
-Augmenta is composed of a hardware part (Node) and a software part (calibration and fusion software + libs and examples). The hardware part can be purchased and its source code is not available. The software part and protocols are open source.
+Augmenta is composed of a hardware part (Node + camera) and a software part (Fusion software + libs and examples). The hardware part can be purchased and its source code is not available. The software part and protocols are open source.
 
 ## Do I need to buy something to get started ?
 
-The philosophy behind Augmenta is that it's free for the creators and artists. They can freely download the simulator to emulate the hardware and start creating. When they want to test their creation, they can go either in an equipped studio or place, or rent the equipment from a hardware rental company, or purchase it from one of the distributors.
+The philosophy behind Augmenta is that it's free for the creators and artists. You can freely download the [simulator](https://github.com/Theoriz/Augmenta/wiki#simulator) to emulate the hardware and start creating. When you want to try your creation, you can test it in an equipped space, or rent it from a hardware rental company, or purchase it from our [distributors](https://www.integral-system.fr/products/augmenta-node). This way you can try everything or work with anybody in the globe, and you only pay when you have a project.
+
+## Can I actually really purchase it now ?
+
+Augmenta is not fully ready for mass sale, for now we are still providing the tech as part of a service containing space study, calibration, installation, and the tech purchase. We will soon entering a phase when dev kit can be purchased. And right after everybody will be able to purchase directly the tech from the website.
+
+## Do you provide contents ?
+
+Augmenta is just the tech and you can do your own content. [Theoriz](www.theoriz.com) can optionnaly provide custom services such as interactive content, video and Augmenta installation if needed.
+
+## How can I learn to use it ?
+
+This [github](https://github.com/Theoriz/Augmenta) should contain everything you need for content creation. [Theoriz](www.theoriz.com) also provides workshop to teach content creation in some festivals or events or at their studio. For the hardware installation and calibration, we provide training and documentation for technicians and creators.
 
 ## Which creation software should I use for the content ?
 
-Augmenta is simply a sensor that will provide the positions of everybody in space. You can use those data in any software of your choice. To make sure that it is possible, we support the most open and common protocol like OSC and PosiStageNet. There are some libs and examples to get started faster, and if it does not exist for your software you are welcome to ask the community or to share your example. The most common software used for interactive video are Processing, Openframeworks, Touchdesigner, Unity and Unreal.
+Augmenta is simply a sensor that will provide the positions of everybody in space. You can use those data in any software of your choice. To make sure that it is possible, we support the most open and common protocol like [OSC](https://github.com/Theoriz/Augmenta/wiki#data) and [PosiStageNet](https://www.posistage.net). There are some libs and examples to get started faster, and if it does not exist for your software you are welcome to ask the community or to share your examples. The most popular softwares used for interactive video are [Processing](https://processing.org), [Openframeworks](https://openframeworks.cc), [Touchdesigner](https://www.derivative.ca/), [Unity](https://unity.com) and [Unreal](https://www.unrealengine.com/).
 
 ## Which camera are supported by the node ?
 
-We do support all the 3D cameras that are suited for this kind of applications. When new long range 3D camera with correct specification will be out, we will support them.
+We do support all the 3D cameras with the correct specifications for immersive spaces and stage shows. When new cameras will be available we will support them. We can provide custom build on demand.
+
+## I think I saw some touch surfaces, can I do touch table or walls with Augmenta ?
+
+Yes you can design touch surface or people/object tracking with Augmenta and the exact same workflow. For the touch surface, we use special Lidars. The hardware to design touch surface is not on sale yet and is provided only as a service by contacting us.
 
 
 
