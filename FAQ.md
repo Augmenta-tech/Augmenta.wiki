@@ -26,7 +26,7 @@ There is also [libs and examples](https://github.com/Theoriz/Augmenta/wiki#libs-
 ## Is it supported natively by some hardware or softwares ?
 
 Yes, some media servers and creation software do support it natively, here is the list of the one we know :
-- [Smode (media server)](https://smode.fr)
+- [Smode Professional Edition (media server)](https://smode.fr)
 - [Chataigne (software)](http://benjamin.kuperberg.fr/chataigne)
 
 ## Which cameras are supported by the node ?
