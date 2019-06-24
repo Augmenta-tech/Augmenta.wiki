@@ -25,7 +25,7 @@ There is also [libs and examples](https://github.com/Theoriz/Augmenta/wiki#libs-
 
 ## Is it supported natively by some hardware or softwares ?
 
-Yes, some media servers and creation software do support it natively, here is the list of the one we know :
+Yes, some media servers and creation software do support it natively, here is the list of those that we know :
 - [Smode Professional Edition (media server)](https://smode.fr)
 - [Chataigne (software)](http://benjamin.kuperberg.fr/chataigne)
 
@@ -36,13 +36,12 @@ We currently support the following 3D cameras that proved capable of tracking ob
 - [Asus Xtion](https://www.asus.com/3D-Sensor/Xtion_PRO_LIVE/)
 - [Intel RealSense](https://www.intelrealsense.com/stereo-depth/)
 
-We also support the following LiDARs :
-- [Hokuyo UST-10LX](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
-- [Hokuyo UST-10LX-H01](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
-
 Additional sensors support can be integrated on demand by contacting us.
 
 ## I think I saw some touch surfaces, can I do touch table or walls with Augmenta ?
 
 Yes. You can design touch surface with Augmenta using the exact same workflow as people tracking. For touch surfaces, we use special Lidars instead of 3D cameras. The hardware to design touch surface (same node + Lidar) will be available for sale later and is currently only provided as a service by contacting us.
 
+As a service, We also support the following LiDARs :
+- [Hokuyo UST-10LX](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
+- [Hokuyo UST-10LX-H01](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
