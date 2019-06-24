@@ -34,6 +34,7 @@ Yes, some media servers and creation software do support it natively, here is th
 We currently support the following 3D cameras that proved capable of tracking objects on stage or in video immersion :
 - [Orbbec Astra](https://orbbec3d.com/product-astra-pro/)
 - [Asus Xtion](https://www.asus.com/3D-Sensor/Xtion_PRO_LIVE/)
+- [Asus Xtion 2](https://www.asus.com/3D-Sensor/Xtion-2/)
 - [Intel RealSense](https://www.intelrealsense.com/stereo-depth/)
 
 Additional sensors support can be integrated on demand by contacting us.
