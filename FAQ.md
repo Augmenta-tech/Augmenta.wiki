@@ -42,6 +42,6 @@ Additional sensors support can be integrated on demand by contacting us.
 
 Yes. You can design touch surface with Augmenta using the exact same workflow as people tracking. For touch surfaces, we use special Lidars instead of 3D cameras. The hardware to design touch surface (same node + Lidar) will be available for sale later and is currently only provided as a service by contacting us.
 
-As a service, We also support the following LiDARs :
+LiDARs supported :
 - [Hokuyo UST-10LX](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
 - [Hokuyo UST-10LX-H01](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
