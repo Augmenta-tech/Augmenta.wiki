@@ -1,5 +1,13 @@
 Here are a quick list of tools to download for an Augmenta workshop
 
+# Audio workshop
+
+[Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
+
+[Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
+
+[LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html)
+
 # Video workshop
 
 ## Mac
@@ -38,13 +46,4 @@ If you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour 
 [OSC_Data_Monitor_windows](https://code.google.com/archive/p/osc-tools/downloads)
 
 [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
-
-# Audio workshop
-
-[Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
-
-[Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
-
-[LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html)
-
 
