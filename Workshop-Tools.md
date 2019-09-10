@@ -39,10 +39,12 @@ If you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour 
 
 [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
 
-# Workshop audio
+# Audio workshop
 
 [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
+
 [Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
+
 [LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html)
 
 
