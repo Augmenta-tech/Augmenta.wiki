@@ -1,17 +1,22 @@
-Hello world !
+## Welcome
 
-Here is the space for getting the documentation, SDK/libs, examples and software sources. 😀 
+Hello world ! Here is the space for getting the documentation, SDK/libs, examples and software sources. 
 
 Some useful links :
 
 Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
+
 Community forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
+
 FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/d/3-faq)
 
 ## Documentation
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
-[Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf) & [Hardware distibutor link](https://www.integral-system.fr/products/augmenta-node)
+
+[Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
+
+[Hardware distibutor link](https://www.integral-system.fr/products/augmenta-node)
 
 ### Data
 
@@ -120,4 +125,7 @@ Workshop [download links](https://github.com/Theoriz/Augmenta/wiki/Workshop-Tool
 
 # Contribute
 
-You can contribute ! Follow the [guide](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta-contribution-guide) !
+You can contribute ! 
+Join the community forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
+
+Help with the code !  [Contribution guide](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta-contribution-guide)
