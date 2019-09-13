@@ -6,7 +6,7 @@ Some useful links :
 
 Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
-Community forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
+Forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
 
 FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/d/3-faq)
 
@@ -71,7 +71,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
 [Max MSP](https://github.com/Theoriz/Augmenta4Max)
 
-Please note that these libs and examples are community driven, so they might not be all very advanced.
+Please note that these libs and examples are community driven, they might not be all at the same finition state.
 
 ## Software : Simulator
 
