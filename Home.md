@@ -1,46 +1,19 @@
-## Presentation
+Hello world !
+
+Here is the space for getting the documentation, SDK/libs, examples and software sources. 😀 
+
+Some useful links :
+
+Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
+Community forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
+FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/d/3-faq)
+
+## Documentation
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
-
 [Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf) & [Hardware distibutor link](https://www.integral-system.fr/products/augmenta-node)
 
-[FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
-
-## Libs and examples
-
-[Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
-
-[Processing](https://github.com/Theoriz/AugmentaP5)
-
-[Openframeworks](https://github.com/Theoriz/ofxAugmenta)
-
-[AS3](https://github.com/Theoriz/AugmentaAS3)
-
-[Max MSP](https://github.com/Theoriz/Augmenta4Max)
-
-Please note that these libs and examples are community driven, so they might not be all very advanced.
-
-## Simulator
-
-Simulate moving people to test your app
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
-
-download : https://github.com/Theoriz/Augmenta-Simulator/releases
-
-source : https://github.com/Theoriz/Augmenta-Simulator
-
-## Augmenta Area2Osc
-
-Optional app to trigger OSC messages depending of the people’s position in the scene
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
-
-download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
-
-source : https://github.com/Theoriz/Augmenta-Area2Osc
-
-# Data
+### Data
 
 ```
     * Augmenta OSC Protocol :
@@ -80,6 +53,40 @@ source : https://github.com/Theoriz/Augmenta-Area2Osc
         7: scene.depth (int)
 
 ```
+
+## SDK/Libs and examples
+
+[Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
+
+[Processing](https://github.com/Theoriz/AugmentaP5)
+
+[Openframeworks](https://github.com/Theoriz/ofxAugmenta)
+
+[AS3](https://github.com/Theoriz/AugmentaAS3)
+
+[Max MSP](https://github.com/Theoriz/Augmenta4Max)
+
+Please note that these libs and examples are community driven, so they might not be all very advanced.
+
+## Software : Simulator
+
+Simulate moving people to test your app
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
+
+download : https://github.com/Theoriz/Augmenta-Simulator/releases
+
+source : https://github.com/Theoriz/Augmenta-Simulator
+
+## Tool : Augmenta Area2Osc
+
+Optional app to trigger OSC messages depending of the people’s position in the scene
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
+
+download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
+
+source : https://github.com/Theoriz/Augmenta-Area2Osc
 
 # Debug
 
