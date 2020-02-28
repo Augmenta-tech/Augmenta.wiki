@@ -61,7 +61,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
 ## SDK/Libs and examples
 
-Please note that all those repo are community based, they are not all maintained by Théoriz
+Please note that these libs and examples are community driven, they might not be all at the same advanced state.
 
 [Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
 
@@ -76,8 +76,6 @@ Please note that all those repo are community based, they are not all maintained
 [AS3](https://github.com/Theoriz/AugmentaAS3)
 
 [Max MSP](https://github.com/Theoriz/Augmenta4Max)
-
-Please note that these libs and examples are community driven, they might not be all at the same finition state.
 
 ## Software : Simulator
 
