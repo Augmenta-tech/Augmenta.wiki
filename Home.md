@@ -61,9 +61,13 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
 ## SDK/Libs and examples
 
+Please note that all those repo are community based, they are not all maintained by Théoriz
+
 [Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
 
 [Unreal example and lib](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
+
+[Touch designer](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
 
 [Processing](https://github.com/Theoriz/AugmentaP5)
 
