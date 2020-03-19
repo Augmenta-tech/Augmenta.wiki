@@ -84,7 +84,7 @@ Please note that these libs and examples are community driven, they might not be
 
 ## Software : Simulator
 
-Simulate moving people to test your app
+Simulate moving people to test your content
 
 download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
@@ -94,37 +94,29 @@ source : https://github.com/Theoriz/Augmenta-Simulator
 
 ## Tool : Augmenta Area2Osc
 
-Optional app to trigger OSC messages depending of the people’s position in the scene
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
-
 download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
 
 source : https://github.com/Theoriz/Augmenta-Area2Osc
 
+Optional app to trigger OSC messages depending of the people’s position in the scene
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
+
 # Debug
 
 You might need to check and see the data that you are receiving.
-
-### OSC
-
-We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
-
-Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
-
-Other simple osc softwares :
-
-**Osculator** (Mac only) is a nice tool that can do graphs : http://www.osculator.net/
-
-**OSCTestApp** (Mac only) is simple and useful : http://vidvox.com/rays_oddsnends/vvopensource_downloads
-
-**OSC Data monitor** (Mac / Windows / Linux) is opensource and good : https://code.google.com/p/osc-tools/
 
 ### Syphon / Spout
 
 (Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases)
 
 (Win) [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
+
+### OSC
+
+We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
+
+Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
 
 # Tools
 
