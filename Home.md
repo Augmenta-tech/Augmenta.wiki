@@ -86,11 +86,11 @@ Please note that these libs and examples are community driven, they might not be
 
 Simulate moving people to test your app
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
-
 download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
 source : https://github.com/Theoriz/Augmenta-Simulator
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
 
 ## Tool : Augmenta Area2Osc
 
