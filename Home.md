@@ -21,7 +21,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 ### Data
 
 ```
-    * Augmenta OSC Protocol :
+    * Augmenta OSC Protocol V1.0
 
         /au/personEntered   args0 arg1 ... argn
         /au/personWillLeave args0 arg1 ... argn
