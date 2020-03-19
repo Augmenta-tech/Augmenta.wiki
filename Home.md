@@ -58,24 +58,29 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         7: scene.depth (int)
 
 ```
-
 ## SDK/Libs and examples
 
 Please note that these libs and examples are community driven, they might not be all at the same advanced state.
 
-[Unity example and lib](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
+[Unity](https://unity.com/) [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
 
-[Unreal example and lib](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
+[Unreal](https://www.unrealengine.com/) [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
 
-[Touch designer](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
+[Touch designer](https://derivative.ca/) [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
 
-[Processing](https://github.com/Theoriz/AugmentaP5)
+[Processing](https://processing.org/) [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
-[Openframeworks](https://github.com/Theoriz/ofxAugmenta)
+[Openframeworks](https://openframeworks.cc/) [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
 
-[AS3](https://github.com/Theoriz/AugmentaAS3)
+[AS3](https://get.adobe.com/air/) [Example](https://github.com/Theoriz/AugmentaAS3)
 
-[Max MSP](https://github.com/Theoriz/Augmenta4Max)
+[Max MSP](https://cycling74.com/) [Example](https://github.com/Theoriz/Augmenta4Max)
+
+## Native support
+
+[SMODE](https://smode.fr/) : Available in pro version.
+
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. sources are [here](https://github.com/Theoriz/Augmenta-chataigne-module)
 
 ## Software : Simulator
 
