@@ -16,8 +16,6 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
 [Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
 
-[Hardware distibutor link](https://www.integral-system.fr/products/augmenta-node)
-
 ### Data
 
 ```
