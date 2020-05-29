@@ -52,33 +52,33 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
        
         /fusion   arg0 arg1 ... argN
 
-        0: videoOut.PixelWidth (int)          // VideoOut width in fusion
+        0: videoOut.PixelWidth (int)           // VideoOut width in fusion
         1: videoOut.PixelHeight (int)
-        2: videoOut.coord.x (int)             // Top left coord in fusion
+        2: videoOut.coord.x (int)              // Top left coord in fusion
         3: videoOut.coord.y (int)
-        4: scene.coord.x (float)              // Scene top left coord (0 for node by default)
+        4: scene.coord.x (float)               // Scene top left coord (0 for node by default)
         5: scene.coord.y (float)
 
         /object/enter/extra   arg0 arg1 ... argN
         /object/update/extra  arg0 arg1 ... argN
         /object/leave/extra   arg0 arg1 ... argN
  
-        0: frame (int)                        // Frame number        
-        1: id (int)                           // id ex : 42th object to enter scene has pid=42
-        2: oid (int)                          // Ordered id ex : if 3 object on stage, 43th object might have oid=2
-        3: highest.x (float 0:1)              // Highest point placement (normalised)
+        0: frame (int)                         // Frame number        
+        1: id (int)                            // id ex : 42th object to enter scene has pid=42
+        2: oid (int)                           // Ordered id ex : if 3 object on stage, 43th object might have oid=2
+        3: highest.x (float 0:1)               // Highest point placement (normalised)
         4: highest.y (float 0:1)
-        5: distance (float)                   // sensor distance (in m)
-        6: reflectivity (float)               // reflection value from Lidar sensor
+        5: distance (float)                    // sensor distance (in m)
+        6: reflectivity (float)                // reflection value from Lidar sensor
         
         /object/enter/shape   arg0 arg1 ... argN
         /object/update/shape  arg0 arg1 ... argN
         /object/leave/shape   arg0 arg1 ... argN
        
-        0: frame (int)                        // Frame number        
-        1: id (int)                           // id ex : 42th object to enter scene has pid=42
-        2: oid (int)                          // Ordered id ex : if 3 object on stage, 43th object might have oid=2
-        3: [...] oscBlob                      // Description of the convex hull of a blob shape
+        0: frame (int)                         // Frame number        
+        1: id (int)                            // id ex : 42th object to enter scene has pid=42
+        2: oid (int)                           // Ordered id ex : if 3 object on stage, 43th object might have oid=2
+        3: [...] oscBlob                       // Description of the convex hull of a blob shape
 ```
 Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
