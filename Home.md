@@ -28,7 +28,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         where args are : 
         0: frame (int)                         // Frame number
         1: id (int)                            // id ex : 42th object to enter stage has id=42
-        2: oid (int)                           // Ordered id ex : if 3 objects on stage, 43th object might have oid=2 
+        2: oid (int)                           // Ordered id ex : if 3 objects on stage, 43th object can have oid=2 
         3: age (float)                         // Alive time (in s)
         4: centroid.x (float 0:1)              // Position projected to the ground (normalized)
         5: centroid.y (float 0:1)               
@@ -68,8 +68,8 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         2: oid (int)                           // Ordered id ex : if 3 object on stage, 43th object might have oid=2
         3: highest.x (float 0:1)               // Highest point placement (normalised)
         4: highest.y (float 0:1)
-        5: distance (float)                    // sensor distance (in m)
-        6: reflectivity (float)                // reflection value from Lidar sensor
+        5: distance (float)                    // Sensor distance (in m)
+        6: reflectivity (float)                // Reflection value from Lidar sensor
         
         /object/enter/shape   arg0 arg1 ... argN
         /object/update/shape  arg0 arg1 ... argN
