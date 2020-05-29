@@ -1,4 +1,4 @@
-This Protocol is now deprecated.
+This Protocol is now deprecated and is here for informational purpose
 
 Old tools might support only v1
 
