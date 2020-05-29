@@ -26,59 +26,59 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         /object/leave   arg0 arg1 ... argN
 
         where args are : 
-        0: frame (int)                           // Frame number
-        1: id (int)                              // id ex : 42th object to enter stage has id=42
-        2: oid (int)                             // Ordered id ex : if 3 objects on stage, 43th object might have oid=2 
-        3: age (float)                           // Alive time (in s)
-        4: centroid.x (float 0:1)                // Position projected to the ground (normalized)
+        0: frame (int)                         // Frame number
+        1: id (int)                            // id ex : 42th object to enter stage has id=42
+        2: oid (int)                           // Ordered id ex : if 3 objects on stage, 43th object might have oid=2 
+        3: age (float)                         // Alive time (in s)
+        4: centroid.x (float 0:1)              // Position projected to the ground (normalized)
         5: centroid.y (float 0:1)               
-        6: velocity.x (float)                    // Speed and direction vector (in unit.s-1) (normalized)
+        6: velocity.x (float)                  // Speed and direction vector (in unit.s-1) (normalized)
         7: velocity.y (float)
-        8: orientation (float 0:360)             // With respect to horizontal axis right (0° = (1,0)), rotate counterclockwise
-				                    Estimation of the object orientation from its rotation and velocity
-        9: boundingRect.x (float 0:1)            // Bounding box center coord (normalized)	
+        8: orientation (float 0:360)           // With respect to horizontal axis right (0° = (1,0)), rotate counterclockwise
+				                  Estimation of the object orientation from its rotation and velocity
+        9: boundingRect.x (float 0:1)          // Bounding box center coord (normalized)	
         10: boundingRect.y (float 0:1)       
-        11: boundingRect.width (float 0:1)       // Bounding box width (normalized)
+        11: boundingRect.width (float 0:1)     // Bounding box width (normalized)
         12: boundingRect.height (float 0:1)
-        13: boundingRect.rotation (float 0:360)  // With respect to horizontal axis right counterclockwise
-        14: height (float)                       // Height of the object (in m) (absolute)
+        13: boundingRect.rotation (float 0:360)// With respect to horizontal axis right counterclockwise
+        14: height (float)                     // Height of the object (in m) (absolute)
 
         /scene   arg0 arg1 ... argN
 
-        0: frame (int)                           // Frame number
-        1: objectCount (int)                     // Number of objects
-        2: scene.width (float)                   // Scene width in 
+        0: frame (int)                         // Frame number
+        1: objectCount (int)                   // Number of objects
+        2: scene.width (float)                 // Scene width in 
         3: scene.height (float)
        
         /fusion   arg0 arg1 ... argN
 
-        0: videoOut.PixelWidth (int)            // VideoOut width in fusion
+        0: videoOut.PixelWidth (int)          // VideoOut width in fusion
         1: videoOut.PixelHeight (int)
-        2: videoOut.coord.x (int)               // Top left coord in fusion
+        2: videoOut.coord.x (int)             // Top left coord in fusion
         3: videoOut.coord.y (int)
-        4: scene.coord.x (float)                // Scene top left coord (0 for node by default)
+        4: scene.coord.x (float)              // Scene top left coord (0 for node by default)
         5: scene.coord.y (float)
 
         /object/enter/extra   arg0 arg1 ... argN
         /object/update/extra  arg0 arg1 ... argN
         /object/leave/extra   arg0 arg1 ... argN
  
-        0: frame (int)                          // Frame number        
-        1: id (int)                             // id ex : 42th object to enter scene has pid=42
-        2: oid (int)                            // Ordered id ex : if 3 object on stage, 43th object might have oid=2
-        3: highest.x (float 0:1)                // Highest point placement (normalised)
+        0: frame (int)                        // Frame number        
+        1: id (int)                           // id ex : 42th object to enter scene has pid=42
+        2: oid (int)                          // Ordered id ex : if 3 object on stage, 43th object might have oid=2
+        3: highest.x (float 0:1)              // Highest point placement (normalised)
         4: highest.y (float 0:1)
-        5: distance (float)                     // sensor distance (in m)
-        6: reflectivity (float)                 // reflection value from Lidar sensor
+        5: distance (float)                   // sensor distance (in m)
+        6: reflectivity (float)               // reflection value from Lidar sensor
         
         /object/enter/shape   arg0 arg1 ... argN
         /object/update/shape  arg0 arg1 ... argN
         /object/leave/shape   arg0 arg1 ... argN
        
-        0: frame (int)                          // Frame number        
-        1: id (int)                             // id ex : 42th object to enter scene has pid=42
-        2: oid (int)                            // Ordered id ex : if 3 object on stage, 43th object might have oid=2
-        3: [...] oscBlob                        // Description of the convex hull of a blob shape
+        0: frame (int)                        // Frame number        
+        1: id (int)                           // id ex : 42th object to enter scene has pid=42
+        2: oid (int)                          // Ordered id ex : if 3 object on stage, 43th object might have oid=2
+        3: [...] oscBlob                      // Description of the convex hull of a blob shape
 ```
 Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
