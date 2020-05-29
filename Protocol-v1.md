@@ -1,7 +1,9 @@
 This Protocol is now deprecated.
 
 Old tools might support only v1
+
 Most tools support both v1 and v2
+
 Recent tools support v2+
 
 ```
