@@ -80,7 +80,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         2: oid (int)                            // Ordered id ex : if 3 object on stage, 43th object might have oid=2
         3: [...] oscBlob                        // Description of the convex hull of a blob shape
 ```
-
+Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
 
 ## SDK/Libs and examples
