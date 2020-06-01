@@ -1,10 +1,8 @@
 These protocols are now deprecated and are here for informational purpose
 
-Old tools might support only v1
-
-Most tools support both v1 and v2
-
-Recent tools support v2+
+- Old tools might support only v1
+- Most tools support both v1 and v2
+- Recent tools support v2+ automatically
 
 ```
     * Augmenta OSC Protocol V1.0
