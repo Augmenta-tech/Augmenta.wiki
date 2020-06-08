@@ -54,8 +54,8 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
         0: videoOut.PixelWidth (int)           // VideoOut width in fusion
         1: videoOut.PixelHeight (int)
-        2: videoOut.coord.x (int)              // Top left coord in fusion
-        3: videoOut.coord.y (int)
+        2: videoOut.coord.x (float)              // Top left coord in fusion
+        3: videoOut.coord.y (float)
         4: scene.coord.x (float)               // Scene top left coord (0 for node by default)
         5: scene.coord.y (float)
 
