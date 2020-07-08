@@ -52,12 +52,12 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
        
         /fusion   arg0 arg1 ... argN
 
-        0: videoOut.PixelWidth (int)           // VideoOut width in fusion
-        1: videoOut.PixelHeight (int)
-        2: videoOut.width (float)              // Top left coord in fusion
+        0: videoOut.offset.x (float)           // VideOut offset from top left scene (in m)
+        1: videoOut.offset.y (float)
+        2: videoOut.width (float)              // Width in meter
         3: videoOut.height (float)
-        4: scene.offset.x (float)               // Scene top left coord (0 for node by default)
-        5: scene.offset.y (float)
+        4: videoOut.pixelWidth (int)           // VideoOut width in pixels
+        5: videoOut.pixelHeight (int)
 
         /object/enter/extra   arg0 arg1 ... argN
         /object/update/extra  arg0 arg1 ... argN
