@@ -52,12 +52,12 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
        
         /fusion   arg0 arg1 ... argN
 
-        0: videoOut.offset.x (float)           // VideOut offset from top left scene (in m)
+        0: videoOut.offset.x (float)           // videoOut offset from top left scene (in m)
         1: videoOut.offset.y (float)
-        2: videoOut.width (float)              // Width in meter
+        2: videoOut.width (float)              // width in meter
         3: videoOut.height (float)
-        4: videoOut.pixelWidth (int)           // VideoOut width in pixels
-        5: videoOut.pixelHeight (int)
+        4: videoOut.widthInPixels (int)           // width in pixels
+        5: videoOut.heightInPixels (int)
 
         /object/enter/extra   arg0 arg1 ... argN
         /object/update/extra  arg0 arg1 ... argN
