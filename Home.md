@@ -47,16 +47,16 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
 
         0: frame (int)                         // Frame number
         1: objectCount (int)                   // Number of objects
-        2: scene.width (float)                 // Scene width in 
+        2: scene.width (float)                 // Size (in m)
         3: scene.height (float)
        
         /fusion   arg0 arg1 ... argN
 
-        0: videoOut.offset.x (float)           // videoOut offset from top left scene (in m)
+        0: videoOut.offset.x (float)           // Offset from scene top left (in m)
         1: videoOut.offset.y (float)
-        2: videoOut.width (float)              // width in meter
+        2: videoOut.width (float)              // Size (in m)
         3: videoOut.height (float)
-        4: videoOut.widthInPixels (int)           // width in pixels
+        4: videoOut.widthInPixels (int)        // Resolution (in pixels)
         5: videoOut.heightInPixels (int)
 
         /object/enter/extra   arg0 arg1 ... argN
@@ -66,7 +66,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         0: frame (int)                         // Frame number        
         1: id (int)                            // id ex : 42th object to enter scene has pid=42
         2: oid (int)                           // Ordered id ex : if 3 object on stage, 43th object might have oid=2
-        3: highest.x (float 0:1)               // Highest point placement (normalised)
+        3: highest.x (float 0:1)               // Highest point placement (normalized)
         4: highest.y (float 0:1)
         5: distance (float)                    // Sensor distance (in m)
         6: reflectivity (float)                // Reflection value from Lidar sensor
