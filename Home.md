@@ -1,4 +1,4 @@
-## Welcome
+# Welcome
 
 Hello world ! Here is the space for getting the documentation, SDK/libs, examples and software sources. 
 
@@ -72,6 +72,7 @@ FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/
         6: reflectivity (float)                // Reflection value from Lidar sensor
 
 ```
+
 Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
 
@@ -119,7 +120,7 @@ Optional app to trigger OSC messages depending of the people’s position in the
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
 
-# Debug
+## Debug
 
 You might need to check and see the data that you are receiving.
 
@@ -135,13 +136,13 @@ We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
 
 Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
 
-# Tools
+## Tools
 
 To go further, some useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
 
 Workshop [download links](https://github.com/Theoriz/Augmenta/wiki/Workshop-Tools)
 
-# Contribute
+## Contribute
 
 You can contribute ! 
 Join the community forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
