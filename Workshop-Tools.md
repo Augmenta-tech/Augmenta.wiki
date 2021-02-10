@@ -18,13 +18,9 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
 
-[Augmenta area2osc](https://github.com/Theoriz/Augmenta-Area2Osc/releases)
-
 [Syphon client/server](https://github.com/Syphon/Simple/releases)
 
 [TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
-
-[Osculator stable](http://www.osculator.net/download/)
 
 [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
 
