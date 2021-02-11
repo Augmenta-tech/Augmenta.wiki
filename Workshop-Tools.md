@@ -4,7 +4,7 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
 
-# Audio workshop
+# Audio
 
 ## Mac
 [Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac)
@@ -15,7 +15,7 @@ For el capitan and before launch app in Utilities called [Audio/MIDI Setup](http
 
 [LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html)
 
-# Video workshop
+# Video
 
 Optional :
 
@@ -30,8 +30,6 @@ Optional :
 [TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
 ## Windows
-
-[Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
 
 [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
 
