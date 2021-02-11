@@ -7,6 +7,9 @@ Here are a quick list of tools to download for an Augmenta workshop
 # Audio workshop
 
 ## Mac
+[Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac)
+
+For el capitan and before launch app in Utilities called [Audio/MIDI Setup](https://www.noterepeat.com/articles/pc-troubleshooting/855-usb-troubleshooting-how-to-re-configure-your-midi-studio-mac-os-x)
 
 ## Windows
 
