@@ -116,8 +116,6 @@ source : https://github.com/Theoriz/Augmenta-Simulator
 
 To go further, some useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
 
-Workshop [download links](https://github.com/Theoriz/Augmenta/wiki/Workshop-Tools)
-
 ## Contribute
 
 You can contribute ! 
