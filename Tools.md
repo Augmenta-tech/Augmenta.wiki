@@ -1,10 +1,30 @@
 If you are an advanced user, here are some useful tools !
 
-## OSC
+## Tool : Augmenta Area2Osc (only protocol V1 !)
 
-[Chataigne](http://benjamin.kuperberg.fr/chataigne/#download) is an opensource software that you can use (among other things) to send, receive and record OSC data
+download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
 
-Inside the software, (Click on Modules -> get more modules) you can find an [Augmenta receiver](https://github.com/Theoriz/Augmenta-chataigne-module) and an [Augmenta Simulator](https://github.com/Theoriz/Augmenta-chataigne-simulator-module) module that can help a lot to test and debug things
+source : https://github.com/Theoriz/Augmenta-Area2Osc
+
+Optional app to trigger OSC messages depending of the people’s position in the scene
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
+
+## Debug
+
+You might need to check and see the data that you are receiving.
+
+### Syphon / Spout
+
+(Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases)
+
+(Win) [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
+
+### OSC
+
+We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
+
+Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
 
 ## Send Syphon/Spout over the network
  
