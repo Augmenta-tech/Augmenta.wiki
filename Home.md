@@ -94,6 +94,8 @@ Please note that these libs and examples are community driven, they might not be
 
 [Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
 
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : [Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
+
 ## Native support
 
 [SMODE](https://smode.fr/) : Available in pro version.
