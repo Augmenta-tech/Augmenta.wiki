@@ -8,13 +8,13 @@ Quick list of tools to download for an Augmenta workshop
 
 ## Mac
 
-[Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac) (tutorial for native virtual midi cable setup )
+[Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac) (tutorial for native virtual midi cable setup)
 
 For el capitan and before launch the app in Utilities called [Audio/MIDI Setup](https://www.noterepeat.com/articles/pc-troubleshooting/855-usb-troubleshooting-how-to-re-configure-your-midi-studio-mac-os-x)
 
 ## Windows
 
-[LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html) (virtual midi cable)
+[LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html) (virtual midi cable download)
 
 # Video
 
