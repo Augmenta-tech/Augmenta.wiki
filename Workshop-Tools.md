@@ -1,4 +1,4 @@
-Here are a quick list of tools to download for an Augmenta workshop
+Quick list of tools to download for an Augmenta workshop
 
 [Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
 
