@@ -6,6 +6,10 @@ Here are a quick list of tools to download for an Augmenta workshop
 
 # Audio workshop
 
+## Mac
+
+## Windows
+
 [LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html)
 
 # Video workshop
