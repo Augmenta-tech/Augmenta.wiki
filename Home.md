@@ -6,9 +6,7 @@ Some useful links :
 
 Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
-Forum : [forum.augmenta-tech.com](https://forum.augmenta-tech.com)
-
-FAQ : [https://forum.augmenta-tech.com/d/3-faq](https://forum.augmenta-tech.com/d/3-faq)
+Discord :  [https://discord.gg/Xu4HnNJbFN](https://discord.gg/Xu4HnNJbFN)
 
 ## Documentation
 
@@ -113,32 +111,6 @@ download : https://github.com/Theoriz/Augmenta-Simulator/releases
 source : https://github.com/Theoriz/Augmenta-Simulator
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
-
-## Tool : Augmenta Area2Osc
-
-download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
-
-source : https://github.com/Theoriz/Augmenta-Area2Osc
-
-Optional app to trigger OSC messages depending of the people’s position in the scene
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
-
-## Debug
-
-You might need to check and see the data that you are receiving.
-
-### Syphon / Spout
-
-(Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases)
-
-(Win) [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
-
-### OSC
-
-We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
-
-Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
 
 ## Tools
 
