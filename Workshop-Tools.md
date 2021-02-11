@@ -8,6 +8,7 @@ Quick list of tools to download for an Augmenta workshop
 
 Download Chataigne example : [https://github.com/Theoriz/chataigne-augmenta-to-midi-example](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
 
+[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin) (beta)
 ## Mac
 
 [Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac) (tutorial for native virtual midi cable setup)
