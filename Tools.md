@@ -1,15 +1,3 @@
-If you are an advanced user, here are some useful tools !
-
-## Tool : Augmenta Area2Osc (only protocol V1 !)
-
-download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
-
-source : https://github.com/Theoriz/Augmenta-Area2Osc
-
-Optional app to trigger OSC messages depending of the people’s position in the scene
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
-
 If you are doing an Augmenta workshop you will need those tools :
 
 [Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
@@ -58,3 +46,12 @@ Optional :
 
 [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
 
+## Another useful tool : Augmenta Area2Osc (only protocol V1 !)
+
+download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
+
+source : https://github.com/Theoriz/Augmenta-Area2Osc
+
+Optional app to trigger OSC messages depending of the people’s position in the scene
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
