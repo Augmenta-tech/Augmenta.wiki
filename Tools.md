@@ -10,38 +10,51 @@ Optional app to trigger OSC messages depending of the people’s position in the
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
 
-## Debug
+If you are doing an Augmenta workshop you will need those tools :
 
-You might need to check and see the data that you are receiving.
+[Augmenta simulator](https://github.com/Theoriz/Augmenta-Simulator/releases)
 
-### Syphon / Spout
+[Chataigne](http://benjamin.kuperberg.fr/chataigne/#download)
 
-(Mac) [Syphon client/server](https://github.com/Syphon/Simple/releases)
+# Audio
 
-(Win) [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
+[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin) (beta)
 
-### OSC
+Download Chataigne example : [https://github.com/Theoriz/chataigne-augmenta-to-midi-example](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
 
-We recommend using [Chataigne](http://benjamin.kuperberg.fr/chataigne/#download), an opensource software that you can use (among other things) to send, receive and record OSC data
+## Virtual midi cable to link Chataigne and another software (Ableton live for example)
 
-Inside the software, (Click on Modules -> get more modules) you will find an [Augmenta](https://github.com/Theoriz/Augmenta-chataigne-module) module.
+## Mac
+
+[Audio MIDI Setup](https://support.apple.com/guide/audio-midi-setup/set-up-midi-devices-ams875bae1e0/mac) (tutorial for native virtual midi cable setup)
+
+For el capitan and before launch the app in Utilities called [Audio/MIDI Setup](https://www.noterepeat.com/articles/pc-troubleshooting/855-usb-troubleshooting-how-to-re-configure-your-midi-studio-mac-os-x)
+
+## Windows
+
+[LoopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html) (virtual midi cable download)
+
+# Video
+
+Optional :
+
+[Resolume Arena](http://resolume.com/download/)
+
+[Processing](https://processing.org/download/?processing)
 
 ## Send Syphon/Spout over the network
- 
-(mac) download : [TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
-(mac) download : [UDPSyphon](https://mypage.techlife.sg/products/UDPSyphon.zip)
+## Mac
 
-For Windows, if you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA
+[Syphon client/server](https://github.com/Syphon/Simple/releases)
 
-(win) download : [TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
+[TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
 
-## Videomapping
+## Windows
 
-**Resolume**
+[TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
 
-download Arena : [Resolume](http://resolume.com/download/)
+(If you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA)
 
-**MadMapper**
+[Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
 
-(mac) download : [demo](https://madmapper.com/try-buy)
