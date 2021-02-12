@@ -8,6 +8,8 @@ Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
 Discord :  [https://discord.gg/Xu4HnNJbFN](https://discord.gg/Xu4HnNJbFN)
 
+FAQ : [FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
+
 ## Documentation
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
