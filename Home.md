@@ -114,7 +114,7 @@ source : https://github.com/Theoriz/Augmenta-Simulator
 
 ## Tools
 
-Creative people, workshopper, advanced user, check those useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
+Creative people, workshoppers, advanced users, check those useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
 
 ## Contribute
 
