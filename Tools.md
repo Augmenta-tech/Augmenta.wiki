@@ -30,21 +30,19 @@ Optional :
 
 [Processing](https://processing.org/download/?processing)
 
-## Send Syphon/Spout over the network
+## Send Syphon/Spout over the network (with NDI)
 
 ## Mac
 
 [Syphon client/server](https://github.com/Syphon/Simple/releases)
 
-[TCPSyphon](https://mypage.techlife.sg/products/TCPSyphon.zip)
+[Syphon to NDI](https://docs.vidvox.net/freebies_ndi_syphon.html#downloading-ndisyphon)
 
 ## Windows
 
-[TCPSpout](https://mypage.techlife.sg/products/TCPSpout.zip)
-
-(If you don't have iTunes installed, you must install Apple's Bonjour : [Bonjour for Windows installer](https://developer.apple.com/softwarelicensing/agreements/bonjour.php#bonjourwin) or [Here](http://www.softpedia.com/get/Office-tools/Other-Office-Tools/Bonjour.shtml) by SOFTPEDIA)
-
 [Spout Controls](http://spout.zeal.co/download-spoutcontrols/)
+
+[Spout to NDI](https://github.com/leadedge/leadedge.github.io/raw/downloads/SpoutToNDI_2006.zip)
 
 ## Another useful tool : Augmenta Area2Osc (only protocol V1 !)
 
@@ -52,6 +50,6 @@ download : https://github.com/Theoriz/Augmenta-Area2Osc/releases
 
 source : https://github.com/Theoriz/Augmenta-Area2Osc
 
-Optional app to trigger OSC messages depending of the people’s position in the scene
+Trig OSC messages depending of the people’s position in the scene
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/area2osc.gif|alt=area2osc]]
