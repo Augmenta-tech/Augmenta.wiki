@@ -4,7 +4,7 @@ Hello world ! Here is the space for getting the documentation, SDK/libs, example
 
 Website : [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
-Discord :  [https://discord.gg/Xu4HnNJbFN](https://discord.gg/Xu4HnNJbFN)
+Discord :  [https://discord.gg/ErWESYXR9x](https://discord.gg/ErWESYXR9x)
 
 FAQ : [https://github.com/Theoriz/Augmenta/wiki/FAQ](https://github.com/Theoriz/Augmenta/wiki/FAQ)
 
