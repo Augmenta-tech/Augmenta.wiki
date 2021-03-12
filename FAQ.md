@@ -8,7 +8,7 @@ No. The philosophy behind Augmenta is that it's free for the creators and artist
 
 ## Can I purchase it now ?
 
-Augmenta is not fully ready for mass sale yet. Until then, we are still providing the tech as part of a service containing space study, calibration, installation, and the tech purchase. Augmenta Dev Kits will soon be available and shortly after, the full product will be available for purchase directly from the website.
+Yes, you can purchase dev kits that are suitable for production from now on :) 
 
 ## Do you provide contents ?
 
