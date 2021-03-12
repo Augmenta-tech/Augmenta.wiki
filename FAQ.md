@@ -42,6 +42,7 @@ Cameras supported :
 LiDARs supported :
 - [Hokuyo UST-10LX](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
 - [Hokuyo UST-10LX-H01](https://www.sentekeurope.com/hokuyo-ust-10lx-scanning-laser-rangefinder)
+- Sick Lidars
 
 Deprecated :
 - [Asus Xtion](https://www.asus.com/3D-Sensor/Xtion_PRO_LIVE/)
