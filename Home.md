@@ -118,7 +118,8 @@ Creative people, workshoppers, advanced users, check those useful [tools](https:
 
 ## Contribute
 
-You can contribute ! 
+You can contribute !
+ 
 Join the community : [https://discord.gg/ErWESYXR9x](https://discord.gg/ErWESYXR9x)
 
 Help with the code !  [Contribution guide](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta-contribution-guide)
