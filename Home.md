@@ -16,6 +16,48 @@ FAQ : [https://github.com/Theoriz/Augmenta/wiki/FAQ](https://github.com/Theoriz/
 
 [Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
 
+## SDK/Libs and examples
+
+Please note that these libs and examples are community driven, they might not be all at the same advanced state.
+
+[Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
+
+[Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
+
+[Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
+
+[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
+
+[Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
+
+[AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
+
+[Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
+
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : [Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
+
+[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin) (beta)
+
+## Native support
+
+[SMODE](https://smode.fr/) : Available in pro version.
+
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
+
+## Software : Simulator
+
+Simulate moving people to test your content
+
+download : https://github.com/Theoriz/Augmenta-Simulator/releases
+
+source : https://github.com/Theoriz/Augmenta-Simulator
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
+
+## Tools
+
+Creative people, workshoppers, advanced users, check those useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
+
 ### Data
 
 ```
@@ -74,49 +116,6 @@ FAQ : [https://github.com/Theoriz/Augmenta/wiki/FAQ](https://github.com/Theoriz/
 ```
 
 Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
-
-
-## SDK/Libs and examples
-
-Please note that these libs and examples are community driven, they might not be all at the same advanced state.
-
-[Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
-
-[Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
-
-[Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
-
-[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
-
-[Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
-
-[AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
-
-[Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
-
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : [Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
-
-[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin) (beta)
-
-## Native support
-
-[SMODE](https://smode.fr/) : Available in pro version.
-
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
-
-## Software : Simulator
-
-Simulate moving people to test your content
-
-download : https://github.com/Theoriz/Augmenta-Simulator/releases
-
-source : https://github.com/Theoriz/Augmenta-Simulator
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
-
-## Tools
-
-Creative people, workshoppers, advanced users, check those useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
 
 ## Contribute
 
