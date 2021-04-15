@@ -123,4 +123,4 @@ You can contribute !
  
 Join the community : [https://discord.gg/ErWESYXR9x](https://discord.gg/ErWESYXR9x)
 
-Help with the code !  [Contribution guide](http://fr.slideshare.net/DavidAlexandreCHANEL/augmenta-contribution-guide)
+Help with the code !  [Contribution guide](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
