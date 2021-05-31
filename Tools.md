@@ -6,7 +6,7 @@ If you are doing an Augmenta workshop you will need those tools :
 
 # Audio
 
-[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin) (beta)
+[Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer)
 
 Download Chataigne example : [https://github.com/Theoriz/chataigne-augmenta-to-midi-example](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
 
