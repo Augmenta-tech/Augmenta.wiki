@@ -36,6 +36,8 @@ Please note that these libs and examples are community driven, they might not be
 
 [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : [Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
 
+[Max4Live / M4L](https://maxforlive.com/) :[Base plugin example](https://github.com/Theoriz/Augmenta-Max4L-Example)
+
 [Ableton Live](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
 
 ## Native support
