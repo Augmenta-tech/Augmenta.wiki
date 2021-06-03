@@ -38,7 +38,7 @@ Please note that these libs and examples are community driven, they might not be
 
 [Ableton Live / Max4Live (M4L)](https://maxforlive.com/) : [Example plugin and source](https://github.com/Theoriz/Augmenta-Max4L-Example)
 
-[Ableton Live](https://www.ableton.com/ tool for creation) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
+[Ableton Live (tool for creation)](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
 
 ## Native support
 
