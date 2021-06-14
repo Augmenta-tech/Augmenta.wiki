@@ -26,6 +26,8 @@ Please note that these libs and examples are community driven, they might not be
 
 [Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
 
+[Notch](https://www.notch.one/) : [Example](https://github.com/Theoriz/Augmenta-notch-example)
+
 [Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
 [Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
