@@ -132,7 +132,7 @@ Fusion software specific information
 
 ### Augmenta JSON Protocol v2.0  
 
-The first category of messages is for information related to augmenta objects, there's 3 very similar types of object messages:
+Enter, update and leave object packets share the same architecture
   
 When an object enters the scene
 
@@ -180,7 +180,9 @@ When an object is updated
 ```
 {"object": 
      { "update": {
+
          ...
+
          }
      }
 }  
@@ -191,38 +193,10 @@ When an object leaves the scene
 ```
 {"object": 
      { "leave": {
-          "frame": frame,
-          "id": id,
-          "oid": oid,
-          "age": age,
-          "centroid": {
-               "x": centroid.x,
-               "y": centroid.y
-          },
-          "velocity": {
-               "x": velocity.x,
-               "y": velocity.y
-          },
-          "orientation": orientation,
-          "boundingRect": {
-               "x": boundingRect.x,
-               "y": boundinRect.y,
-               "width": boundingRect.width,
-               "height": boundingRect.height,
-               "rotation": boundingRect.rotation
-          },
-          "height": height,
-          "extra": {
-               "frame": extra.frame,
-               "id": extra.id,
-               "oid": extra.oid,
-               "highest": {                     
-                    "x": extra.highest.x,
-                    "y": extra.highest.y
-               },
-               "distance": extra.distance,
-               "reflectivity": extra.reflectivity
-          }
+
+         ...
+
+         }
      }
 }  
 ```
