@@ -180,38 +180,8 @@ When an object is updated
 ```
 {"object": 
      { "update": {
-          "frame": frame,
-          "id": id,
-          "oid": oid,
-          "age": age,
-          "centroid": {
-               "x": centroid.x,
-               "y": centroid.y
-          },
-          "velocity": {
-               "x": velocity.x,
-               "y": velocity.y
-          },
-          "orientation": orientation,
-          "boundingRect": {
-               "x": boundingRect.x,
-               "y": boundinRect.y,
-               "width": objboundingRect.width,
-               "height": boundingRect.height,
-               "rotation": boundingRect.rotation
-          },
-          "height": height,
-          "extra": {
-               "frame": extra.frame,
-               "id": extra.id,
-               "oid": extra.oid,
-               "highest": {                     
-                    "x": extra.highest.x,
-                    "y": extra.highest.y
-               },
-               "distance": extra.distance,
-               "reflectivity": extra.reflectivity
-          }
+         ...
+         }
      }
 }  
 ```
