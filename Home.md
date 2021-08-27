@@ -66,6 +66,8 @@ Creative people, workshoppers, advanced users, check those useful [tools](https:
 
 ### Augmenta OSC Protocol v2.0
 
+When an object enters, is updated or leaves the scene
+
 ```
 /object/enter   arg0 arg1 ... argN
 /object/update  arg0 arg1 ... argN
@@ -90,22 +92,6 @@ where args are :
     13: boundingRect.rotation (float 0:360)// With respect to horizontal axis right counterclockwise
     14: height (float)                     // Height of the object (in m) (absolute)
 
-/scene   arg0 arg1 ... argN
-
-    0: frame (int)                         // Scene frame number
-    1: objectCount (int)                   // Number of objects
-    2: scene.width (float)                 // Size (in m)
-    3: scene.height (float)
-
-/fusion   arg0 arg1 ... argN
-
-    0: videoOut.offset.x (float)           // Offset from scene top left (in m)
-    1: videoOut.offset.y (float)
-    2: videoOut.width (float)              // Size (in m)
-    3: videoOut.height (float)
-    4: videoOut.widthInPixels (int)        // Resolution (in pixels)
-    5: videoOut.heightInPixels (int)
-
 /object/enter/extra   arg0 arg1 ... argN
 /object/update/extra  arg0 arg1 ... argN
 /object/leave/extra   arg0 arg1 ... argN
@@ -117,6 +103,30 @@ where args are :
     4: highest.y (float 0:1)
     5: distance (float)                    // Sensor distance (in m)
     6: reflectivity (float)                // Reflection value from Lidar sensor
+```
+
+Scene information
+
+```
+/scene   arg0 arg1 ... argN
+
+    0: frame (int)                         // Scene frame number
+    1: objectCount (int)                   // Number of objects
+    2: scene.width (float)                 // Size (in m)
+    3: scene.height (float)
+```
+
+Fusion software specific information
+
+```
+/fusion   arg0 arg1 ... argN
+
+    0: videoOut.offset.x (float)           // Offset from scene top left (in m)
+    1: videoOut.offset.y (float)
+    2: videoOut.width (float)              // Size (in m)
+    3: videoOut.height (float)
+    4: videoOut.widthInPixels (int)        // Resolution (in pixels)
+    5: videoOut.heightInPixels (int)
 
 ```
 
@@ -124,7 +134,7 @@ where args are :
 
 The first category of messages is for information related to augmenta objects, there's 3 very similar types of object messages:
   
-When an object enters the scene :
+When an object enters the scene
 
 ```
 {"object": 
@@ -165,7 +175,7 @@ When an object enters the scene :
 }  
 ```
 
-When an object is updated :
+When an object is updated
 
 ```
 {"object": 
@@ -206,7 +216,7 @@ When an object is updated :
 }  
 ```
   
-When an object leaves the scene :
+When an object leaves the scene
   
 ```
 {"object": 
@@ -247,7 +257,7 @@ When an object leaves the scene :
 }  
 ```
   
-Scene information :
+Scene information
   
 ```
 {"scene": {
@@ -260,7 +270,7 @@ Scene information :
 }
 ```
   
-Fusion video information :
+Fusion software specific information
   
 ```
 {"fusion":
