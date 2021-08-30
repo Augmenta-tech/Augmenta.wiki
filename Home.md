@@ -26,13 +26,13 @@ Please note that these libs and examples are community driven, they might not be
 
 [Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
 
+[Javascript & WebGL](https://threejs.org/) : [Javascript lib and three.js example](https://github.com/Theoriz/Augmenta-js)
+
 [Notch](https://www.notch.one/) : [Example](https://github.com/Theoriz/Augmenta-notch-example)
 
 [Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
 [Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
-
-[AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
 
 [Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
 
@@ -41,6 +41,8 @@ Please note that these libs and examples are community driven, they might not be
 [Ableton Live / Max4Live (M4L)](https://maxforlive.com/) : [Example plugin and source](https://github.com/Theoriz/Augmenta-Max4L-Example)
 
 [Ableton Live (tool for creation)](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
+
+[AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
 
 ## Native support
 
