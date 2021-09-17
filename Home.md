@@ -134,8 +134,6 @@ Fusion software specific information
 
 ### Augmenta JSON Protocol v2.0  
 
-Enter, update and leave object packets share the same architecture
-  
 When an object enters the scene
 
 ```
@@ -177,7 +175,7 @@ When an object enters the scene
 }  
 ```
 
-When an object is updated
+When an object is updated (same format than enters)
 
 ```
 {"object": 
