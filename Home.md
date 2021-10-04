@@ -131,6 +131,11 @@ Fusion software specific information
     5: videoOut.heightInPixels (int)
 
 ```
+Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
+
+### Augmenta TUIO Protocol
+
+Standard [TUIO](https://www.tuio.org/) protocol with /scene and /fusion messages from the [OSC protocol](https://github.com/Theoriz/Augmenta/wiki/Home/_edit#augmenta-osc-protocol-v20)
 
 ### Augmenta JSON Protocol v2.0  
 
@@ -232,8 +237,6 @@ Fusion software specific information
      }
 }
 ```
-
-Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
 ## Contribute
 
