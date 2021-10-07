@@ -34,7 +34,7 @@ source : https://github.com/Theoriz/Augmenta-Simulator
 
 ## Examples and SDK/Libs
 
-Receive the simulator data in your creative tool of choice :
+Receive the simulator data in your creative tool of choice
 
 (Please note that these libs and examples are community driven, they might not be all at the same state of completion.)
 
