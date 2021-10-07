@@ -2,13 +2,13 @@
 
 Hello world ! Here is the space to get started for creative content. Docs, examples, protocol, and resources.
 
-Resources:
+Resources :
 
-[Main Github](https://github.com/Theoriz/Augmenta)
+[Main Github entry point](https://github.com/Theoriz/Augmenta)
 
 [Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
 
-Community
+Community :
 
 [Join the Discord (community support)](https://discord.gg/ErWESYXR9x)
 
