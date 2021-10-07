@@ -74,6 +74,8 @@ Creative people, workshopers, advanced users, check those useful [tools](https:/
 
 You can contribute !
  
-[Join the community on Discord !)](https://discord.gg/ErWESYXR9x)
+[Join the community on Discord !](https://discord.gg/ErWESYXR9x)
 
-Help with the code : [Contribution guide to implement an Augmenta library](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
+And help with the code 👍 
+
+[Contribution guide to implement your Augmenta library or plugin](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
