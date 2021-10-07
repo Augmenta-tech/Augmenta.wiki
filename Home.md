@@ -20,8 +20,6 @@ Community :
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
 
-[Node specification sheet](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20Specification%20sheet.pdf)
-
 ## SDK/Libs and examples
 
 Please note that these libs and examples are community driven, they might not be all at the same advanced state.
