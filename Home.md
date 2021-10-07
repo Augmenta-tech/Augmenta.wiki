@@ -76,4 +76,4 @@ You can contribute !
  
 [Join the community on Discord !)](https://discord.gg/ErWESYXR9x)
 
-Help with the code !  [Contribution guide](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
+Help with the code : [Contribution guide to implement an Augmenta library](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
