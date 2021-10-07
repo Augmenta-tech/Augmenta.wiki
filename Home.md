@@ -2,13 +2,13 @@
 
 Hello world ! Here is the space to get started for creative content. Docs, examples, protocol, and resources.
 
-Resources :
+## Resources
 
 [Main Github entry point](https://github.com/Theoriz/Augmenta)
 
 [Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
 
-Community :
+## Community
 
 [Join the Discord (community support)](https://discord.gg/ErWESYXR9x)
 
@@ -16,11 +16,11 @@ Community :
 
 [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
-## Documentation
+## Docs
 
 [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
 
-## SDK/Libs and examples
+## Examples and SDK/Libs
 
 Please note that these libs and examples are community driven, they might not be all at the same advanced state.
 
