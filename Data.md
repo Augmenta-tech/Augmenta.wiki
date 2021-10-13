@@ -80,7 +80,7 @@ As the TUIO protocol doesn't allow us to send both the bounding box and the cent
 | x, y, z   | centroid.x, centroid.y, height/10         | boundingRect.x, boundingRect.y, height/20          |
 | a, b, c   | orientation, 0, 0                         | boundingRect.rotation, 0, 0                        |
 | w, h, d   | -                                         | boundingRect.width, boundingRect.height, height/10 |
-| f, v      | -                                         | $w \times h$, $w \times h \times d$                |
+| f, v      | -                                         | w x h, w x h x d                                   |
 | X, Y, Z   | velocity.x, velocity.y, 0                 | velocity.x, velocity.y, 0                          |
 | A, B, C   | 0, 0, 0                                   | 0, 0, 0                                            |
 | m         | 0                                         | 0                                                  |
@@ -94,7 +94,7 @@ Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 | s         | Session ID (temporary objcet ID)                        | ```int32```              |
 | i         | Class ID (e.g. marker ID)                               | ```int32```              |
 | x, y, z   | Position                                                | ```float32``` [0,1]      |
-| a, b, c   | Angle                                                   | ```float32``` [0,$2\pi$] |
+| a, b, c   | Angle                                                   | ```float32``` [0,2PI]    |
 | w, h, d   | Dimension                                               | ```float32``` [0,1]      |
 | f, v      | Area, Volume                                            | ```float32``` [0,1]      |
 | X, Y, Y   | Velocity vector (motion speed and direction)            | ```float32```            |
@@ -104,12 +104,12 @@ Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 
 Presets are implemented in fusion to help you choose the best TUIO format:
 
-| Presets            | Supported Descriptors | Supported Dimensions  | Default   | Description                         |
-|--------------------|:---------------------:|:---------------------:|:---------:|:-----------------------------------:|
-| None               | Cursor, Blob, Object  | 2D, 2.5D, 3D          | -         | -                                   |
-| Minimal            | Cursor                | 2D                    | 2D Cursor | -                                   |
-| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob | Best fit for augmenta's data        |
-| Notch              | Cursor, Object, Blob  | 2D                    | 2D Blob   | Supported formats in Notch          |
+| Presets            | Supported Descriptors | Supported Dimensions  | Default   | Description                    |
+|--------------------|-----------------------|-----------------------|-----------|--------------------------------|
+| None               | Cursor, Blob, Object  | 2D, 2.5D, 3D          | -         | -                              |
+| Minimal            | Cursor                | 2D                    | 2D Cursor | -                              |
+| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob | Best fit for augmenta's data   |
+| Notch              | Cursor, Object, Blob  | 2D                    | 2D Blob   | Supported formats in Notch     |
 | Touch Designer     | Cursor, Object, Blob  | 2D, 2.5D, 3D          | 3D Blob   | Supported formats in Touch Designer |
 
 By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same port, on the contrary they are set to different values for Notch's preset.
