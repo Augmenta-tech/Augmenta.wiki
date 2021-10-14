@@ -60,13 +60,14 @@ _(Please note that these libs and examples are community driven, they might not 
 
 ## Software : Simulator
 
-Simulate moving people to test your content
+> Simulate moving people to test your content
 
-download : https://github.com/Theoriz/Augmenta-Simulator/releases
+- download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
-source : https://github.com/Theoriz/Augmenta-Simulator
+- source : https://github.com/Theoriz/Augmenta-Simulator
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulateur_4.gif|alt=simulator]]
 
 
 ## Tools
