@@ -69,11 +69,13 @@ Legacy protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Le
 
 ### Augmenta TUIO Protocol
 
-Standard [TUIO 1.1](https://www.tuio.org/?specification) protocol with /scene and /fusion messages from the OSC protocol on two ports.
+Standard [TUIO 1.1](https://www.tuio.org/?specification) protocol plus /scene and /fusion messages from the OSC protocol.
 
-As the TUIO protocol doesn't allow us to send both the bounding box and the centroid position and orientation, only bounding box informations are sent for blob descriptors, whereas for cursor and object descriptors, centroid informations are sent. Here is the correspondence table between Augmenta data and TUIO data: 
+As the TUIO protocol doesn't support sending both the bounding box and the centroid position and orientation, only the bounding box information are sent with the blob descriptors mode. In the case of cursor and object descriptors mode, the centroid information is sent.
 
-| TUIO      | Augmenta (cursor and object)              | Augmenta (blob)                                    |
+Here is the correspondence table between Augmenta data and TUIO data:
+
+| TUIO      | Augmenta (cursor and object TUIO mode)    | Augmenta (blob TUIO mode)                          |
 |-----------|-------------------------------------------|----------------------------------------------------|
 | s         | id                                        | id                                                 |  
 | i         | oid                                       | oid                                                |
@@ -104,15 +106,15 @@ Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 
 Presets are implemented in fusion to help you choose the best TUIO format:
 
-| Presets            | Supported Descriptors | Supported Dimensions  | Default   | Description                    |
+| Presets            | Supported descriptors | Supported dimensions  | Default   | Description                    |
 |--------------------|-----------------------|-----------------------|-----------|--------------------------------|
 | None               | Cursor, Blob, Object  | 2D, 2.5D, 3D          | -         | -                              |
 | Minimal            | Cursor                | 2D                    | 2D Cursor | -                              |
-| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob | Best fit for augmenta's data   |
+| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob | Best fit for Augmenta's data   |
 | Notch              | Cursor, Object, Blob  | 2D                    | 2D Blob   | Supported formats in Notch     |
 | Touch Designer     | Cursor, Object, Blob  | 2D, 2.5D, 3D          | 3D Blob   | Supported formats in Touch Designer |
 
-By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same port, on the contrary they are set to different values for Notch's preset.
+Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
 
 ### Augmenta JSON Protocol v2.0  
 
