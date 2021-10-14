@@ -80,18 +80,20 @@ Creative people, workshopers, advanced users, check those useful [tools](https:/
 
 ## Contribute
 
-You can contribute !
- 
-[Join the community on Discord !](https://discord.gg/ErWESYXR9x)
+> Share with the community on : 
 
-And help with the code 👍 
+[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
+
+
+> Follow tutorials and see examples here : 
+
+[![Augmenta Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)  
+
+> And help with the code 👍 
 
 [Contribution guide to implement your Augmenta library or plugin](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
 
-## Resources
-
+> Main Github : 
 
 [Main Github entry point](https://github.com/Theoriz/Augmenta)
-
-[Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
 
