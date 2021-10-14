@@ -71,7 +71,7 @@ Legacy OSC protocols can be found [here](https://github.com/Theoriz/Augmenta/wik
 
 Standard [TUIO 1.1](https://www.tuio.org/?specification) protocol plus /scene and /fusion messages from the OSC protocol.
 
-Note : TUIO Protocol does not give acess to the complete data collection from the Augmenta protocol. As the TUIO protocol doesn't support sending both the bounding box and the centroid position and orientation, only the bounding box information are sent with the blob descriptors mode. In the case of cursor and object descriptors mode, the centroid information is sent.
+Note : TUIO Protocol does not give access to the complete data collection from the Augmenta protocol. As the TUIO protocol doesn't support sending both the bounding box and the centroid position and orientation, only the bounding box information are sent with the blob descriptors mode. In the case of cursor and object descriptors mode, the centroid information is sent.
 
 Here is the correspondence table between Augmenta data and TUIO data:
 
