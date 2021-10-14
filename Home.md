@@ -45,7 +45,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
 
-- Native support
+> Native support
 
 [SMODE](https://smode.fr/) : Available in pro version.
 
