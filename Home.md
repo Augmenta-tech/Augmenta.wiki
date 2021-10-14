@@ -45,20 +45,16 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
 
-## Native support
+- Native support
 
 [SMODE](https://smode.fr/) : Available in pro version.
 
 [Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
 
 
-## Docs
-
-[General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
-
-[Data protocol](https://github.com/Theoriz/Augmenta/wiki/Data)
-
 ## Software : Simulator
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simu1.gif|alt=simulator]]
 
 > Simulate moving people to test your content
 
@@ -67,7 +63,15 @@ _(Please note that these libs and examples are community driven, they might not 
 - source : https://github.com/Theoriz/Augmenta-Simulator
 
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulateur_4.gif|alt=simulator]]
+
+
+## Documentation
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/doc.gif|alt=presentation]]
+
+- [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
+
+- [Data protocol](https://github.com/Theoriz/Augmenta/wiki/Data)
 
 
 ## Tools
