@@ -1,46 +1,25 @@
-Hello world ! 
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Banniere3.jpg|alt=augmenta]]
 
-Here is the space to get started for creative content. Docs, examples, protocol, and resources.
+[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
+[![Augmenta Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)   
+
+
+> Hello world ! Here is the space to get started for creative content. Docs, examples, protocol, and resources.
 
 
 ## Augmenta
-
 Augmenta is a sensorless tracking technology for creative applications. People and objects can be tracked without limitation of number of people or area size. The tracking data are provided by the 3D camera network through open protocols (osc, posistagenet) compatible with most creative softwares. The technology has been designed for events or permanent installations in mind.
 
-## Resources
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
+> See what you can do with Augmenta here : https://www.youtube.com/watch?v=Bswps0tFLqs
 
-[Main Github entry point](https://github.com/Theoriz/Augmenta)
-
-[Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
-
-
-## Community
-
-[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
-
-[www.augmenta-tech.com](https://www.augmenta-tech.com)
-
-## Docs
-
-[General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
-
-[Data protocol](https://github.com/Theoriz/Augmenta/wiki/Data)
-
-## Software : Simulator
-
-Simulate moving people to test your content
-
-download : https://github.com/Theoriz/Augmenta-Simulator/releases
-
-source : https://github.com/Theoriz/Augmenta-Simulator
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
+> Our Website : https://augmenta-tech.com/
 
 ## Examples and SDK/Libs
 
-Receive the simulator data in your creative tool of choice
+Augmenta is compatible with most creative software. Receive the simulator data in your creative tool of choice
 
-(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)
+_(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
 [Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
 
@@ -72,6 +51,24 @@ Receive the simulator data in your creative tool of choice
 
 [Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
 
+
+## Docs
+
+[General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
+
+[Data protocol](https://github.com/Theoriz/Augmenta/wiki/Data)
+
+## Software : Simulator
+
+Simulate moving people to test your content
+
+download : https://github.com/Theoriz/Augmenta-Simulator/releases
+
+source : https://github.com/Theoriz/Augmenta-Simulator
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simulator2.gif|alt=simulator]]
+
+
 ## Tools
 
 Creative people, workshopers, advanced users, check those useful [tools](https://github.com/Theoriz/Augmenta/wiki/Tools)
@@ -85,3 +82,11 @@ You can contribute !
 And help with the code 👍 
 
 [Contribution guide to implement your Augmenta library or plugin](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
+
+## Resources
+
+
+[Main Github entry point](https://github.com/Theoriz/Augmenta)
+
+[Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
+
