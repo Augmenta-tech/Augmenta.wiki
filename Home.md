@@ -1,6 +1,11 @@
-## Welcome
+Hello world ! 
 
-Hello world ! Here is the space to get started for creative content. Docs, examples, protocol, and resources.
+Here is the space to get started for creative content. Docs, examples, protocol, and resources.
+
+
+## Augmenta
+
+Augmenta is a sensorless tracking technology for creative applications. People and objects can be tracked without limitation of number of people or area size. The tracking data are provided by the 3D camera network through open protocols (osc, posistagenet) compatible with most creative softwares. The technology has been designed for events or permanent installations in mind.
 
 ## Resources
 
@@ -8,11 +13,10 @@ Hello world ! Here is the space to get started for creative content. Docs, examp
 
 [Youtube channel (tutorials and examples)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)
 
+
 ## Community
 
-[Join the Discord (community support)](https://discord.gg/ErWESYXR9x)
-
-[Instagram](https://www.instagram.com/augmenta.tech/)
+[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
 
 [www.augmenta-tech.com](https://www.augmenta-tech.com)
 
