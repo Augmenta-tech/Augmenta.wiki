@@ -69,13 +69,13 @@ _(Please note that these libs and examples are community driven, they might not 
 
 
 
-## Documentation
+## Docs
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/doc.gif|alt=presentation]]
 
 - [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
 
-- [Data protocol](https://github.com/Theoriz/Augmenta/wiki/Data)
+- [Data protocols](https://github.com/Theoriz/Augmenta/wiki/Data)
 
 
 ## Tools
@@ -84,20 +84,20 @@ Creative people, workshopers, advanced users, check those useful [tools](https:/
 
 ## Contribute
 
-> Share with the community on : 
+> Share with the community :
 
 [![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
 
 
-> Follow tutorials and see examples here : 
+> Follow tutorials and examples : 
 
 [![Augmenta Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)  
 
-> And help with the code 👍 
+> Help with the code 👍 
 
-[Contribution guide to implement your Augmenta library or plugin](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
+[Contribution guide to implement your own Augmenta lib or plugin](https://github.com/Theoriz/Augmenta/wiki/Contribution-guide)
 
 > Main Github : 
 
-[Main Github entry point](https://github.com/Theoriz/Augmenta)
+[Github entry point](https://github.com/Theoriz/Augmenta)
 
