@@ -13,7 +13,7 @@ Make any space and surface react, whatever the size and the number of people. Yo
 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
-> See what you can do with Augmenta here : https://www.youtube.com/watch?v=Bswps0tFLqs
+> Watch the video : https://www.youtube.com/watch?v=Bswps0tFLqs
 
 > Website : [www.augmenta-tech.com](https://augmenta-tech.com/)
 
