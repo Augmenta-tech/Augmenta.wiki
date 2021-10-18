@@ -15,7 +15,9 @@ Augmenta is a sensorless tracking technology for creative applications. People a
 
 > Our Website : https://augmenta-tech.com/
 
-## Examples and SDK/Libs
+## Softwares Supported : examples and SDK/Libs
+
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
 
 Augmenta is compatible with most creative software. Receive the simulator data in your creative tool of choice
 
