@@ -4,22 +4,24 @@
 [![Augmenta Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)   
 
 
-> Hello world ! Here is the space to get started for creative content. Docs, examples, protocol, and resources.
+> Hello world ! Here is the space to start creating with Augmenta. Docs, examples, protocol, and resources.
 
 
-## Augmenta
-Augmenta is a sensorless tracking technology for creative applications. People and objects can be tracked without limitation of number of people or area size. The tracking data are provided by the 3D camera network through open protocols (osc, posistagenet) compatible with most creative softwares. The technology has been designed for events or permanent installations in mind.
+## The tech
+Augmenta is a sensorless tracking solution to easily bring interactivity to immersive spaces, shows and virtual production.
+Make any space and surface react, whatever the size and the number of people. Your creativity is the limit.
+
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
 > See what you can do with Augmenta here : https://www.youtube.com/watch?v=Bswps0tFLqs
 
-> Our Website : https://augmenta-tech.com/
+> Website : [www.augmenta-tech.com](https://augmenta-tech.com/)
 
-## Softwares Supported : examples and SDK/Libs
+## Supported softwares : examples and SDK/Libs
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
 
-Augmenta is compatible with most creative software. Receive the simulator data in your creative tool of choice
+Augmenta is compatible with most creative softwares. Start up the simulator, receive the data, and get started !
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
@@ -58,7 +60,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/simu1.gif|alt=simulator]]
 
-> Simulate moving people to test your content
+> Simulate moving objects to test your content
 
 - download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
