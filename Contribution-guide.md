@@ -1,5 +1,7 @@
 # Augmenta contribution guide
 
+Download the complete guide with schematics [here](https://drive.google.com/file/d/17Q2e351sqeH5cRz7ULJ-ahtPfqv_Y4pw/view?usp=sharing)
+
 Implementing an Augmenta library (addon, module, node, object...) for your usual tool is pretty easy and should be done according to the guidelines below.
 
 This document describes some specifications about the basic features each Augmenta library should offer. It ensures that users won't be lost when changing from one tool to another and allows code to be easily ported.
