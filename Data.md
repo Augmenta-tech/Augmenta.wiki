@@ -2,9 +2,9 @@
 
 ### Augmenta OSC Protocol v2.0
 
-When an object enters, is updated or leaves the scene
-
 All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
+
+When an object enters, is updated or leaves the scene
 
 ```
 /object/enter   arg0 arg1 ... argN
