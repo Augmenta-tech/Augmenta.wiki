@@ -8,8 +8,7 @@
 
 
 ## The tech
-Augmenta is a sensorless tracking solution to easily bring interactivity to immersive spaces, shows and virtual production.
-Make any space and surface react, whatever the size and the number of people. Your creativity is the limit.
+Augmenta is a tracking solution to easily bring interactivity to any project. Make every space and surface become reactive, whatever the size and number of people, and work with your usual tool of choice !
 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
