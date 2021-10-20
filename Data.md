@@ -2,7 +2,7 @@
 
 ### Augmenta OSC Protocol v2.0
 
-All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
+Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
 When an object enters, is updated or leaves the scene
 
@@ -120,7 +120,7 @@ Note : By default, OSC and TUIO are sent on the same port for Touch Designer's p
 
 ### Augmenta JSON Protocol v2.0  
 
-All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
+Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
 When an object enters the scene
 
