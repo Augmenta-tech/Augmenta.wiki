@@ -8,7 +8,7 @@
 
 
 ## The tech
-Augmenta is a tracking solution to easily bring interactivity to any project. Make every space and surface become reactive, whatever the size and number of people, and work with your usual tool of choice !
+Augmenta is a tracking solution to easily bring interactivity to any project. Make every space and surface become reactive, whatever the size and number of people. On the tech side, use Augmenta Fusion for managing your nodes and sensors, calibrating the space and send the fused data to the creative content. On the creative side, use the simulator to simulate the space and send the data to your usual tool of choice.
 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
