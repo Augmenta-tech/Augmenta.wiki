@@ -77,4 +77,4 @@ Some other nice example:
 
 ## Sharing
 
-When you start working on your library, addon or plugin, or even when it is not fully ready, do not hesitate to contact us at contact@theoriz.com so we can add it to the official repositories and documentation and help you share it with the world.
+When you start working on your library, addon or plugin, or even when it is not fully ready, do not hesitate to contact us at contact@augmenta-tech.com so we can add it to the official repositories and documentation and help you share it with the world.
