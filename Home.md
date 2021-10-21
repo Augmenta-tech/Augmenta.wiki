@@ -76,6 +76,8 @@ _(Please note that these libs and examples are community driven, they might not 
 
 - [General presentation](https://github.com/Theoriz/Augmenta/raw/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
 
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/protocol.png|alt=presentation]]
+
 - [Data protocols](https://github.com/Theoriz/Augmenta/wiki/Data)
 
 
