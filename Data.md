@@ -1,6 +1,6 @@
 ## Data
 
-### Augmenta OSC Protocol v2.0
+### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v2.0
 
 Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
@@ -118,7 +118,7 @@ Presets are implemented in fusion to help you choose the best TUIO format:
 
 Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
 
-### Augmenta JSON Protocol v2.0  
+### Augmenta [JSON](https://www.json.org) Protocol v2.0  
 
 Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
