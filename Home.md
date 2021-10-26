@@ -30,7 +30,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)
 
-[Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
+[Touch designer](https://derivative.ca/) : [Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo) and [Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)
 
 [Notch](https://www.notch.one/) : [Example](https://github.com/Theoriz/Augmenta-notch-example)
 
