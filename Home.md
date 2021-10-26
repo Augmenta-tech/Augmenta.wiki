@@ -26,15 +26,17 @@ Augmenta is compatible with most creative softwares. Start up the simulator, rec
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
-[Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity)
+[Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity asset](https://github.com/Theoriz/AugmentaUnity)
 
-[Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal lib](https://github.com/Theoriz/AugmentaUnreal)
+[Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)
 
 [Touch designer](https://derivative.ca/) : [Examples and Tox](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)
 
-[Javascript & WebGL](https://threejs.org/) : [Javascript lib and three.js example](https://github.com/Theoriz/Augmenta-js)
-
 [Notch](https://www.notch.one/) : [Example](https://github.com/Theoriz/Augmenta-notch-example)
+
+[vvvv](https://vvvv.org/) : [Example](https://github.com/Augmenta-tech/VVVV.augmenta-example) and [node](https://github.com/Augmenta-tech/VVVV.Augmenta)
+
+[Javascript & WebGL](https://threejs.org/) : [Javascript lib and three.js example](https://github.com/Theoriz/Augmenta-js)
 
 [Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
