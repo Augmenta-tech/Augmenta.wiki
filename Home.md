@@ -32,11 +32,11 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Touch designer](https://derivative.ca/) : [Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo) and [Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)
 
-[Notch](https://www.notch.one/) : [Example](https://github.com/Theoriz/Augmenta-notch-example)
+[Notch](https://www.notch.one/) : [Examples](https://github.com/Theoriz/Augmenta-notch-example)
 
 [vvvv](https://vvvv.org/) : [Example](https://github.com/Augmenta-tech/VVVV.augmenta-example) and [node](https://github.com/Augmenta-tech/VVVV.Augmenta)
 
-[Javascript & WebGL](https://threejs.org/) : [Javascript lib and three.js example](https://github.com/Theoriz/Augmenta-js)
+[Javascript & WebGL](https://threejs.org/) : [Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)
 
 [Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
