@@ -34,13 +34,11 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Notch](https://www.notch.one/) : [Examples](https://github.com/Theoriz/Augmenta-notch-example)
 
-[vvvv](https://vvvv.org/) : [Example](https://github.com/Augmenta-tech/VVVV.augmenta-example) and [node](https://github.com/Augmenta-tech/VVVV.Augmenta)
+[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
 [Javascript & WebGL](https://threejs.org/) : [Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)
 
-[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
-
-[Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
+[vvvv](https://vvvv.org/) : [Example](https://github.com/Augmenta-tech/VVVV.augmenta-example) and [node](https://github.com/Augmenta-tech/VVVV.Augmenta)
 
 [Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
 
@@ -51,6 +49,8 @@ _(Please note that these libs and examples are community driven, they might not 
 [Ableton Live (tool for creation)](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
 
 [AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
+
+[Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
 
 ### Native support
 
