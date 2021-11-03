@@ -34,7 +34,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Notch](https://www.notch.one/) : [Examples](https://github.com/Theoriz/Augmenta-notch-example)
 
-[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5): [Examples and lib](https://github.com/Theoriz/AugmentaP5)
+[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
 
 [Javascript & WebGL](https://threejs.org/) : [Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)
 
