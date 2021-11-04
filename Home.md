@@ -26,31 +26,31 @@ Augmenta is compatible with most creative softwares. Start up the simulator, rec
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
-[Unity](https://unity.com/) : [Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity asset](https://github.com/Theoriz/AugmentaUnity)
+[Unity](https://unity.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity asset](https://github.com/Theoriz/AugmentaUnity)**
 
-[Unreal](https://www.unrealengine.com/) : [Examples](https://github.com/Theoriz/AugmentaUnreal-Demo) and [Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)
+[Unreal](https://www.unrealengine.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnreal-Demo)** and **[Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)**
 
-[Touch designer](https://derivative.ca/) : [Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo) and [Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner), with [Notch Block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)
+[Touch designer](https://derivative.ca/) : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** and **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, with **[Notch Block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
 
-[Notch](https://www.notch.one/) : [Examples](https://github.com/Theoriz/Augmenta-notch-example)
+[Notch](https://www.notch.one/) : **[Examples](https://github.com/Theoriz/Augmenta-notch-example)**
 
-[Processing](https://processing.org/) : [Examples and lib](https://github.com/Theoriz/AugmentaP5)
+[Processing](https://processing.org/) : **[Examples and lib](https://github.com/Theoriz/AugmentaP5)**
 
-[Javascript & WebGL](https://threejs.org/) : [Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)
+[Javascript & WebGL](https://threejs.org/) : **[Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)**
 
-[vvvv](https://vvvv.org/) : [Example](https://github.com/Augmenta-tech/VVVV.augmenta-example) and [node](https://github.com/Augmenta-tech/VVVV.Augmenta)
+[vvvv](https://vvvv.org/) : **[Example](https://github.com/Augmenta-tech/VVVV.augmenta-example)** and **[node](https://github.com/Augmenta-tech/VVVV.Augmenta)**
 
-[Max MSP](https://cycling74.com/) : [Example](https://github.com/Theoriz/Augmenta4Max)
+[Max MSP](https://cycling74.com/) : **[Example](https://github.com/Theoriz/Augmenta4Max)**
 
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : [Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : **[Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)**
 
-[Ableton Live / Max4Live (M4L)](https://maxforlive.com/) : [Example plugin and source](https://github.com/Theoriz/Augmenta-Max4L-Example)
+[Ableton Live / Max4Live (M4L)](https://maxforlive.com/) : **[Example plugin and source](https://github.com/Theoriz/Augmenta-Max4L-Example)**
 
-[Ableton Live (tool for creation)](https://www.ableton.com/) : [Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer) and [Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)
+[Ableton Live (tool for creation)](https://www.ableton.com/) : **[Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer)** and **[Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)**
 
-[AS3](https://get.adobe.com/air/) : [Example](https://github.com/Theoriz/AugmentaAS3)
+[AS3](https://get.adobe.com/air/) : **[Example](https://github.com/Theoriz/AugmentaAS3)**
 
-[Openframeworks](https://openframeworks.cc/) : [Examples and lib](https://github.com/Theoriz/ofxAugmenta)
+[Openframeworks](https://openframeworks.cc/) : **[Examples and lib](https://github.com/Theoriz/ofxAugmenta)**
 
 ### Native support
 
