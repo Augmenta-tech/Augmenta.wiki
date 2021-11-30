@@ -81,7 +81,7 @@ Here is the correspondence table between Augmenta data and TUIO data:
 |-----------|-------------------------------------------|----------------------------------------------------|
 | s         | id                                        | id                                                 |  
 | i         | oid                                       | oid                                                |
-| x, y, z   | centroid.x, centroid.y, height/10         | boundingRect.x, boundingRect.y, height/20          |
+| x, y, z   | centroid.x, centroid.y, height/20         | boundingRect.x, boundingRect.y, height/20          |
 | a, b, c   | orientation, 0, 0                         | boundingRect.rotation, 0, 0                        |
 | w, h, d   | -                                         | boundingRect.width, boundingRect.height, height/10 |
 | f, v      | -                                         | w x h, w x h x d                                   |
