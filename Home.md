@@ -20,21 +20,29 @@ On the tech side, get the nodes and sensors, and use Augmenta Fusion for nodes m
 
 ## Supported softwares : examples and SDK/Libs
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
-
 Augmenta is compatible with most creative softwares. Start up the simulator, receive the data, and get started !
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
-[Unity](https://unity.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity asset](https://github.com/Theoriz/AugmentaUnity)**
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
+
+### Native support/plugin
+
+[SMODE](https://smode.fr/) : Available directly in the software (pro version)
+
+[Notch](https://www.notch.one/) : Via TUIO, **[example](https://github.com/Theoriz/Augmenta-notch-example)**
+
+[Touch designer](https://derivative.ca/) : Via TUIO or OSC : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
+
+[Unity](https://unity.com/) : **[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity))
+
+[Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5)
+
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
+
+### 3rd party integration
 
 [Unreal](https://www.unrealengine.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnreal-Demo)** and **[Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)**
-
-[Touch designer](https://derivative.ca/) : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** and **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, with **[Notch Block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
-
-[Notch](https://www.notch.one/) : **[Examples](https://github.com/Theoriz/Augmenta-notch-example)**
-
-[Processing](https://processing.org/) : **[Examples and lib](https://github.com/Theoriz/AugmentaP5)**
 
 [Javascript & WebGL](https://threejs.org/) : **[Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)**
 
@@ -51,13 +59,6 @@ _(Please note that these libs and examples are community driven, they might not 
 [AS3](https://get.adobe.com/air/) : **[Example](https://github.com/Theoriz/AugmentaAS3)**
 
 [Openframeworks](https://openframeworks.cc/) : **[Examples and lib](https://github.com/Theoriz/ofxAugmenta)**
-
-### Native support
-
-[SMODE](https://smode.fr/) : Available in pro version.
-
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Use "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
-
 
 ## Software : Simulator
 
