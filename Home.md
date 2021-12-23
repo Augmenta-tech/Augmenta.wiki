@@ -20,11 +20,11 @@ On the tech side, get the nodes and sensors, and use Augmenta Fusion for nodes m
 
 ## Supported softwares : examples and SDK/Libs
 
+[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
+
 Augmenta is compatible with most creative softwares. Start up the simulator, receive the data, and get started !
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
-
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
 
 ### Native support/plugin
 
