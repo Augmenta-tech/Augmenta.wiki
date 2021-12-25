@@ -34,11 +34,11 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Touch designer](https://derivative.ca/) : Via TUIO or OSC : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
 
-[Unity](https://unity.com/) : **[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [Unity lib](https://github.com/Theoriz/AugmentaUnity))
+[Unity](https://unity.com/) : **[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [lib](https://github.com/Theoriz/AugmentaUnity))
 
-[Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5)
+[Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5))
 
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software. [Source](https://github.com/Theoriz/Augmenta-chataigne-module)
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software. (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
 
 ### 3rd party integration
 
