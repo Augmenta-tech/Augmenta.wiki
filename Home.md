@@ -40,6 +40,8 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software. (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
 
+[Openframeworks](https://openframeworks.cc/) : **[Examples and addons](https://github.com/Theoriz/ofxAugmenta)**
+
 ### 3rd party integration
 
 [Unreal](https://www.unrealengine.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnreal-Demo)** and **[Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)**
@@ -50,15 +52,15 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Max MSP](https://cycling74.com/) : **[Example](https://github.com/Theoriz/Augmenta4Max)**
 
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : **[Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)**
-
 [Ableton Live / Max4Live (M4L)](https://maxforlive.com/) : **[Example plugin and source](https://github.com/Theoriz/Augmenta-Max4L-Example)**
-
-[Ableton Live (tool for creation)](https://www.ableton.com/) : **[Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer)** and **[Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)**
 
 [AS3](https://get.adobe.com/air/) : **[Example](https://github.com/Theoriz/AugmentaAS3)**
 
-[Openframeworks](https://openframeworks.cc/) : **[Examples and lib](https://github.com/Theoriz/ofxAugmenta)**
+### Specific tool for creation
+
+[Ableton Live](https://www.ableton.com/) : **[Augmenta spatializer M4L plugin](https://maxforlive.com/library/device/7356/augmenta-single-spatializer)** and **[Source + processing visualizer](https://github.com/Theoriz/Augmenta-Max4L-spatializer-plugin)**
+
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/en) : **[Example Augmenta to midi for audio production](https://github.com/Theoriz/chataigne-augmenta-to-midi-example)**
 
 ## Software : Simulator
 
