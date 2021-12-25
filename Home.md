@@ -3,9 +3,7 @@
 [![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/augmenta.tech/)
 [![Augmenta Youtube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC4Cw9fxKz6aVYPQAUmHrPog)   
 
-
 > Hello world ! Here is the space to start creating with Augmenta. Docs, examples, protocol, and resources.
-
 
 ## The tech
 Augmenta is a tracking technology to easily bring interactivity to any project. Make every space and surface become reactive, whatever the size and number of people : your creativity is the limit.
@@ -34,11 +32,11 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Touch designer](https://derivative.ca/) : Via TUIO or OSC : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
 
-[Unity](https://unity.com/) : **[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [lib](https://github.com/Theoriz/AugmentaUnity))
+[Unity](https://unity.com/) : Click "**[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)**" in the software (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [lib](https://github.com/Theoriz/AugmentaUnity))
 
 [Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5))
 
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software. (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
 
 [Openframeworks](https://openframeworks.cc/) : **[Examples and addons](https://github.com/Theoriz/ofxAugmenta)**
 
