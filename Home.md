@@ -12,7 +12,7 @@ On the tech side, get the nodes and sensors, and use Augmenta Fusion for nodes m
 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/Augmenta-Showreel.gif|alt=showreel]]
-> Watch the video : https://www.youtube.com/watch?v=Bswps0tFLqs
+> Watch the video : [www.youtube.com/watch?v=Bswps0tFLqs](https://www.youtube.com/watch?v=Bswps0tFLqs)
 
 > Website : [www.augmenta.tech](https://augmenta.tech)
 
