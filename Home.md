@@ -77,7 +77,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/doc.gif|alt=presentation]]
 
-- [General presentation](https://github.com/Augmenta-tech/Augmenta/blob/gh-pages/Augmenta%20-%20General%20Presentation_en.pdf)
+- [General presentation](https://github.com/Augmenta-tech/Augmenta/blob/gh-pages/Augmenta.tech%20-%20General%20presentation.pdf)
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/protocol3.png|alt=presentation]]
 
