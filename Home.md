@@ -75,7 +75,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 ## Docs
 
-[[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/doc.gif|alt=presentation]]
+[[https://github.com/Augmenta-tech/Augmenta/blob/gh-pages/res/gif/makeAnythingInteractive%201.png|alt=presentation]]
 
 - [General presentation](https://github.com/Augmenta-tech/Augmenta/blob/gh-pages/Augmenta.tech%20-%20General%20presentation.pdf)
 
