@@ -16,7 +16,7 @@ On the tech side, get the nodes and sensors, and use Augmenta Fusion for nodes m
 
 > Website : [www.augmenta.tech](https://augmenta.tech)
 
-## Supported softwares : examples and SDK/Libs
+## Supported software : examples and SDK/Libs
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
 
