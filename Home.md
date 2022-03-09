@@ -92,7 +92,7 @@ Creative people, workshopers, advanced users, check those useful [tools](https:/
 
 > Share with the community :
 
-[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](www.instagram.com/augmenta.tech/)
+[![Augmenta Github](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ErWESYXR9x)      [![Augmenta Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/augmenta.tech/)
 
 
 > Follow tutorials and examples : 
