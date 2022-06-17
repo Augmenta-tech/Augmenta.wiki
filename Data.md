@@ -220,3 +220,107 @@ Fusion software specific information
      }
 }
 ```
+
+### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v3.0
+
+ // Describe axis and origin (image is best)
+
+Coordinates are in the metric system
+
+The osc is sent as a bundle for each frame
+
+i : int
+f : float
+other notations are float by default
+
+When an object enters, is updated or leaves the scene
+
+```
+/in/objX ...
+/up/objX  ...
+/out/objX ...
+
+where X is the slot number ID or sid, starting at 0 (// we confirm 0 ? // also add a dedicated page for slots)
+
+Why /in and /out ? // give explanation
+
+and where ... are :
+
+/uid i // unsigned int ? also add details in a separate page ?
+/frame i // frame id
+/ts t ? // timestamp // Do we go that route ?
+/conf f // confidence
+/pos x y z // 3D coord
+/nPos x y (normalized)
+/speed  x y z norm
+/nSpeed x y norm (normalized) // no z right ?
+/height f // Your height respective to the floor
+/orient f 
+/box ... // todo add low and height
+
+
+
+    0: frame (int)                         // Scene frame number
+    1: id (int)                            // id ex : 42th object to enter stage has id=42
+    2: oid (int)                           // Ordered id ex : if 3 objects on stage, 43th object can have oid=2 
+    3: age (float)                         // Alive time (in s)
+    4: centroid.x (float 0:1)              // Position projected to the ground (normalized)
+    5: centroid.y (float 0:1)               
+    6: velocity.x (float)                  // Speed and direction vector (in unit.s-1) (normalized)
+    7: velocity.y (float)
+    8: orientation (float 0:360)           // With respect to horizontal axis right (0° = (1,0)), rotate counterclockwise
+    		                  Estimation of the object orientation from its rotation and velocity
+    9: boundingRect.x (float 0:1)          // Bounding box center coord (normalized)	
+    10: boundingRect.y (float 0:1)       
+    11: boundingRect.width (float 0:1)     // Bounding box width (normalized)
+    12: boundingRect.height (float 0:1)
+    13: boundingRect.rotation (float 0:360)// With respect to horizontal axis right counterclockwise
+    14: height (float)                     // Height of the object (in m) (absolute)
+
+/object/enter/extra   arg0 arg1 ... argN
+/object/update/extra  arg0 arg1 ... argN
+/object/leave/extra   arg0 arg1 ... argN
+
+    0: frame (int)                         // Scene frame number        
+    1: id (int)                            // id ex : 42th object to enter scene has pid=42
+    2: oid (int)                           // Ordered id ex : if 3 object on stage, 43th object might have oid=2
+    3: highest.x (float 0:1)               // Highest point placement (normalized)
+    4: highest.y (float 0:1)
+    5: distance (float)                    // Sensor distance (in m)
+    6: reflectivity (float)                // Reflection value from Lidar sensor
+```
+
+Scene information
+
+```
+/scene ...
+
+where ... are
+
+/frame
+/ts
+/objs ... lists of obj ? // osc type ?
+/objNum i // number of objects
+/size w h // no z right ?
+/vid/size w h
+/vid/rPos x y // explain top left relative position to scene
+/vid/res w h // int pixels
+
+    0: frame (int)                         // Scene frame number
+    1: objectCount (int)                   // Number of objects
+    2: scene.width (float)                 // Size (in m)
+    3: scene.height (float)
+```
+
+Fusion software specific information
+
+```
+/fusion   arg0 arg1 ... argN
+
+    0: videoOut.offset.x (float)           // Offset from scene top left (in m)
+    1: videoOut.offset.y (float)
+    2: videoOut.width (float)              // Size (in m)
+    3: videoOut.height (float)
+    4: videoOut.widthInPixels (int)        // Resolution (in pixels)
+    5: videoOut.heightInPixels (int)
+
