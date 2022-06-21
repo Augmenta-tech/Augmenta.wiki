@@ -16,7 +16,7 @@ On the tech side, get the nodes and sensors, and use Augmenta Fusion for nodes m
 
 > Website : [www.augmenta.tech](https://augmenta.tech)
 
-## Supported software : examples and SDK/Libs
+## Software integrations : examples and SDK/Libs
 
 [[https://github.com/Theoriz/Augmenta/blob/gh-pages/res/gif/logo-banniere.png|alt=soft]]
 
@@ -24,7 +24,7 @@ Augmenta is compatible with most creative softwares. Start up the simulator, rec
 
 _(Please note that these libs and examples are community driven, they might not be all at the same state of completion.)_
 
-### Native support/plugin
+### Native support/Direct integration
 
 [SMODE](https://smode.fr/) : Available directly in the software (pro version)
 
