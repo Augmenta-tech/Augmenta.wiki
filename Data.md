@@ -223,20 +223,23 @@ Fusion software specific information
 
 ### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v3.0
 
-Coordinate system
+Each frame is sent as an udp osc bundle
+
+#### Notations
+
+- i : int
+- f : float (if not specified, type is float)
+
+#### Coordinate system
 
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
-
 - Origin : Top-left of detected plane
 - Axis : left-handed
 - System : metric
 
-Data : The osc is sent as a bundle for each frame
+#### Protocol
 
-Notations
-
-- i : int
-- f : float (if not specified, type is float)
+// TODO : to discuss about in and out management
 
 When an object enters, is updated or leaves the scene // Insert page : More about In and Out system
 
@@ -251,6 +254,7 @@ where N is the slot number ID (also called sid), starting by default at 0 // Ins
 and where ... are :
 
 ```
+/frame i                    // frame id (resets at MAX_INT32)
 /uid i                      // ex : 42th object to enter stage has id=43 (resets at MAX_INT32)
 /pos x y z                  // 3d coordinates, z : bottom of the bounding box
 /height f                   // Height, altitude of highest point
@@ -262,7 +266,6 @@ and where ... are :
 /box/euler r p y            // roll pitch yaw rotation in degree
 
 # Optional args
-/frame i                    // frame id (resets at MAX_INT32)
 /conf f                     // % of confidence [0-1]
 /box/quat x y z w           // quaternion
 
@@ -280,8 +283,8 @@ where ... are
 /size w h                   // Size
 /vid/res i i                // Resolution in pixels (square)
 /vid/size w h               // Video surface size (in m)
-/vid/off x y             // Offset from scene top left
-/objs ... lists of obj ? // osc type ?
+/vid/off x y                // Offset from scene top left
+/objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
 
 # Optional args
 /ts t                       // OSC timestamp format
