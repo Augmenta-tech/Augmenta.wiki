@@ -223,40 +223,48 @@ Fusion software specific information
 
 ### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v3.0
 
- // Describe axis and origin (image is best)
+Coordinate system
 
-Coordinates are in the metric system
+![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 
-The osc is sent as a bundle for each frame
+- Origin : Top-left of detected plane
+- Axis : left-handed
+- System : metric
 
-i : int
-f : float
-other notations are float by default
+Data : The osc is sent as a bundle for each frame
 
-When an object enters, is updated or leaves the scene
+Notations
+
+- i : int
+- f : float (if not specified, type is float)
+
+When an object enters, is updated or leaves the scene // Insert page : More about In and Out system
 
 ```
-/in/objX ...
-/up/objX  ...
-/out/objX ...
+/in/objN ...
+/up/objN  ...
+/out/objN ...
+```
 
-where X is the slot number ID or sid, starting at 0 (// we confirm 0 ? // also add a dedicated page for slots)
-
-Why /in and /out ? // give explanation
+where N is the slot number ID (also called sid), starting by default at 0 // Insert page : More about the slot ID algorithm
 
 and where ... are :
 
-/uid i // unsigned int ? also add details in a separate page ?
-/frame i // frame id
-/ts t ? // timestamp // Do we go that route ?
-/conf f // confidence
-/pos x y z // 3D coord
-/nPos x y (normalized)
-/speed  x y z norm
-/nSpeed x y norm (normalized) // no z right ?
-/height f // Your height respective to the floor
-/orient f 
-/box ... // todo add low and height
+```
+/uid i                      // ex : 42th object to enter stage has id=43 (resets at MAX_INT32)
+/pos x y z                  // 3d coordinates, z : bottom of the bounding box
+/height f                   // Height, altitude of highest point
+/vel x y z                  // velocity vector coordinates
+/speed f                    // norm in m/s
+/nPos x y                   // normalized position [0-1]
+/dir x y z                  // 3d coord of current direction
+/box x y z w h l            // x y z are the bottom center coordinates of the bounding box
+/box/euler r p y            // roll pitch yaw rotation in degree
+
+# Optional args
+/frame i                    // frame id (resets at MAX_INT32)
+/conf f                     // % of confidence [0-1]
+/box/quat x y z w           // quaternion
 
 ```
 
@@ -267,12 +275,15 @@ Scene information
 
 where ... are
 
-/frame i // Scene frame number
-/ts
+/frame i                    // frame id (resets at MAX_INT32)
+/objCount i                 // Number of objects
+/size w h                   // Size
+/vid/res i i                // Resolution in pixels (square)
+/vid/size w h               // Video surface size (in m)
+/vid/off x y             // Offset from scene top left
 /objs ... lists of obj ? // osc type ?
-/objNum i // Number of objects
-/size w h // no z right ? // Size (in m)
-/vid/size w h // Size (in m)
-/vid/rPos x y // explain top left relative position to scene // Offset from scene top left (in m)
-/vid/res w h // int Resolution (in pixels)
+
+# Optional args
+/ts t                       // OSC timestamp format
+
 ```
