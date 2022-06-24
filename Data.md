@@ -242,23 +242,23 @@ Each frame is sent as an udp osc bundle
 
 // TODO : to discuss about in and out management
 
-When an object enters, is updated or leaves the scene // Insert page : More about In and Out system
+When an object enters, is updated or leaves the scene
 
 ```
-/in/objN ...
-/up/objN  ...
-/out/objN ...
+/in/objN ...              // First frame
+/up/objN  ...             // Next frames
+/out/objN ...             // Last frame before exit
 ```
 
-where N is the slot number ID (also called sid), starting by default at 0 // Insert page : More about the slot ID algorithm
+where N is the object ID (also called sid or slot number ID), starting by default at 0 // Insert page : More about the slot ID algorithm
 
 and where ... are :
 
 ```
 /frame i                    // frame id (resets at MAX_INT32)
-/uid i                      // ex : 42th object to enter stage has id=43 (resets at MAX_INT32)
+/uid i                      // unique ID ex : 42th object to enter stage has id=43 (resets at MAX_INT32)
 /pos x y z                  // 3d coordinates, z : bottom of the bounding box
-/height f                   // Height, altitude of highest point
+/height f                   // height, altitude of highest point
 /vel x y z                  // velocity vector coordinates
 /speed f                    // norm in m/s
 /nPos x y                   // normalized position [0-1]
@@ -280,14 +280,14 @@ Scene information
 where ... are
 
 /frame i                    // frame id (resets at MAX_INT32)
-/objCount i                 // Number of objects
-/size w h                   // Size
-/vid/res i i                // Resolution in pixels (square)
-/vid/size w h               // Video surface size (in m)
-/vid/off x y                // Offset from scene top left
+/objCount i                 // number of objects
+/size w h                   // size
+/vid/res i i                // resolution in pixels (square)
+/vid/size w h               // video surface size (in m)
+/vid/off x y                // offset from scene top left
 /objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
 
 # Optional args
-/ts t                       // OSC timestamp format
+/ts t                       // timestamp
 
 ```
