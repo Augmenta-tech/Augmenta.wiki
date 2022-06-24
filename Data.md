@@ -229,6 +229,7 @@ Each frame is sent as an udp osc bundle
 
 - i : int
 - f : float (if not specified, type is float)
+- t : osc timestamp format
 
 #### Coordinate system
 
