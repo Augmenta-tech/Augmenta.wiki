@@ -245,9 +245,9 @@ Each frame is sent as an udp osc bundle
 When an object enters, is updated or leaves the scene
 
 ```
-/in/objN ...              // first frame
-/up/objN  ...             // next frames
-/out/objN ...             // last frame before exit
+/in/objN ...                // first frame
+/up/objN  ...               // next frames
+/out/objN ...               // last frame before exit
 ```
 
 where N is the object ID (also called sid or slot number ID), starting by default at 0 // Insert page : More about the slot ID algorithm
