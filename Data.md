@@ -283,7 +283,7 @@ where ... are
 ```
 /frame i                    // frame id (resets at MAX_INT32)
 /objCount i                 // number of objects
-/size w h                   // size
+/size w h                   // scene size
 /maxHeight z                // scene height
 /vid/res i i                // resolution in pixels (square)
 /vid/size w h               // video surface size (in m)
