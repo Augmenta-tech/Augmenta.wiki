@@ -257,13 +257,13 @@ and where ... are :
 ```
 /frame i                    // frame id (resets at MAX_INT32)
 /uid i                      // unique ID ex : 42th object to enter stage has id=41 (resets at MAX_INT32)
-/pos x y z                  // 3d coordinates, z : bottom of the bounding box
+/pos x y z                  // centroid 3d coordinates
 /height f                   // height, altitude of highest point
 /vel x y z                  // velocity vector coordinates
-/speed f                    // norm in m/s
-/nPos x y                   // normalized position [0-1]
+/speed f                    // velocity norm in m/s
+/nPos x y z                 // normalized position [0-1]
 /dir x y z                  // 3d coord of current direction
-/box x y z w h l            // x y z are the bottom center coordinates of the bounding box
+/box x y z w h l            // x y z are the coordinates of the center of the bounding box
 /box/euler r p y            // roll pitch yaw rotation in degree
 
 # Optional args
@@ -284,6 +284,7 @@ where ... are
 /frame i                    // frame id (resets at MAX_INT32)
 /objCount i                 // number of objects
 /size w h                   // size
+/maxHeight z                // scene height
 /vid/res i i                // resolution in pixels (square)
 /vid/size w h               // video surface size (in m)
 /vid/off x y                // offset from scene top left
