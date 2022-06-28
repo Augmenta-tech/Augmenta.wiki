@@ -250,49 +250,42 @@ When an object enters, is updated or leaves the scene
 /out/objN/...               // last frame before exit
 ```
 
-where N is the object ID (also called sid or slot number ID), starting by default at 0 // Insert page : More about the slot ID algorithm
+where N is the object ID (also called sid or slot number ID), starting by default at 0 // Insert page : More about the slot ID algorithm and where ... is
 
-and where ... are :
 
 ```
-/frame i                    // frame id (resets at MAX_INT32)
-/uid i                      // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/pos x y z                  // centroid position 3d coordinates
-/height f                   // height, altitude of highest point
-/velocity x y z             // velocity vector coordinates
-/speed f                    // velocity norm in m/s
-/direction x y z            // vector coordinates of current direction
-/box x y z w h l            // x y z are the coordinates of the center of the bounding box
-/box/euler r p y            // roll pitch yaw rotation in degree
+/frame i                          // frame id (resets at MAX_INT32)
+/uid i                            // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+/pos x y z                        // centroid position 3d coordinates
+/height f                         // height, altitude of highest point
+/velocity x y z                   // velocity vector coordinates
+/speed f                          // velocity norm in m/s
+/direction x y z                  // vector coordinates of current direction
+/box x y z w h l                  // x y z are the coordinates of the center of the bounding box
+/box/euler r p y                  // roll pitch yaw rotation in degree
 
 # Optional args
-/confidence f               // % of confidence [0-1]
-/box/quaternion x y z w     // quaternion
-/posX x                     // centroid X coordinate
-/posY y                     // centroid Y coordinate
-/posZ z                     // centroid Z coordinate
+/confidence f                     // % of confidence [0-1]
+/box/quaternion x y z w           // quaternion
+/posX x                           // centroid X coordinate
+/posY y                           // centroid Y coordinate
+/posZ z                           // centroid Z coordinate
 
 ```
 
 Scene information
 
 ```
-/scene/...
-```
-
-where ... are
-
-```
-/frame i                    // frame id (resets at MAX_INT32)
-/objCount i                 // number of objects
-/size w h                   // scene size
-/vid/res i i                // resolution in pixels (square)
-/vid/size w h               // video surface size (in m)
-/vid/offset x y             // offset from scene top left
-/objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
+scene/frame i                    // frame id (resets at MAX_INT32)
+scene/objCount i                 // number of objects
+scene/size w h                   // scene size
+scene/vid/res i i                // resolution in pixels (square)
+scene/vid/size w h               // video surface size (in m)
+scene/vid/offset x y             // offset from scene top left
+scene/objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
 
 # Optional args
-/timestamp t                // timestamp
-/maxHeight z                // scene max height for normalized value
+scene/timestamp t                // timestamp
+scene/maxHeight z                // scene max height for normalized value
 
 ```
