@@ -257,7 +257,7 @@ and where ... are :
 ```
 /frame i                    // frame id (resets at MAX_INT32)
 /uid i                      // unique ID ex : 42th object to enter stage has id=41 (resets at MAX_INT32)
-/pos x y z                  // centroid 3d coordinates
+/pos x y z                  // centroid position 3d coordinates
 /height f                   // height, altitude of highest point
 /velocity x y z             // velocity vector coordinates
 /speed f                    // velocity norm in m/s
@@ -266,7 +266,7 @@ and where ... are :
 /box/euler r p y            // roll pitch yaw rotation in degree
 
 # Optional args
-/confidence f                     // % of confidence [0-1]
+/confidence f               // % of confidence [0-1]
 /box/quaternion x y z w     // quaternion
 /posX x                     // centroid X coordinate
 /posY y                     // centroid Y coordinate
