@@ -259,15 +259,15 @@ and where ... are :
 /uid i                      // unique ID ex : 42th object to enter stage has id=41 (resets at MAX_INT32)
 /pos x y z                  // centroid 3d coordinates
 /height f                   // height, altitude of highest point
-/vel x y z                  // velocity vector coordinates
+/velocity x y z             // velocity vector coordinates
 /speed f                    // velocity norm in m/s
-/dir x y z                  // vector coordinates of current direction
+/direction x y z            // vector coordinates of current direction
 /box x y z w h l            // x y z are the coordinates of the center of the bounding box
 /box/euler r p y            // roll pitch yaw rotation in degree
 
 # Optional args
-/conf f                     // % of confidence [0-1]
-/box/quat x y z w           // quaternion
+/confidence f                     // % of confidence [0-1]
+/box/quaternion x y z w     // quaternion
 /posX x                     // centroid X coordinate
 /posY y                     // centroid Y coordinate
 /posZ z                     // centroid Z coordinate
@@ -286,13 +286,13 @@ where ... are
 /frame i                    // frame id (resets at MAX_INT32)
 /objCount i                 // number of objects
 /size w h                   // scene size
-/maxHeight z                // scene height
 /vid/res i i                // resolution in pixels (square)
 /vid/size w h               // video surface size (in m)
-/vid/off x y                // offset from scene top left
+/vid/offset x y             // offset from scene top left
 /objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
 
 # Optional args
-/ts t                       // timestamp
+/timestamp t                // timestamp
+/maxHeight z                // scene max height for normalized value
 
 ```
