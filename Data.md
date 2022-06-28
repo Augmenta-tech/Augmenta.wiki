@@ -256,7 +256,7 @@ and where ... are :
 
 ```
 /frame i                    // frame id (resets at MAX_INT32)
-/uid i                      // unique ID ex : 42th object to enter stage has id=41 (resets at MAX_INT32)
+/uid i                      // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
 /pos x y z                  // centroid position 3d coordinates
 /height f                   // height, altitude of highest point
 /velocity x y z             // velocity vector coordinates
