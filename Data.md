@@ -250,8 +250,8 @@ When an object enters, is updated or leaves the scene
 /out/objN/...               // last frame before exit
 ```
 
-where N is the object ID (also called sid or slot number ID), starting by default at 0 // Insert page : More about the slot ID algorithm and where ... is
-
+where N is the object id (also called sid or slot number ID starting by default at 0) // Insert page : More about the slot ID algorithm
+where ... is
 
 ```
 /frame i                          // frame id (resets at MAX_INT32)
@@ -276,16 +276,16 @@ where N is the object ID (also called sid or slot number ID), starting by defaul
 Scene information
 
 ```
-scene/frame i                    // frame id (resets at MAX_INT32)
-scene/objCount i                 // number of objects
-scene/size w h                   // scene size
-scene/vid/res i i                // resolution in pixels (square)
-scene/vid/size w h               // video surface size (in m)
-scene/vid/offset x y             // offset from scene top left
-scene/objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
+/scene/frame i                    // frame id (resets at MAX_INT32)
+/scene/objCount i                 // number of objects
+/scene/size w h                   // scene size
+/scene/vid/res i i                // resolution in pixels (square)
+/scene/vid/size w h               // video surface size (in m)
+/scene/vid/offset x y             // offset from scene top left
+/scene/objs ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
 
 # Optional args
-scene/timestamp t                // timestamp
-scene/maxHeight z                // scene max height for normalized value
+/scene/timestamp t                // timestamp
+/scene/maxHeight z                // scene max height for normalized value
 
 ```
