@@ -261,14 +261,16 @@ and where ... are :
 /height f                   // height, altitude of highest point
 /vel x y z                  // velocity vector coordinates
 /speed f                    // velocity norm in m/s
-/nPos x y z                 // normalized position [0-1]
-/dir x y z                  // 3d coord of current direction
+/dir x y z                  // vector coordinates of current direction
 /box x y z w h l            // x y z are the coordinates of the center of the bounding box
 /box/euler r p y            // roll pitch yaw rotation in degree
 
 # Optional args
 /conf f                     // % of confidence [0-1]
 /box/quat x y z w           // quaternion
+/posX x                     // centroid X coordinate
+/posY y                     // centroid Y coordinate
+/posZ z                     // centroid Z coordinate
 
 ```
 
