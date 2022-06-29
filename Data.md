@@ -257,7 +257,7 @@ where ... is
 ```
 /frame i                          // frame id (resets at MAX_INT32)
 /uid i                            // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/position x y z                   // centroid position 3d coordinates
+/pos x y z                        // centroid position 3d coordinates
 /height f                         // height, altitude of highest point
 /velocity x y z                   // velocity vector coordinates
 /speed f                          // velocity norm in m/s
@@ -268,9 +268,9 @@ where ... is
 # Optional args
 /confidence f                     // % of confidence [0-1]
 /box/quaternion x y z w           // quaternion
-/positionX x                      // centroid X coordinate
-/positionY y                      // centroid Y coordinate
-/positionZ z                      // centroid Z coordinate
+/pos/x x                          // centroid X coordinate
+/pos/y y                          // centroid Y coordinate
+/pos/z z                          // centroid Z coordinate
 
 ```
 
