@@ -1,0 +1,2 @@
+## About slod id algorithm
+
