@@ -233,9 +233,11 @@ Each frame is sent as an udp osc bundle
 
 #### Coordinate system
 
+Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable for the intended use.
+
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 - Origin : Top-left of detected plane
-- Axis : left-handed, Z up
+- Axis   : left-handed, Z up
 - System : metric
 
 #### Protocol
@@ -257,17 +259,16 @@ where ... is
 ```
 /frame i                          // frame id (resets at MAX_INT32)
 /uid i                            // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/pos x y z                        // centroid position 3d coordinates
-/height f                         // height, altitude of highest point
+/pos/xyz x y z                    // centroid position 3d coordinates
+/height f                         // height, altitude of highest point (alongside normal axis from plane)
 /velocity x y z                   // velocity vector coordinates
 /speed f                          // velocity norm in m/s
 /direction x y z                  // vector coordinates of current direction
-/box x y z w h l                  // x y z are the coordinates of the center of the bounding box
-/box/euler r p y                  // roll pitch yaw rotation in degree
+/box/dim x y z w h l              // x y z : bounding box center coordinates, w h l : length at x y z axis
+/box/rot r                        // rotation angle in deg (around normal axis from plane, 0° at top view horizontal axis, clockwise)
 
 # Optional args
 /confidence f                     // % of confidence [0-1]
-/box/quaternion x y z w           // quaternion
 /pos/x x                          // centroid X coordinate
 /pos/y y                          // centroid Y coordinate
 /pos/z z                          // centroid Z coordinate
