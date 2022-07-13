@@ -233,7 +233,7 @@ Each frame is sent as an udp osc bundle
 
 #### Coordinate system
 
-Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data.
+_Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data._
 
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 - Origin : Top-left of detected plane
