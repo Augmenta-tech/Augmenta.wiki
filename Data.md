@@ -252,7 +252,8 @@ When an object enters, is updated or leaves the scene
 /out/objN/...                     // last frame before exit
 ```
 
-where N is the object id (also called sid or slot number ID starting by default at 0) // Insert page : More about the slot ID algorithm
+where N is the object id (also called slot id) 
+_// Insert page : More about the slot ID algorithm_
 
 where ... is
 
