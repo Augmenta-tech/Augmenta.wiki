@@ -233,7 +233,7 @@ Each frame is sent as an udp osc bundle
 
 #### Coordinate system
 
-Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable for the intended use.
+Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data.
 
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 - Origin : Top-left of detected plane
@@ -260,12 +260,12 @@ where ... is
 /frame i                          // frame id (resets at MAX_INT32)
 /uid i                            // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
 /pos/xyz x y z                    // centroid position 3d coordinates
-/height f                         // height, altitude of highest point (alongside normal axis from plane)
+/height f                         // height, altitude of highest point (alongside normal axis from detected plane)
 /velocity x y z                   // velocity vector coordinates
 /speed f                          // velocity norm in m/s
-/direction x y z                  // vector coordinates of current direction
-/box/dim x y z w h l              // x y z : bounding box center coordinates, w h l : length at x y z axis
-/box/rot r                        // rotation angle in deg (around normal axis from plane, 0° at top view horizontal axis, clockwise)
+/direction x y z                  // vector coordinates of current direction (equivalent to velocity while moving)
+/box/dim x y z w h l              // x y z : bounding box center coordinates, w h l : length alongside x y z axis
+/box/rot r                        // rotation angle in deg (around normal axis from plane, 0° at top view horizontal axis, counterclockwise)
 
 # Optional args
 /confidence f                     // % of confidence [0-1]
@@ -280,11 +280,13 @@ Scene information
 ```
 /scene/frame i                    // frame id (resets at MAX_INT32)
 /scene/objCount i                 // number of objects
+/scene/pos x y z                  // scene top left 3d coordinate
 /scene/size w h                   // scene size
-/scene/video/res i i                // resolution in pixels (square)
-/scene/video/size w h               // video surface size (in m)
-/scene/video/offset x y             // offset from scene top left
-/scene/objects ... lists of obj ?    // osc type ? // TODO : TO DISCUSS
+/scene/video/pos x y z            // video top left 3d coordinate
+/scene/video/size w h             // video surface size (in m)
+/scene/video/res i i              // resolution in pixels (square)
+
+/scene/objects ... lists of obj ? // osc type ? // TODO : TO DISCUSS
 
 # Optional args
 /scene/timestamp t                // timestamp
