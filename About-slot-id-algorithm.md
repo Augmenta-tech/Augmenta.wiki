@@ -1,2 +1,4 @@
-## About slod id algorithm
+## Concept
+
+
 
