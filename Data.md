@@ -281,9 +281,9 @@ Scene information
 ```
 /scene/frame i                    // frame id (resets at MAX_INT32)
 /scene/objCount i                 // number of objects
-/scene/pos x y z                  // scene top left 3d coordinate
+/scene/pos x y z                  // scene center 3d coordinate
 /scene/size w h                   // scene size
-/scene/video/pos x y z            // video top left 3d coordinate
+/scene/video/pos x y z            // video center 3d coordinate
 /scene/video/size w h             // video surface size (in m)
 /scene/video/res i i              // resolution in pixels (square)
 
