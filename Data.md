@@ -284,7 +284,7 @@ Scene information
 /scene/pos x y z                  // scene center 3d coordinate
 /scene/size w h                   // scene size
 /scene/video/pos x y z            // video center 3d coordinate
-/scene/video/size w h             // video surface size (in m)
+/scene/video/size w h d           // video surface size (in m)
 /scene/video/res i i              // resolution in pixels (square)
 
 /scene/objects ... lists of obj ? // osc type ? // TODO : TO DISCUSS
@@ -294,9 +294,9 @@ Scene information
 /scene/maxHeight z                // scene max height for normalized value
 
 ```
-### Limitations
+#### Limitations
 
-This osc protocol is designed for quick and easy implementation and integration. This comes at the expense of precision. Here are some limitations.
+The osc protocol is designed for quick and easy use. This comes at the expense of precision and performance. Here are some limitations.
 - Only one angle of rotation for the bounding box is supported
 - 0° rotation (bounding box) is defined around the horizontal axis, which has some limitations regarding to the potential position with an angle of the scene
 - Scene does not have any rotation angle in space
