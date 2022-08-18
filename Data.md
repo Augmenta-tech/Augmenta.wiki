@@ -266,7 +266,7 @@ where ... is
 /speed f                          // velocity norm in m/s
 /direction x y z                  // vector coordinates of current direction (equivalent to velocity while moving)
 /box/dim x y z w h l              // x y z : bounding box center coordinates, w h l : length alongside x y z axis
-/box/rot r                        // rotation angle in deg (around normal axis from plane, 0° at top view horizontal axis, counterclockwise)
+/box/rot r                        // rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
 
 # Optional args
 /confidence f                     // % of confidence [0-1]
