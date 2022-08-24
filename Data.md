@@ -269,7 +269,6 @@ where ... is
 /box/rot r                        // rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
 
 # Optional args
-/confidence f                     // % of confidence [0-1]
 /pos/x x                          // centroid X coordinate
 /pos/y y                          // centroid Y coordinate
 /pos/z z                          // centroid Z coordinate
