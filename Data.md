@@ -285,7 +285,7 @@ Scene information
 /scene/size w h d                 // scene size
 /scene/video/pos x y z            // video center 3d coordinate
 /scene/video/size w h d           // video surface size (in m)
-/scene/video/res i i        // resolution in pixels (square)
+/scene/video/res i i              // resolution in pixels (square)
 
 # Optional args
 /scene/timestamp t                // timestamp
