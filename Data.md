@@ -243,6 +243,7 @@ _Note : This is the current internal coordinate system of Augmenta, the origin a
 #### Protocol
 
 // TODO : to discuss about in and out management
+/scene/objects ... lists of obj ? // osc type ? // TODO : TO DISCUSS
 
 When an object enters, is updated or leaves the scene
 
@@ -265,8 +266,8 @@ where ... is
 /velocity x y z                   // velocity vector coordinates
 /speed f                          // velocity norm in m/s
 /direction x y z                  // vector coordinates of current direction (equivalent to velocity while moving)
-/box/dim x y z w h l              // x y z : bounding box center coordinates, w h l : length alongside x y z axis
-/box/rot r                        // rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
+/box/size x y z w h l             // x y z : bounding box center coordinates, w h l : length alongside x y z axis
+/box/angle r                      // rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
 
 # Optional args
 /pos/x x                          // centroid X coordinate
@@ -284,9 +285,7 @@ Scene information
 /scene/size w h d                 // scene size
 /scene/video/pos x y z            // video center 3d coordinate
 /scene/video/size w h d           // video surface size (in m)
-/scene/video/res i i              // resolution in pixels (square)
-
-/scene/objects ... lists of obj ? // osc type ? // TODO : TO DISCUSS
+/scene/video/res i i        // resolution in pixels (square)
 
 # Optional args
 /scene/timestamp t                // timestamp
