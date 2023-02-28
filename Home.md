@@ -26,23 +26,23 @@ _(Please note that these libs and examples are community driven, they might not 
 
 ### Native support/Direct integration
 
+[Unreal](https://www.unrealengine.com/) : Get the **[Unreal market plugin](https://www.unrealengine.com/marketplace/en-US/product/live-link-augmenta)** and try it with the [example project](https://github.com/Augmenta-tech/UnrealLiveLinkAugmenta-Demo)
+
+[Unity](https://unity.com/) : Get the **[Asset Store plugin](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** and try it with the [example project](https://github.com/Theoriz/AugmentaUnity-Demo)
+
+[Notch](https://www.notch.one/) : native support, **[example project](https://github.com/Theoriz/Augmenta-notch-example)**
+
+[Touch designer](https://derivative.ca/) : native support (TUIO), **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)**, advanced OSC data with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)** plugin, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
+
 [SMODE](https://smode.fr/) : Available directly in the software (pro version)
 
-[Notch](https://www.notch.one/) : Via TUIO, **[example](https://github.com/Theoriz/Augmenta-notch-example)**
-
-[Touch designer](https://derivative.ca/) : Via TUIO or OSC : **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)** with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)**, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
-
-[Unity](https://unity.com/) : Click "**[Asset Store](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)**" in the software (source :  [examples](https://github.com/Theoriz/AugmentaUnity-Demo) and [lib](https://github.com/Theoriz/AugmentaUnity))
-
-[Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5))
-
-[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Click "Get more modules" in the software (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
-
-[Openframeworks](https://openframeworks.cc/) : **[Examples and addons](https://github.com/Theoriz/ofxAugmenta)**
+[Chataigne](https://benjamin.kuperberg.fr/chataigne/) : Get it through the module browser, click on "Get more modules" in the software (source : [osc module](https://github.com/Augmenta-tech/Augmenta-chataigne-module), [websocket module](https://github.com/Augmenta-tech/Augmenta-chataigne-websocket-module))
 
 ### 3rd party integration
 
-[Unreal](https://www.unrealengine.com/) : **[Examples](https://github.com/Theoriz/AugmentaUnreal-Demo)** and **[Unreal plugin](https://github.com/Theoriz/AugmentaUnreal)**
+[Openframeworks](https://openframeworks.cc/) : **[Examples and addons](https://github.com/Theoriz/ofxAugmenta)**
+
+[Processing](https://processing.org/) : Click "Add Library" in the software (source : [examples and lib](https://github.com/Theoriz/AugmentaP5))
 
 [Javascript & WebGL](https://threejs.org/) : **[Javascript lib + three.js examples](https://github.com/Theoriz/Augmenta-js)**
 
