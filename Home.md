@@ -30,9 +30,9 @@ _(Please note that these libs and examples are community driven, they might not 
 
 [Unity](https://unity.com/) : Get the **[Asset Store plugin](https://assetstore.unity.com/packages/tools/integration/augmenta-for-unity-206658)** and try it with the [example project](https://github.com/Theoriz/AugmentaUnity-Demo)
 
-[Notch](https://www.notch.one/) : native support, **[example project](https://github.com/Theoriz/Augmenta-notch-example)**
+[Notch](https://www.notch.one/) : native support, try with the **[example project](https://github.com/Theoriz/Augmenta-notch-example)**
 
-[Touch designer](https://derivative.ca/) : native support (TUIO), **[Examples](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)**, advanced OSC data with **[Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner)** plugin, example with **[Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)**
+[Touch designer](https://derivative.ca/) : native support (TUIO), try the **[example project](https://github.com/Theoriz/Augmenta-TouchDesigner-Demo)**, advanced use with OSC data with the [Tox](https://github.com/Augmenta-tech/Augmenta-TouchDesigner) plugin, example with [Notch block](https://github.com/Augmenta-tech/Notch-with-Data-in-TD)
 
 [SMODE](https://smode.fr/) : Available directly in the software (pro version)
 
