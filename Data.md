@@ -240,13 +240,21 @@ _Note : This is the current internal coordinate system of Augmenta, the origin a
 - Axis   : left-handed, Z up
 - System : metric
 
+#### Notable improvements:
+
+- Better adapted to OSC support (simplicity of parsing in nodal software)
+- Robust point deletion mechanism (no need to have a timeout to clear objects if no update is received)
+
 #### Protocol
 
-// TODO : to discuss about in and out management
-/scene/objects ... lists of obj ? // osc type ? // TODO : TO DISCUSS
+This protocol is designed for 2 types of use:
 
-When an object enters, is updated or leaves the scene
+- protocol easy to exploit for nodal creation software
+- protocol easy to understand and to support in software that allows scripting and that allows to be robust
 
+We have two types of bundles. The first one is sent to each frame, it contains the information of all the objects in the scene and the frame number. The second one contains the information of the scene (its size, its position etc), it is sent at a frequency of 10 Hz. 
+
+##### Objects information bundle
 ```
 /in/objN/...                      // first frame
 /up/objN/...                      // next frames
@@ -292,6 +300,12 @@ Scene information
 /scene/maxHeight z                // scene max height for normalized value
 
 ```
+#### Uses
+
+When we can't script, we can use the weight value as an alpha value of an asset that would represent the user (1.0 when an object is correctly detected, 0.0 when it disappears, alpha value can vary [0,1] depending on the detection quality).
+
+When we can script/program, we can use the /frame/objlist message to remove all objects that are not part of this list. This is a global state of all currently active objects. This information is transmitted to each frame, so if we lose one of them we can have the information in the next frame.
+
 #### Limitations
 
 The osc protocol is designed for quick and easy use. This comes at the expense of precision and performance. Here are some limitations.
