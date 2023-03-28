@@ -410,7 +410,7 @@ When we can't script, we can use the weight value as an alpha value of an asset 
 
 When we can script/program, we can use the /frame/objlist message to remove all objects that are not part of this list. This is a global state of all currently active objects. This information is transmitted to each frame, so if we lose one of them we can have the information in the next frame.
 
-It is possible to change the sending addresses. For example, you can change /N/pos/abs to /N/position/abs
+It is possible to change the sending addresses. For example, you can change /N/pos/abs to /N/position/abs.
 
 #### Limitations
 
