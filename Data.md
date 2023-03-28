@@ -240,7 +240,7 @@ _Note : This is the current internal coordinate system of Augmenta, the origin a
 - Axis   : left-handed, Z up
 - System : metric
 
-#### Notable improvements:
+#### Notable improvements
 
 - Better adapted to OSC support (simplicity of parsing in nodal software)
 - Robust point deletion mechanism (no need to have a timeout to clear objects if no update is received)
@@ -255,51 +255,155 @@ This protocol is designed for 2 types of use:
 We have two types of bundles. The first one is sent to each frame, it contains the information of all the objects in the scene and the frame number. The second one contains the information of the scene (its size, its position etc), it is sent at a frequency of 10 Hz. 
 
 ##### Objects information bundle
+
+You can choose between absolute or relative arguments. You can also can check a case to have split coordinates, if it is unchecked you received one line information for x, y and z.
+ 
 ```
-/in/objN/...                      // first frame
-/up/objN/...                      // next frames
-/out/objN/...                     // last frame before exit
+// Object updates must be packed into bundles. Each bundle must include a frame id as well as the list of the active objects for this frame. 
+
+# Bundle header 
+/frame/id i                    // frame id (0 is reserved, resets at MAX_INT32)
+
+# Objects updates (in same bundle)
+## Mandatory args
+
+### When relative and split are unchecked
+/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+/N/pos/abs x y z               // centroid position 3d coordinates          //  only send one of
+
+### if relative and split are both checked for example
+/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+/N/pos/rel/x x                 // centroid X coordinate
+/N/pos/rel/y y                 // centroid Y coordinate
+/N/pos/rel/z z                 // centroid Z coordinate
+
+## Optional args
+/N/height f                    // height, altitude of highest point (alongside normal axis from detected plane)
+/N/velocity x y z              // velocity vector coordinates
+/N/speed f                     // velocity norm in m/s
+/N/weight w                    // confidence value
+/N/state                       // state of the object (enter, leave, update)
+/N/box/angle r                 // WARNING CoordSys ! rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
+/N/direction x y z             // vector coordinates of current direction (equivalent to velocity while moving)
+
+### If relative is unchecked
+/N/box/abs x y z w h l         // x y z : bounding box center coordinates, w h l : length alongside x y z axis
+
+### ... and split is checked
+/N/box/abs/x x 
+/N/box/abs/y y
+/N/box/abs/z z
+
+### If relative is unchecked
+/N/box/rel x y z w h l         // bounding box in relative coordinates
+
+### ... and split is checked
+/N/box/rel/x x
+/N/box/rel/y y
+/N/box/rel/z z
+
+## Bundle end
+/frame/numobj i                // number of objects
+/frame/objlist i...            // list of objects in the scene
 ```
 
-where N is the object id (also called slot id) 
+where N is the object id (also called slot id), starting at index 1.
 _// Insert page : More about the slot ID algorithm_
 
 where ... is
 
-```
-/frame i                          // frame id (resets at MAX_INT32)
-/uid i                            // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/pos/xyz x y z                    // centroid position 3d coordinates
-/height f                         // height, altitude of highest point (alongside normal axis from detected plane)
-/velocity x y z                   // velocity vector coordinates
-/speed f                          // velocity norm in m/s
-/direction x y z                  // vector coordinates of current direction (equivalent to velocity while moving)
-/box/size x y z w h l             // x y z : bounding box center coordinates, w h l : length alongside x y z axis
-/box/angle r                      // rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
-
-# Optional args
-/pos/x x                          // centroid X coordinate
-/pos/y y                          // centroid Y coordinate
-/pos/z z                          // centroid Z coordinate
+##### Scene information bundle
 
 ```
+# At least 10Hz
+/scene/pos x y z               // scene center 3d coordinate
+/scene/size w h d              // scene size
 
-Scene information
+# Optional scene infos also at least 10Hz
+/scene/video/pos x y z         // video center 3d coordinate
+/scene/video/size w h d        // video surface size (in m)
+/scene/video/res i i           // resolution in pixels (square)
+
+/scene/zoneN/abs x y z
+/scene/zoneN/rel x y z
+/scene/zoneN/size w l h
+/scene/zoneN/relsize w l h
+
+# Optional 'event' message
+/scene/clear                   // reset signal -> clear all points
 
 ```
-/scene/frame i                    // frame id (resets at MAX_INT32)
-/scene/objCount i                 // number of objects
-/scene/pos x y z                  // scene center 3d coordinate
-/scene/size w h d                 // scene size
-/scene/video/pos x y z            // video center 3d coordinate
-/scene/video/size w h d           // video surface size (in m)
-/scene/video/res i i              // resolution in pixels (square)
 
-# Optional args
-/scene/timestamp t                // timestamp
-/scene/maxHeight z                // scene max height for normalized value
+##### Example sequence
 
 ```
+// clear signal sent on (re)connection
+scene/clear
+
+// scene infos bundle @10Hz and when (re)connecting
+{ 
+scene/pos     0 0 0         //scene info
+scene/size      10 15 3       //scene info
+}
+
+...   // a lot of frames are received
+
+# another method to clear the scene
+{
+scene/frm 1
+scene/numobj 0
+scn/objlist
+}
+
+# objects update bundle
+{
+/frame/id    21375       // update frame nbr
+
+/1/uid       13
+/1/pos/rel   0.21 0.08 0.4
+/1/height    1.78
+/1/velocity  0.8 0.72 0.0
+/1/speed     1.114
+/1/box       0.7 0.45 1.78
+/1/box/angle 50.3
+/1/weight    0.8
+/1/state     update
+
+/2/uid    34
+/2/pos/rel   0.95 0.2 0.35
+/2/height    1.6
+/2/velocity  0.52 0.4 0.0
+/2/speed     0.656
+/2/box       0.7 0.45 1.78
+/2/box/angle 110
+/2/wgt    0.0
+/2/stt    leave
+
+/4/uid    512
+/4/pos/rel   0.53  0.29 0.4  
+... // other infos
+/4/weight    0.1
+/4/state   enter
+
+frame/numobj 4
+frame/objlist  13 34 512 147  // objects list, so we can clear whatever is not in this list
+}
+
+# second bundle for this update
+{
+/frame/id   21375
+
+/5/uid      147
+/5/pos/rel   0.5 0.5 0.5
+...
+/5/weight    1.0
+/5/state    update
+
+frame/numobj 4
+frame/objlist  13 34 512 147
+}
+```
+
 #### Uses
 
 When we can't script, we can use the weight value as an alpha value of an asset that would represent the user (1.0 when an object is correctly detected, 0.0 when it disappears, alpha value can vary [0,1] depending on the detection quality).
