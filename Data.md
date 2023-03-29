@@ -328,8 +328,12 @@ where ... is
 /scene/zoneN/rel x y z
 /scene/zoneN/size w l h
 /scene/zoneN/relsize w l h
+```
 
-# Optional 'event' message
+##### Event Bundle
+
+```
+# sent when installing the server and activating the Clear Scene trigger.
 /scene/clear                   // reset signal -> clear all points
 
 ```
@@ -342,8 +346,8 @@ scene/clear
 
 // scene infos bundle @10Hz and when (re)connecting
 { 
-scene/pos     0 0 0         //scene info
-scene/size      10 15 3       //scene info
+scene/pos     0 0 0           //scene info
+scene/size    10 15 3         //scene info
 }
 
 ...   // a lot of frames are received
@@ -357,7 +361,7 @@ scn/objlist
 
 # objects update bundle
 {
-/frame/id    21375       // update frame nbr
+/frame/id    21375           // update frame nbr
 
 /1/uid       13
 /1/pos/rel   0.21 0.08 0.4
