@@ -269,7 +269,7 @@ You can choose between absolute or relative arguments. You can also can check a 
 
 ### When relative and split are unchecked
 /N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/N/pos/abs x y z               // centroid position 3d coordinates          //  only send one of
+/N/pos/abs x y z               // centroid position 3d coordinates
 
 ### if relative and split are both checked for example
 /N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
