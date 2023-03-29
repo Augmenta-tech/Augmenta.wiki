@@ -333,7 +333,7 @@ where ... is
 ##### Event Bundle
 
 ```
-# sent when installing the server and activating the Clear Scene trigger.
+# sent when installing the server and activating the Clean Scene trigger.
 /scene/clear                   // reset signal -> clear all points
 
 ```
@@ -346,8 +346,8 @@ scene/clear
 
 // scene infos bundle @10Hz and when (re)connecting
 { 
-scene/pos     0 0 0           //scene info
-scene/size    10 15 3         //scene info
+scene/pos     0 0 0            //scene info
+scene/size    10 15 3          //scene info
 }
 
 ...   // a lot of frames are received
@@ -361,7 +361,7 @@ scn/objlist
 
 # objects update bundle
 {
-/frame/id    21375           // update frame nbr
+/frame/id    21375             // update frame nbr
 
 /1/uid       13
 /1/pos/rel   0.21 0.08 0.4
@@ -390,7 +390,7 @@ scn/objlist
 /4/state   enter
 
 frame/numobj 4
-frame/objlist  13 34 512 147  // objects list, so we can clear whatever is not in this list
+frame/objlist  13 34 512 147   // objects list, so we can clear whatever is not in this list
 }
 
 # second bundle for this update
