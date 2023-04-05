@@ -354,9 +354,9 @@ scene/size    10 15 3          //scene info
 
 # another method to clear the scene
 {
-scene/frm 1
+scene/frame 1
 scene/numobj 0
-scn/objlist
+scene/objlist
 }
 
 # objects update bundle
@@ -380,8 +380,8 @@ scn/objlist
 /2/speed     0.656
 /2/box       0.7 0.45 1.78
 /2/box/angle 110
-/2/wgt    0.0
-/2/stt    leave
+/2/weight    0.0
+/2/state    leave
 
 /4/uid    512
 /4/pos/rel   0.53  0.29 0.4  
