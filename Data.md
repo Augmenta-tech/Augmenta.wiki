@@ -260,6 +260,8 @@ You can choose between absolute or relative arguments. You can also can check a 
  
 ```
 // Object updates must be packed into bundles. Each bundle must include a frame id as well as the list of the active objects for this frame. 
+// You can choose to receive split bundles with a maximum size of 1432 bytes. 
+// In this case, several bundles can have the same frame id and the list of all objects present in the scene is given at the end of each bundle.
 
 # Bundle header 
 /frame/id i                    // frame id (0 is reserved, resets at MAX_INT32)
@@ -267,44 +269,39 @@ You can choose between absolute or relative arguments. You can also can check a 
 # Objects updates (in same bundle)
 ## Mandatory args
 
-### When relative and split are unchecked
-/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/N/pos/abs x y z               // centroid position 3d coordinates
+### When split is unchecked
+/au/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+au//N/pos x y z                   // centroid position 3d coordinates
 
-### if relative and split are both checked for example
-/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-/N/pos/rel/x x                 // centroid X coordinate
-/N/pos/rel/y y                 // centroid Y coordinate
-/N/pos/rel/z z                 // centroid Z coordinate
+### if split is checked
+/au/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+/au/N/pos/x x                     // centroid X coordinate
+/au/N/pos/y y                     // centroid Y coordinate
+/au/N/pos/z z                     // centroid Z coordinate
 
 ## Optional args
-/N/height f                    // height, altitude of highest point (alongside normal axis from detected plane)
-/N/velocity x y z              // velocity vector coordinates
-/N/speed f                     // velocity norm in m/s
-/N/weight w                    // confidence value
-/N/state                       // state of the object (enter, leave, update)
-/N/box/angle r                 // WARNING CoordSys ! rotation angle in deg (counterclockwise around normal axis from plane, 0° at top view horizontal axis)
-/N/direction x y z             // vector coordinates of current direction (equivalent to velocity while moving)
+/au/N/height f                    // height, altitude of highest point (alongside normal axis from detected plane)
+/au/N/speed/dir x y z             // normalized velocity vector
+/au/N/speed/val f                 // magnitude of the velocity vector in m/s
+/au/N/presence w                  // 0 means the point just arrived or left, 1 means the point is fully in the scene
+/au/N/state                       // state of the object (in, out, up)
+/au/N/box/rot r                   // WARNING CoordSys ! rotation angle in deg (counterclockwise around normal axis from floor plane, 0° at top view horizontal axis)
 
-### If relative is unchecked
-/N/box/abs x y z w h l         // x y z : bounding box center coordinates, w h l : length alongside x y z axis
+### If split is unchecked
+/au/N/box/pos x y z                // x y z : bounding box center coordinates
+/au/N/box/size x y z               // x y z : length alongside x y z axis
 
-### ... and split is checked
-/N/box/abs/x x 
-/N/box/abs/y y
-/N/box/abs/z z
-
-### If relative is unchecked
-/N/box/rel x y z w h l         // bounding box in relative coordinates
-
-### ... and split is checked
-/N/box/rel/x x
-/N/box/rel/y y
-/N/box/rel/z z
+### if split is checked
+/au/N/box/pos/x x
+/au/N/box/pos/y y
+/au/N/box/pos/z z
+/au/N/box/size/x x
+/au/N/box/size/y y
+/au/N/box/size/z z
 
 ## Bundle end
-/frame/numobj i                // number of objects
-/frame/objlist i...            // list of objects in the scene
+/au/frame/numObj i                // number of objects
+/au/frame/objList i...            // list of objects slotID in the scene
 ```
 
 where N is the object id (also called slot id), starting at index 1.
@@ -316,25 +313,27 @@ where ... is
 
 ```
 # At least 10Hz
-/scene/pos x y z               // scene center 3d coordinate
-/scene/size w h d              // scene size
+/au/scene/maxNumObj N             // 0 for unlimited, >1 for the number of slots available (the max number of slots)
+
+// Absolute coordinates from centered scene position (in creative software coordinate system)
+/au/scene/pos x y z               // scene center 3d coordinate
+/au/scene/rot rx ry rz            // Eulerian rotation
+/au/scene/size w h d              // scene size
 
 # Optional scene infos also at least 10Hz
-/scene/video/pos x y z         // video center 3d coordinate
-/scene/video/size w h d        // video surface size (in m)
-/scene/video/res i i           // resolution in pixels (square)
+/au/scene/video/res w h           // resolution in pixels (square)
 
-/scene/zoneN/abs x y z
-/scene/zoneN/rel x y z
-/scene/zoneN/size w l h
-/scene/zoneN/relsize w l h
+// keep out for now
+/au/scene/zoneN/pos     x y z
+/au/scene/zoneN/size    w l h
+/au/scene/zoneN/relsize w l h
 ```
 
 ##### Event Bundle
 
 ```
 # sent when installing the server and activating the Clean Scene trigger.
-/scene/clear                   // reset signal -> clear all points
+/au/scene/clear                   // reset signal -> clear all points
 
 ```
 
@@ -342,69 +341,69 @@ where ... is
 
 ```
 // clear signal sent on (re)connection
-scene/clear
+/au/scene/clear
 
 // scene infos bundle @10Hz and when (re)connecting
 { 
-scene/pos     0 0 0            //scene info
-scene/size    10 15 3          //scene info
+/au/scene/pos     0 0 0           //scene info
+/au/scene/size    10 15 3         //scene info
 }
 
 ...   // a lot of frames are received
 
 # another method to clear the scene
 {
-scene/frame 1
-scene/numobj 0
-scene/objlist
+/au/scene/frame  1
+/au/scene/numObj 0
+/au/scene/objList
 }
 
 # objects update bundle
 {
-/frame/id    21375             // update frame nbr
+/au/frame/id    21375             // update frame nbr
 
-/1/uid       13
-/1/pos/rel   0.21 0.08 0.4
-/1/height    1.78
-/1/velocity  0.8 0.72 0.0
-/1/speed     1.114
-/1/box       0.7 0.45 1.78
-/1/box/angle 50.3
-/1/weight    0.8
-/1/state     update
+/au/1/uid        13
+/au/1/pos        0.21 0.08 0.4
+/au/1/height     1.78
+/au/1/speed/dir  0.8 0.72 0.0
+/au/1/speed/val  1.114
+/au/1/box/pos    0.7 0.45 1.78
+/au/1/box/rot    50.3
+/au/1/presence   0.8
+/au/1/state      up
 
-/2/uid    34
-/2/pos/rel   0.95 0.2 0.35
-/2/height    1.6
-/2/velocity  0.52 0.4 0.0
-/2/speed     0.656
-/2/box       0.7 0.45 1.78
-/2/box/angle 110
-/2/weight    0.0
-/2/state    leave
+/au/2/uid        34
+/au/2/pos        0.95 0.2 0.35
+/au/2/height     1.6
+/au/2/speed/dir  0.52 0.4 0.0
+/au/2/speed/val  0.656
+/au/2/box/pos    0.7 0.45 1.78
+/au/2/box/rot    110
+/au/2/presence   0.0
+/au/2/state      out
 
-/4/uid    512
-/4/pos/rel   0.53  0.29 0.4  
+/au/4/uid        512
+/au/4/pos        0.53  0.29 0.4  
 ... // other infos
-/4/weight    0.1
-/4/state   enter
+/au/4/presence   0.1
+/au/4/state      in
 
-frame/numobj 4
-frame/objlist  13 34 512 147   // objects list, so we can clear whatever is not in this list
+/au/frame/numObj   4
+/au/frame/objList  13 34 512 147 // objects list, so we can clear whatever is not in this list
 }
 
 # second bundle for this update
 {
-/frame/id   21375
+/au/frame/id   21375
 
-/5/uid      147
-/5/pos/rel   0.5 0.5 0.5
+/au/5/uid      147
+/au/5/pos      0.5 0.5 0.5
 ...
-/5/weight    1.0
-/5/state    update
+/au/5/presence 1.0
+/au/5/state    up
 
-frame/numobj 4
-frame/objlist  13 34 512 147
+/au/frame/numObj   4
+/au/frame/objList  13 34 512 147
 }
 ```
 
