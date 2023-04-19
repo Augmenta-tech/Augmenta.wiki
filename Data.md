@@ -285,6 +285,7 @@ au//N/pos x y z                   // centroid position 3d coordinates
 /au/N/speed/val f                 // magnitude of the velocity vector in m/s
 /au/N/presence w                  // 0 means the point just arrived or left, 1 means the point is fully in the scene
 /au/N/state                       // state of the object (in, out, up)
+/au/N/age f                       // time alive in seconds
 /au/N/box/rot r                   // WARNING CoordSys ! rotation angle in deg (counterclockwise around normal axis from floor plane, 0° at top view horizontal axis)
 
 ### If split is unchecked
