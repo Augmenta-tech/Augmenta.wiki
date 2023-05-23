@@ -264,7 +264,7 @@ You can choose between absolute or relative arguments. You can also can check a 
 // In this case, several bundles can have the same frame id and the list of all objects present in the scene is given at the end of each bundle.
 
 # Bundle header 
-/frame/id i                    // frame id (0 is reserved, resets at MAX_INT32)
+/au/frame/id i                    // frame id (0 is reserved, resets at MAX_INT32)
 
 # Objects updates (in same bundle)
 ## Mandatory args
