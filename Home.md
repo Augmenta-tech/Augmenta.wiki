@@ -71,7 +71,7 @@ _(Please note that these libs and examples are community driven, they might not 
 
 - download : https://github.com/Theoriz/Augmenta-Simulator/releases
 
-- source : https://github.com/Theoriz/Augmenta-Simulator
+- documentation and source code : https://github.com/Theoriz/Augmenta-Simulator
 
 
 
