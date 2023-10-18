@@ -257,7 +257,7 @@ Fusion software specific information
 
 ## Coordinate system
 
-_Note : This is the internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data._
+_Note : This is the internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data, to match the target coordinate system._
 
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 - Origin : Top-left of detected plane
@@ -302,7 +302,9 @@ In this case, multiple *object update bundles* belonging to the same frame will 
 
 **Values configuration**
 
-You can choose between absolute or relative arguments. You can also toggle an option to have split coordinates. If it is enabled, you received one message for x, one message for y and on message for z. Otherwise all 3 arguments will be sent in one message.
+You can choose between relative or normalized arguments. The relative arguments are in meters, relative to the scene origin. The normalized values are always between 0 and 1, by dividing the dimensions by the scene size. 
+
+You can also toggle an option to have split coordinates. If it is enabled, you received one message for x, one message for y and on message for z. Otherwise all 3 arguments will be sent in one message.
 
 **Types notation** 
 
@@ -409,10 +411,11 @@ _Each row is the state of the slots in each frame._
 # Optional scene infos
 /au/scene/video/res w h           // resolution in pixels
 
-// Scene transformation (used to draw the scene borders at the right place in your client app)
+// Scene transformation
 /au/scene/pos x y z               // scene center 3d coordinate
 /au/scene/rot rx ry rz            // Eulerian rotation (not supported in Augmenta Fusion for now)
 ```
+If provided, you can use the scene position and rotation to convert the relative coordinates of the object, to their absolute position in the Augmenta system.
 
 ### Example sequence
 
