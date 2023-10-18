@@ -1,6 +1,8 @@
-## Data
+The Augmenta tracking system supports a few output protocols to accomodate for a wide range of client applications.
 
-### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v2.0
+# Augmenta [OSC](http://opensoundcontrol.org/) Protocol v2.0
+
+This protocol is the current default one. It is implemented in Augmenta Fusion, in Augmenta Simulator and is the most widely used in the current plugins and integrations. This protocol has been designed to support all the features that the Augmenta system is capable of. 
 
 Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
@@ -67,28 +69,53 @@ Fusion software specific information
     5: videoOut.heightInPixels (int)
 
 ```
-Legacy OSC protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
-### Augmenta TUIO Protocol
+> Please note: The velocity is also normalized as the other position-dependant parameters. This was done for uniformity sake regarding the other arguments and is also the case in TUIO. This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningfull operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
-Standard [TUIO 1.1](https://www.tuio.org/?specification) protocol plus /scene and /fusion messages from the OSC protocol.
+> Legacy OSC protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
-Note : TUIO Protocol does not give access to the complete data collection from the Augmenta protocol. As the TUIO protocol doesn't support sending both the bounding box and the centroid position and orientation, only the bounding box information are sent with the blob descriptors mode. In the case of cursor and object descriptors mode, the centroid information is sent.
+# Augmenta TUIO Protocol
+
+We also support TUIO to be interoperable with a wide range of applications that already support it. For softwares for which we or the community did not already create a plugin (or cannot) it can be a good solution.
+
+We use the standard [TUIO 1.1](https://www.tuio.org/?specification) protocol, with additional /scene and /fusion OSC messages from the OSC protocol. Those messages can either be sent on the same network port or on a different one depending on your needs. 
+
+TUIO Protocol does not give access to the complete data collection from the Augmenta protocol. Two points need to be highlighted:
+
+>TUIO protocol doesn't support sending both the bounding box and the centroid position and orientation at the same time. The *bounding box information* is only sent in *Blob* descriptors mode. The *centroid information* is sent in the *cursor* and *object* descriptors mode.
+
+> We chose to use the *class ID* field (symbol `i`) of TUIO to represent Augmenta's *slotID*. This means that if you are interested in using the slotID, you will have to use the *Object* descriptor mode.
+
+In Augmenta Fusion, as well as in the Augmenta Simulator there is no such thing as a scene depth (on the Z axis). To match with the TUIO spec, we provide the `sceneDepth` parameter that defaults to a value of *10* in the TUIO output of those softwares. It can be adjusted in the user interface of both softwares. This is also the reason why the `Z` value (velocity on z axis) is a fixed 0, there is no such data computed for Augmenta objects.
+
+To carry this *sceneDepth* parameter to the clients we add a value to the scene message ONLY when it is sent from a TUIO output. The scene message sent in parallel of the TUIO data looks like this:
+
+```
+/scene   arg0 arg1 ... argN
+
+    0: frame (int)                         // Scene frame number
+    1: objectCount (int)                   // Number of objects
+    2: scene.width (float)                 // Size (in m)
+    3: scene.height (float)
+    4: sceneDepth (float)
+```
 
 Here is the correspondence table between Augmenta data and TUIO data:
 
-| TUIO      | Augmenta (cursor and object TUIO mode)    | Augmenta (blob TUIO mode)                          |
-|-----------|-------------------------------------------|----------------------------------------------------|
-| s         | id                                        | id                                                 |  
-| i         | oid                                       | oid                                                |
-| x, y, z   | centroid.x, centroid.y, height/20         | boundingRect.x, boundingRect.y, height/20          |
-| a, b, c   | orientation, 0, 0                         | boundingRect.rotation, 0, 0                        |
-| w, h, d   | -                                         | boundingRect.width, boundingRect.height, height/10 |
-| f, v      | -                                         | w x h, w x h x d                                   |
-| X, Y, Z   | velocity.x, velocity.y, 0                 | velocity.x, velocity.y, 0                          |
-| A, B, C   | 0, 0, 0                                   | 0, 0, 0                                            |
-| m         | 0                                         | 0                                                  |
-| r         | 0                                         | 0                                                  |
+| TUIO    | Augmenta (cursor TUIO mode)                     | Augmenta (object TUIO mode)                     | Augmenta (blob TUIO mode)                                  |
+|---------|-------------------------------------------------|-------------------------------------------------|---------------------------------------------------------   |
+| s       | id                                              | id                                              | id                                                         |  
+| i       | -                                               | slotID                                          | -                                                          |
+| x, y, z | centroid.x, centroid.y, (1/2 height)/sceneDepth | centroid.x, centroid.y, (1/2 height)/sceneDepth | boundingRect.x, boundingRect.y, (1/2 height)/sceneDepth    |
+| a, b, c | orientation, 0, 0                               | orientation, 0, 0                               | boundingRect.rotation, 0, 0                                |
+| w, h, d | -                                               | -                                               | boundingRect.width, boundingRect.height, height/sceneDepth |
+| f, v    | -                                               | -                                               | (bR.width x bR.height), (bR.width x bR.height x height)    |
+| X, Y, Z | velocity.x, velocity.y, 0                       | velocity.x, velocity.y, 0                       | velocity.x, velocity.y, 0                                  |
+| A, B, C | 0, 0, 0                                         | 0, 0, 0                                         | 0, 0, 0                                                    |
+| m       | 0                                               | 0                                               | 0                                                          |
+| r       | 0                                               | 0                                               | 0                                                          |
+
+> in the table above `bR` is a shorthand for `boundingRect`.
 
 
 Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
@@ -106,21 +133,26 @@ Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 | m         | Motion acceleration                                     | ```float32```            |
 | r         | Rotation acceleration                                   | ```float32```            |
 
-Presets are implemented in fusion to help you choose the best TUIO format:
+Presets are implemented in Augmenta Fusion to help you choose the best TUIO format:
 
-| Presets            | Supported descriptors | Supported dimensions  | Default   | Description                    |
-|--------------------|-----------------------|-----------------------|-----------|--------------------------------|
-| None               | Cursor, Blob, Object  | 2D, 2.5D, 3D          | -         | -                              |
-| Minimal            | Cursor                | 2D                    | 2D Cursor | -                              |
-| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob | Best fit for Augmenta's data   |
-| Notch              | Cursor, Object, Blob  | 2D                    | 2D Blob   | Supported formats in Notch     |
-| Touch Designer     | Cursor, Object, Blob  | 2D, 2.5D, 3D          | 3D Blob   | Supported formats in Touch Designer |
+| Presets            | Supported descriptors | Supported dimensions  | Default     | Description                    |
+|--------------------|-----------------------|-----------------------|-------------|--------------------------------|
+| None               | Cursor, Blob, Object  | 2D, 2.5D, 3D          | -           | -                              |
+| Minimal            | Cursor                | 2D                    | 2D Cursor   | -                              |
+| Best               | Blob                  | 2.5D, 3D              | 2.5D Blob   | Best fit for Augmenta's data   |
+| SlotID             | Object                | 2.5D                  | 2.5D Object | Supports the SlotID attribute  |
+| Notch              | Cursor, Object, Blob  | 2D                    | 2D Blob     | Supported formats in Notch     |
+| Touch Designer     | Cursor, Object, Blob  | 2D, 2.5D, 3D          | 3D Blob     | Supported formats in Touch Designer |
 
-Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
+> Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
 
-### Augmenta [JSON](https://www.json.org) Protocol v2.0  
+> Please note: As in the TUIO standard, the velocity is normalized by the size of the scene (as all the other position-dependant parameters). This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningfull operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
-Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
+# Augmenta [JSON](https://www.json.org) Protocol v2.0 
+
+This JSON protocol is used over websocket mostly to communicate with web based apps. It is a simple wrapping of the osc message structure in JSON format. 
+
+> Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
 When an object enters the scene
 
@@ -221,76 +253,91 @@ Fusion software specific information
 }
 ```
 
-### Augmenta [OSC](http://opensoundcontrol.org/) Protocol v3.0
+# Augmenta [OSC](http://opensoundcontrol.org/) Protocol v3.0
 
-Each frame is sent as an udp osc bundle
+## Coordinate system
 
-#### Notations
-
-- i : int
-- f : float (if not specified, type is float)
-- t : osc timestamp format
-
-#### Coordinate system
-
-_Note : This is the current internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data._
+_Note : This is the internal coordinate system of Augmenta, the origin and axis are freely tunable when sending data._
 
 ![lefthandedrot_resized2](https://user-images.githubusercontent.com/5172593/175601963-8c18c72e-60c6-45f7-99ce-4acb6fbd42e5.png)
 - Origin : Top-left of detected plane
 - Axis   : left-handed, Z up
 - System : metric
 
-#### Notable improvements
+## Design note and improvements 
 
-- Better adapted to OSC support (simplicity of parsing in nodal software)
-- Robust point deletion mechanism (no need to have a timeout to clear objects if no update is received)
+This redesign has been performed with two things in mind: 
+- being easier to use in node-based ("no-code") creative softwares and other limited environment.
+- being more robust to packet lost (no need to have a timeout to clear objects if no `leave` message was received)
 
-#### Protocol
+Other improvements:
+- better human readability
 
-This protocol is designed for 2 types of use:
+## Limitations
 
-- protocol easy to exploit for nodal creation software
-- protocol easy to understand and to support in software that allows scripting and that allows to be robust
+There is one drawback compared to OSCv2:
 
-We have two types of bundles. The first one is sent to each frame, it contains the information of all the objects in the scene and the frame number. The second one contains the information of the scene (its size, its position etc), it is sent at a frequency of 10 Hz. 
+By splitting the data over more messages and using more human-readable paths means that this new protocol has more overhead, thus using more bandwidth. We added options to mitigate this but keep in mind that this protocol is not aimed at delivering the maximum amount of performance.
 
-##### Objects information bundle
+## Protocol
 
-You can choose between absolute or relative arguments. You can also can check a case to have split coordinates, if it is unchecked you received one line information for x, y and z.
- 
+The Augmenta system will send 2 types of bundles to clients:
+- object updates
+- scene infos
+
+The `object udpates` bundle(s) is sent at each frame. It contains information on all the objects in the scene associated with a frame number.
+
+The `scene infos` bundle contains information about the scene (its size, its position etc), it is sent at a fixed frequency (default to 10Hz in Augmenta Fusion, can be adjusted). 
+
+### Object updates bundle
+
+Object updates are packed into bundles. Each bundle includes a frame id *header* as well as the number and list of active objects for this frame at the *end*.
+
+**Bundle spliting**
+
+You can choose to receive split *object update bundles* with a maximum size of 1432 bytes. This can be usefull if you encounter network issues due to packets being too big.
+In this case, multiple *object update bundles* belonging to the same frame will have:
+- the same frame id header
+- the same number of objects and list of objects present in the scene at the end of each bundle
+
+**Values configuration**
+
+You can choose between absolute or relative arguments. You can also toggle an option to have split coordinates. If it is enabled, you received one message for x, one message for y and on message for z. Otherwise all 3 arguments will be sent in one message.
+
+**Types notation** 
+
+i -> int, f -> float, s -> string, if not specified, type is float
+
 ```
-// Object updates must be packed into bundles. Each bundle must include a frame id as well as the list of the active objects for this frame. 
-// You can choose to receive split bundles with a maximum size of 1432 bytes. 
-// In this case, several bundles can have the same frame id and the list of all objects present in the scene is given at the end of each bundle.
+# Objects update header 
+/au/frame/id i                    // frame id (starts at 0, resets at MAX_INT32)
 
-# Bundle header 
-/au/frame/id i                    // frame id (0 is reserved, resets at MAX_INT32)
-
-# Objects updates (in same bundle)
+# Objects data
 ## Mandatory args
 
 ### When split is unchecked
-/au/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
-au//N/pos x y z                   // centroid position 3d coordinates
+/au/N/uid i                       // unique ID ex : starts at 0, e.g. 42nd object to enter scene has uid=41 (resets at MAX_INT32)
+/au/N/pos x y z                   // centroid position 3d coordinates
 
 ### if split is checked
-/au/N/uid i                       // unique ID ex : 42th object to enter stage has uid=41 (resets at MAX_INT32)
+/au/N/uid i                       // unique ID ex : starts at 0, e.g. 42nd object to enter scene has uid=41 (resets at MAX_INT32)
 /au/N/pos/x x                     // centroid X coordinate
 /au/N/pos/y y                     // centroid Y coordinate
 /au/N/pos/z z                     // centroid Z coordinate
 
 ## Optional args
-/au/N/height f                    // height, altitude of highest point (alongside normal axis from detected plane)
-/au/N/speed/dir x y z             // normalized velocity vector
-/au/N/speed/val f                 // magnitude of the velocity vector in m/s
-/au/N/presence w                  // 0 means the point just arrived or left, 1 means the point is fully in the scene
-/au/N/state                       // state of the object (in, out, up)
+
+/au/N/speed/val f                 // magnitude of the velocity vector in m/s, always an absolute value
+/au/N/presence f                  // 0 means the point just arrived or left, 1 means the point is fully in the scene. It can also have any intermediate value depending on the state of the object.
+/au/N/state s                     // state of the object ("in" -> object just entered, "out" -> object is leaving, "up" -> object is still in the scene)
 /au/N/age f                       // time alive in seconds
-/au/N/box/rot r                   // WARNING CoordSys ! rotation angle in deg (counterclockwise around normal axis from floor plane, 0° at top view horizontal axis)
+/au/N/box/rot r                   // bounding box rotation angle in degrees (counterclockwise around normal axis from floor plane, 0° aligned with Augmenta's X axis)
 
 ### If split is unchecked
 /au/N/box/pos x y z                // x y z : bounding box center coordinates
-/au/N/box/size x y z               // x y z : length alongside x y z axis
+/au/N/box/size x y z               // x y z : bouding box size alongside x y z axis
+/au/N/highest/pos x y z            // position of the highest point
+/au/N/speed/dir x y z              // normalized velocity vector
 
 ### if split is checked
 /au/N/box/pos/x x
@@ -299,98 +346,126 @@ au//N/pos x y z                   // centroid position 3d coordinates
 /au/N/box/size/x x
 /au/N/box/size/y y
 /au/N/box/size/z z
+/au/N/highest/pos/x x
+/au/N/highest/pos/y y
+/au/N/highest/pos/z z
+/au/N/speed/dir/x x
+/au/N/speed/dir/y y
+/au/N/speed/dir/z z
 
 ## Bundle end
 /au/frame/numObj i                // number of objects
 /au/frame/objList i...            // list of objects slotID in the scene
 ```
 
-where N is the object id (also called slot id), starting at index 1.
-_// Insert page : More about the slot ID algorithm_
+where N is the object id (also called slot id), **starting at index 1**.
 
-where ... is
+**More about the slot ID algorithm**
 
-##### Scene information bundle
+The SlotID algorithm puts new incoming objects in the first free "slot" of a an array. When a registered object leaves, it frees the slot.
+The SlotID algorithm essentially gives an ID for the whole lifetime of an object in a known range. The maximum number of slots can be set by the user. 
+
+This is useful in 2 ways: 
+- we can limit the number of slots to accomodate for limited processing environments (that can only handle a fixed number of objects)
+- we can be used to assign a "role" to each object that will not change during its lifetime
+
+Below is an example of the SlotID algorithm in action.
+
+We can take this scenario:
+
+0. We start with an empty scene
+1. A new object with UID 5 enters
+2. A new object with UID 6 enters
+3. A new object with UID 7 enters
+4. The object with UID 6 leaves
+5. A new object with UID 8 enters
+6. The object with UID 5 leaves
+7. The object with UID 8 leaves
+8. The object with UID 7 leaves
+
+The result of the SlotID algorithm for the scenario above is displayed in the table below:
+
+_Each row is the state of the slots in each frame._
+
+| SlotID: | 1 | 2 | 3 | 4 | 5 |
+|---------|---|---|---|---|---| 
+|frame 0: | - | - | - | - | - |
+|frame 1: | 5 | - | - | - | - |
+|frame 2: | 5 | 6 | - | - | - |
+|frame 3: | 5 | 6 | 7 | - | - |
+|frame 4: | 5 | - | 7 | - | - |
+|frame 5: | 5 | 8 | 7 | - | - |
+|frame 6: | - | 8 | 7 | - | - |
+|frame 7: | - | - | 7 | - | - |
+|frame 8: | - | - | - | - | - |
+
+### Scene information bundle
 
 ```
-# At least 10Hz
-/au/scene/maxNumObj N             // 0 for unlimited, >1 for the number of slots available (the max number of slots)
-
-// Absolute coordinates from centered scene position (in creative software coordinate system)
-/au/scene/pos x y z               // scene center 3d coordinate
-/au/scene/rot rx ry rz            // Eulerian rotation
+# Sent at a fixed frequency
+/au/scene/maxNumObj i             // 0 for unlimited, >1 for the number of slots available (the max number of slots)
 /au/scene/size w h d              // scene size
 
-# Optional scene infos also at least 10Hz
-/au/scene/video/res w h           // resolution in pixels (square)
+# Optional scene infos
+/au/scene/video/res w h           // resolution in pixels
 
-// keep out for now
-/au/scene/zoneN/pos     x y z
-/au/scene/zoneN/size    w l h
-/au/scene/zoneN/relsize w l h
+// Scene transformation (used to draw the scene borders at the right place in your client app)
+/au/scene/pos x y z               // scene center 3d coordinate
+/au/scene/rot rx ry rz            // Eulerian rotation (not supported in Augmenta Fusion for now)
 ```
 
-##### Event Bundle
+### Example sequence
+
+In this example we use normalized data.
 
 ```
-# sent when installing the server and activating the Clean Scene trigger.
-/au/scene/clear                   // reset signal -> clear all points
-
-```
-
-##### Example sequence
-
-```
-// clear signal sent on (re)connection
-/au/scene/clear
-
-// scene infos bundle @10Hz and when (re)connecting
-{ 
-/au/scene/pos     0 0 0           //scene info
-/au/scene/size    10 15 3         //scene info
-}
-
-...   // a lot of frames are received
-
-# another method to clear the scene
+# server sends a clearing pattern when (re)connecting
 {
-/au/scene/frame  1
+/au/scene/frame  0
 /au/scene/numObj 0
 /au/scene/objList
 }
 
+// scene infos bundle sent when (re)connecting
+{ 
+/au/scene/pos     0 0 0           //scene info
+/au/scene/size    10 15 10         //scene info
+}
+
+...   // a lot of frames are received
+
 # objects update bundle
 {
-/au/frame/id    21375             // update frame nbr
+/au/frame/id    21375
 
-/au/1/uid        13
-/au/1/pos        0.21 0.08 0.4
-/au/1/height     1.78
-/au/1/speed/dir  0.8 0.72 0.0
-/au/1/speed/val  1.114
-/au/1/box/pos    0.7 0.45 1.78
-/au/1/box/rot    50.3
-/au/1/presence   0.8
-/au/1/state      up
+/au/1/uid         13
+/au/1/pos         0.21 0.08 0.1
+/au/1/highest/pos 0.23 0.09 0.178  // normalized with 10 in sceneDepth
+/au/1/speed/dir   -0.74 0.67 0.0
+/au/1/speed/val   1.114
+/au/1/box/pos     0.21 0.08 0.089
+/au/1/box/rot     50.3
+/au/1/presence    0.8
+/au/1/state       up
 
-/au/2/uid        34
-/au/2/pos        0.95 0.2 0.35
-/au/2/height     1.6
-/au/2/speed/dir  0.52 0.4 0.0
-/au/2/speed/val  0.656
-/au/2/box/pos    0.7 0.45 1.78
-/au/2/box/rot    110
-/au/2/presence   0.0
-/au/2/state      out
+/au/2/uid         34
+/au/2/pos         0.95 0.2 0.08
+/au/2/highest/pos 0.94 0.21 0.16
+/au/2/speed/dir   0.52 -0.4 0.0
+/au/2/speed/val   0.656
+/au/2/box/pos     0.95 0.19 0.08
+/au/2/box/rot     110
+/au/2/presence    0.0
+/au/2/state       out
 
-/au/4/uid        512
-/au/4/pos        0.53  0.29 0.4  
+/au/4/uid         512
+/au/4/pos         0.53 0.1 0.4  
 ... // other infos
-/au/4/presence   0.1
-/au/4/state      in
+/au/4/presence    0.1
+/au/4/state       in
 
-/au/frame/numObj   4
-/au/frame/objList  13 34 512 147 // objects list, so we can clear whatever is not in this list
+/au/frame/numObj  4
+/au/frame/objList 13 34 512 147 // objects list, so we can clear whatever is not in this list
 }
 
 # second bundle for this update
@@ -408,18 +483,12 @@ where ... is
 }
 ```
 
-#### Uses
+## Notes for client applications developpers
 
-When we can't script, we can use the weight value as an alpha value of an asset that would represent the user (1.0 when an object is correctly detected, 0.0 when it disappears, alpha value can vary [0,1] depending on the detection quality).
+If you can't script object addition or deletion, you can use the `presence` value as an alpha value of an asset that would represent the user (1.0 when an object is correctly detected, 0.0 when it disappears, alpha value can vary [0,1] depending on the detection quality).
 
 When we can script/program, we can use the /frame/objList message to remove all objects that are not part of this list. This is a global state of all currently active objects. This information is transmitted to each frame, so if we lose one of them we can have the information in the next frame.
 
+## Other server side options
+
 It is possible to change the sending addresses. For example, you can change /au/N/pos to /au/N/position.
-
-#### Limitations
-
-The osc protocol is designed for quick and easy use. This comes at the expense of precision and performance. Here are some limitations.
-- Only one angle of rotation for the bounding box is supported
-- 0° rotation (bounding box) is defined around the horizontal axis, which has some limitations regarding to the potential position with an angle of the scene
-- Scene does not have any rotation angle in space
-- Height data is not defined mathematicaly, it's up to the user to use the correct side of the scene
