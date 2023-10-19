@@ -1,4 +1,4 @@
-The Augmenta tracking system supports a few output protocols to accomodate for a wide range of client applications.
+The Augmenta tracking system supports a few output protocols to accommodate for a wide range of client applications.
 
 # Augmenta [OSC](http://opensoundcontrol.org/) Protocol v2.0
 
@@ -23,13 +23,13 @@ where args are :
     5: centroid.y (float 0:1)               
     6: velocity.x (float)                  // Speed and direction vector (in unit.s-1) (normalized)
     7: velocity.y (float)
-    8: orientation (float 0:360)           // With respect to horizontal axis right (0° = (1,0)), rotate counterclockwise
+    8: orientation (float 0:360)           // With respect to horizontal axis right (0° = (1,0)), rotate counter-clockwise
     		                  Estimation of the object orientation from its rotation and velocity
-    9: boundingRect.x (float 0:1)          // Bounding box center coord (normalized)	
+    9: boundingRect.x (float 0:1)          // Bounding box centre coord (normalized)	
     10: boundingRect.y (float 0:1)       
     11: boundingRect.width (float 0:1)     // Bounding box width (normalized)
     12: boundingRect.height (float 0:1)
-    13: boundingRect.rotation (float 0:360)// With respect to horizontal axis right counterclockwise
+    13: boundingRect.rotation (float 0:360)// With respect to horizontal axis right counter-clockwise
     14: height (float)                     // Height of the object (in m) (absolute)
 
 /object/enter/extra   arg0 arg1 ... argN
@@ -70,13 +70,13 @@ Fusion software specific information
 
 ```
 
-> Please note: The velocity is also normalized as the other position-dependant parameters. This was done for uniformity sake regarding the other arguments and is also the case in TUIO. This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningfull operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
+> Please note: The velocity is also normalized as the other position-dependant parameters. This was done for uniformity sake regarding the other arguments and is also the case in TUIO. This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
 > Legacy OSC protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
 # Augmenta TUIO Protocol
 
-We also support TUIO to be interoperable with a wide range of applications that already support it. For softwares for which we or the community did not already create a plugin (or cannot) it can be a good solution.
+We also support TUIO to be interoperable with a wide range of applications that already support it. For software for which we or the community did not already create a plugin (or cannot) it can be a good solution.
 
 We use the standard [TUIO 1.1](https://www.tuio.org/?specification) protocol, with additional /scene and /fusion OSC messages from the OSC protocol. Those messages can either be sent on the same network port or on a different one depending on your needs. 
 
@@ -86,7 +86,7 @@ TUIO Protocol does not give access to the complete data collection from the Augm
 
 > We chose to use the *class ID* field (symbol `i`) of TUIO to represent Augmenta's *slotID*. This means that if you are interested in using the slotID, you will have to use the *Object* descriptor mode.
 
-In Augmenta Fusion, as well as in the Augmenta Simulator there is no such thing as a scene depth (on the Z axis). To match with the TUIO spec, we provide the `sceneDepth` parameter that defaults to a value of *10* in the TUIO output of those softwares. It can be adjusted in the user interface of both softwares. This is also the reason why the `Z` value (velocity on z axis) is a fixed 0, there is no such data computed for Augmenta objects.
+In Augmenta Fusion, as well as in the Augmenta Simulator there is no such thing as a scene depth (on the Z axis). To match with the TUIO spec, we provide the `sceneDepth` parameter that defaults to a value of *10* in the TUIO output of those software. It can be adjusted in the user interface of both software. This is also the reason why the `Z` value (velocity on z axis) is a fixed 0, there is no such data computed for Augmenta objects.
 
 To carry this *sceneDepth* parameter to the clients we add a value to the scene message ONLY when it is sent from a TUIO output. The scene message sent in parallel of the TUIO data looks like this:
 
@@ -122,7 +122,7 @@ Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 
 | TUIO Data | Description                                             | Type                     |
 |-----------|---------------------------------------------------------|--------------------------|
-| s         | Session ID (temporary objcet ID)                        | ```int32```              |
+| s         | Session ID (temporary object ID)                        | ```int32```              |
 | i         | Class ID (e.g. marker ID)                               | ```int32```              |
 | x, y, z   | Position                                                | ```float32``` [0,1]      |
 | a, b, c   | Angle                                                   | ```float32``` [0,2PI]    |
@@ -146,11 +146,11 @@ Presets are implemented in Augmenta Fusion to help you choose the best TUIO form
 
 > Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
 
-> Please note: As in the TUIO standard, the velocity is normalized by the size of the scene (as all the other position-dependant parameters). This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningfull operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
+> Please note: As in the TUIO standard, the velocity is normalized by the size of the scene (as all the other position-dependant parameters). This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
 # Augmenta [JSON](https://www.json.org) Protocol v2.0 
 
-This JSON protocol is used over websocket mostly to communicate with web based apps. It is a simple wrapping of the osc message structure in JSON format. 
+This JSON protocol is used over Websocket mostly to communicate with web based apps. It is a simple wrapping of the OSC message structure in JSON format. 
 
 > Note : All coordinates are (otherwise specified) normalized [0-1] with a top left origin.
 
@@ -267,7 +267,7 @@ _Note : This is the internal coordinate system of Augmenta, the origin and axis 
 ## Design note and improvements 
 
 This redesign has been performed with two things in mind: 
-- being easier to use in node-based ("no-code") creative softwares and other limited environment.
+- being easier to use in node-based ("no-code") creative software and other limited environment.
 - being more robust to packet lost (no need to have a timeout to clear objects if no `leave` message was received)
 
 Other improvements:
@@ -287,15 +287,15 @@ The Augmenta system will send 2 types of bundles to clients:
 
 The `object udpates` bundle(s) is sent at each frame. It contains information on all the objects in the scene associated with a frame number.
 
-The `scene infos` bundle contains information about the scene (its size, its position etc), it is sent at a fixed frequency (default to 10Hz in Augmenta Fusion, can be adjusted). 
+The `scene infos` bundle contains information about the scene (its size, its position etc.), it is sent at a fixed frequency (default to 10Hz in Augmenta Fusion, can be adjusted). 
 
 ### Object updates bundle
 
 Object updates are packed into bundles. Each bundle includes a frame id *header* as well as the number and list of active objects for this frame at the *end*.
 
-**Bundle spliting**
+**Bundle splitting**
 
-You can choose to receive split *object update bundles* with a maximum size of 1432 bytes. This can be usefull if you encounter network issues due to packets being too big.
+You can choose to receive split *object update bundles* with a maximum size of 1432 bytes. This can be useful if you encounter network issues due to packets being too big.
 In this case, multiple *object update bundles* belonging to the same frame will have:
 - the same frame id header
 - the same number of objects and list of objects present in the scene at the end of each bundle
@@ -333,11 +333,11 @@ i -> int, f -> float, s -> string, if not specified, type is float
 /au/N/presence f                  // 0 means the point just arrived or left, 1 means the point is fully in the scene. It can also have any intermediate value depending on the state of the object.
 /au/N/state s                     // state of the object ("in" -> object just entered, "out" -> object is leaving, "up" -> object is still in the scene)
 /au/N/age f                       // time alive in seconds
-/au/N/box/rot r                   // bounding box rotation angle in degrees (counterclockwise around normal axis from floor plane, 0° aligned with Augmenta's X axis)
+/au/N/box/rot r                   // bounding box rotation angle in degrees (counter-clockwise around normal axis from floor plane, 0° aligned with Augmenta's X axis)
 
 ### If split is unchecked
-/au/N/box/pos x y z                // x y z : bounding box center coordinates
-/au/N/box/size x y z               // x y z : bouding box size alongside x y z axis
+/au/N/box/pos x y z                // x y z : bounding box centre coordinates
+/au/N/box/size x y z               // x y z : bounding box size alongside x y z axis
 /au/N/highest/pos x y z            // position of the highest point
 /au/N/speed/dir x y z              // normalized velocity vector
 
@@ -368,7 +368,7 @@ The SlotID algorithm puts new incoming objects in the first free "slot" of a an 
 The SlotID algorithm essentially gives an ID for the whole lifetime of an object in a known range. The maximum number of slots can be set by the user. 
 
 This is useful in 2 ways: 
-- we can limit the number of slots to accomodate for limited processing environments (that can only handle a fixed number of objects)
+- we can limit the number of slots to accommodate for limited processing environments (that can only handle a fixed number of objects)
 - we can be used to assign a "role" to each object that will not change during its lifetime
 
 Below is an example of the SlotID algorithm in action.
@@ -413,7 +413,7 @@ _Each row is the state of the slots in each frame._
 
 // Scene transformation
 /au/scene/pos x y z               // scene center 3d coordinate
-/au/scene/rot rx ry rz            // Eulerian rotation (not supported in Augmenta Fusion for now)
+/au/scene/rot rx ry rz            // Euler rotation of the scene
 ```
 If provided, you can use the scene position and rotation to convert the relative coordinates of the objects to their absolute position in the Augmenta system. This way, changing the scene transform in the Augmenta configuration will also move it in the content.
 
@@ -486,7 +486,7 @@ In this example we use normalized data.
 }
 ```
 
-## Notes for client applications developpers
+## Notes for client applications developers
 
 If you can't script object addition or deletion, you can use the `presence` value as an alpha value of an asset that would represent the user (1.0 when an object is correctly detected, 0.0 when it disappears, alpha value can vary [0,1] depending on the detection quality).
 
