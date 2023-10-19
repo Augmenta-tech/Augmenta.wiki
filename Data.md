@@ -302,7 +302,7 @@ In this case, multiple *object update bundles* belonging to the same frame will 
 
 **Values configuration**
 
-You can choose between relative or normalized arguments. The relative arguments are in meters, relative to the scene origin. The normalized values are always between 0 and 1, by dividing the dimensions by the scene size. 
+You can choose between relative or normalized arguments. The relative arguments are in meters, relative to the scene origin. The normalized values are always between 0 and 1, we get them by dividing the positions/dimensions by the scene size. 
 
 You can also toggle an option to have split coordinates. If it is enabled, you received one message for x, one message for y and on message for z. Otherwise all 3 arguments will be sent in one message.
 
@@ -415,7 +415,7 @@ _Each row is the state of the slots in each frame._
 /au/scene/pos x y z               // scene center 3d coordinate
 /au/scene/rot rx ry rz            // Eulerian rotation (not supported in Augmenta Fusion for now)
 ```
-If provided, you can use the scene position and rotation to convert the relative coordinates of the object, to their absolute position in the Augmenta system.
+If provided, you can use the scene position and rotation to convert the relative coordinates of the objects to their absolute position in the Augmenta system. This way, changing the scene transform in the Augmenta configuration will also move it in the content.
 
 ### Example sequence
 
