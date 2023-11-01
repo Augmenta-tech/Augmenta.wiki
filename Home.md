@@ -69,9 +69,9 @@ _(Please note that these libs and examples are community driven, they might not 
 
 > Simulate moving objects to test your content
 
-- download : https://github.com/Theoriz/Augmenta-Simulator/releases
+- download : https://github.com/Augmenta-tech/Augmenta-Simulator/releases
 
-- documentation and source code : https://github.com/Theoriz/Augmenta-Simulator
+- documentation and source code : https://github.com/Augmenta-tech/Augmenta-Simulator
 
 
 
