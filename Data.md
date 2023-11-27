@@ -332,7 +332,7 @@ i -> int, f -> float, s -> string, if not specified, type is float
 /au/N/speed/val f                 // magnitude of the velocity vector in m/s, always an absolute value
 /au/N/presence f                  // 0 means the point just arrived or left, 1 means the point is fully in the scene. It can also have any intermediate value depending on the state of the object.
 /au/N/state s                     // state of the object ("in" -> object just entered, "out" -> object is leaving, "up" -> object is still in the scene)
-/au/N/age f                       // time alive in frame
+/au/N/age i                       // time alive in frame
 /au/N/box/rot r                   // bounding box rotation angle in degrees (counter-clockwise around normal axis from floor plane, 0° aligned with Augmenta's X axis)
 
 ### If split is unchecked
