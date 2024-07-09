@@ -45,6 +45,8 @@ where args are :
     6: reflectivity (float)                // Reflection value from Lidar sensor
 ```
 
+> Please note: The velocity is also normalized as the other position-dependant parameters (centroid, bounds, etc...). This was done for uniformity sake regarding the other arguments and is also the case in TUIO. This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
+
 Scene information
 
 ```
@@ -69,8 +71,6 @@ Fusion software specific information
     5: videoOut.heightInPixels (int)
 
 ```
-
-> Please note: The velocity is also normalized as the other position-dependant parameters. This was done for uniformity sake regarding the other arguments and is also the case in TUIO. This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
 > Legacy OSC protocols can be found [here](https://github.com/Theoriz/Augmenta/wiki/Legacy-protocols)
 
@@ -117,6 +117,7 @@ Here is the correspondence table between Augmenta data and TUIO data:
 
 > in the table above `bR` is a shorthand for `boundingRect`.
 
+> Please note: As in the TUIO standard, the velocity is normalized by the size of the scene (as all the other position-dependant parameters such as centroid, bounds, etc...). This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
 Reminder of [TUIO 1.1](https://www.tuio.org/?specification) semantic types:
 
@@ -145,8 +146,6 @@ Presets are implemented in Augmenta Fusion to help you choose the best TUIO form
 | Touch Designer     | Cursor, Object, Blob  | 2D, 2.5D, 3D          | 3D Blob     | Supported formats in Touch Designer |
 
 > Note : By default, OSC and TUIO are sent on the same port for Touch Designer's preset as you can receive both OSC messages and TUIO messages on the same connection. For Notch's preset they are sent on separate ports.
-
-> Please note: As in the TUIO standard, the velocity is normalized by the size of the scene (as all the other position-dependant parameters). This means that for non-square scenes, you will have a speed value scaled differently for x and y. If you want to do meaningful operations based on speed, you will have to multiply the x value by scene.width and the y value by scene.height.
 
 # Augmenta [JSON](https://www.json.org) Protocol v2.0 
 
